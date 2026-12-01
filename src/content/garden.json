@@ -1,0 +1,2002 @@
+[
+ {
+  "id": "garden-001",
+  "world": "garden",
+  "category": "Красота",
+  "title": "Красота · цветок 1",
+  "text": "Ты красивая. Не только снаружи — но и снаружи тоже, очень.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-002",
+  "world": "garden",
+  "category": "Красота",
+  "title": "Красота · цветок 2",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её глаза — какие они.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-003",
+  "world": "garden",
+  "category": "Красота",
+  "title": "Красота · цветок 3",
+  "text": "Есть красота, которую видно сразу, и есть та, что открывается со временем. В тебе есть обе.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-004",
+  "world": "garden",
+  "category": "Красота",
+  "title": "Красота · цветок 4",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её волосы или причёску, которая тебе нравится.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-005",
+  "world": "garden",
+  "category": "Красота",
+  "title": "Красота · цветок 5",
+  "text": "Мне кажется, цветы в этом саду немного завидуют тебе.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-006",
+  "world": "garden",
+  "category": "Красота",
+  "title": "Красота · цветок 6",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её любимую фотографию.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-007",
+  "world": "garden",
+  "category": "Красота",
+  "title": "Красота · цветок 7",
+  "text": "Ты красива и в нарядный день, и в самый обычный. Особенно в самый обычный.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-008",
+  "world": "garden",
+  "category": "Красота",
+  "title": "Красота · цветок 8",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её образ, который ты запомнил.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-009",
+  "world": "garden",
+  "category": "Красота",
+  "title": "Красота · цветок 9",
+  "text": "Твоя красота — спокойная и настоящая. Её не нужно ничем доказывать.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-010",
+  "world": "garden",
+  "category": "Красота",
+  "title": "Красота · цветок 10",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её красоту без макияжа.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-011",
+  "world": "garden",
+  "category": "Красота",
+  "title": "Красота · цветок 11",
+  "text": "Иногда я смотрю на твою фотографию дольше, чем собирался. Каждый раз.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-012",
+  "world": "garden",
+  "category": "Красота",
+  "title": "Красота · цветок 12",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: как она выглядит, когда смеётся.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-013",
+  "world": "garden",
+  "category": "Красота",
+  "title": "Красота · цветок 13",
+  "text": "Ты красивая даже тогда, когда сама так не думаешь. Особенно тогда.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-014",
+  "world": "garden",
+  "category": "Красота",
+  "title": "Красота · цветок 14",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её стиль в одежде.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-015",
+  "world": "garden",
+  "category": "Красота",
+  "title": "Красота · цветок 15",
+  "text": "В тебе есть что-то, что не помещается ни в одну камеру.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-016",
+  "world": "garden",
+  "category": "Красота",
+  "title": "Красота · цветок 16",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её руки или жест.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-017",
+  "world": "garden",
+  "category": "Красота",
+  "title": "Красота · цветок 17",
+  "text": "Если бы красоту измеряли в цветах, этот сад был бы слишком маленьким.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-018",
+  "world": "garden",
+  "category": "Красота",
+  "title": "Красота · цветок 18",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её красоту на видеозвонке.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-019",
+  "world": "garden",
+  "category": "Красота",
+  "title": "Красота · цветок 19",
+  "text": "Ты прекрасна так естественно, будто это совсем ничего тебе не стоит.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-020",
+  "world": "garden",
+  "category": "Красота",
+  "title": "Красота · цветок 20",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: момент, когда она показалась тебе особенно красивой.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-021",
+  "world": "garden",
+  "category": "Доброе сердце",
+  "title": "Доброе сердце · цветок 1",
+  "text": "У тебя очень доброе сердце. Это видно по тому, как ты говоришь о других.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-022",
+  "world": "garden",
+  "category": "Доброе сердце",
+  "title": "Доброе сердце · цветок 2",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: как она утешила кого-то.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-023",
+  "world": "garden",
+  "category": "Доброе сердце",
+  "title": "Доброе сердце · цветок 3",
+  "text": "Твоё сердце — одно из самых красивых, что я знаю.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-024",
+  "world": "garden",
+  "category": "Доброе сердце",
+  "title": "Доброе сердце · цветок 4",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её отношение к животным.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-025",
+  "world": "garden",
+  "category": "Доброе сердце",
+  "title": "Доброе сердце · цветок 5",
+  "text": "Ты умеешь сочувствовать по-настоящему, а не из вежливости.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-026",
+  "world": "garden",
+  "category": "Доброе сердце",
+  "title": "Доброе сердце · цветок 6",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её поступок ради семьи.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-027",
+  "world": "garden",
+  "category": "Доброе сердце",
+  "title": "Доброе сердце · цветок 7",
+  "text": "В твоём сердце много места — для людей, для животных, для мечтаний.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-028",
+  "world": "garden",
+  "category": "Доброе сердце",
+  "title": "Доброе сердце · цветок 8",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: как она поддерживает подруг.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-029",
+  "world": "garden",
+  "category": "Доброе сердце",
+  "title": "Доброе сердце · цветок 9",
+  "text": "Рядом с твоей добротой хочется оттаять.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-030",
+  "world": "garden",
+  "category": "Доброе сердце",
+  "title": "Доброе сердце · цветок 10",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её помощь, о которой никто не просил.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-031",
+  "world": "garden",
+  "category": "Доброе сердце",
+  "title": "Доброе сердце · цветок 11",
+  "text": "Мне кажется, у твоего сердца есть свой мягкий свет.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-032",
+  "world": "garden",
+  "category": "Доброе сердце",
+  "title": "Доброе сердце · цветок 12",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её сочувствие в конкретной истории.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-033",
+  "world": "garden",
+  "category": "Доброе сердце",
+  "title": "Доброе сердце · цветок 13",
+  "text": "Ты из тех, кто замечает, когда другому плохо. Это редкий дар.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-034",
+  "world": "garden",
+  "category": "Доброе сердце",
+  "title": "Доброе сердце · цветок 14",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её доброе слово тебе в трудный день.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-035",
+  "world": "garden",
+  "category": "Доброе сердце",
+  "title": "Доброе сердце · цветок 15",
+  "text": "Твоё сердце большое, но, пожалуйста, оставляй в нём место и для себя.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-036",
+  "world": "garden",
+  "category": "Доброе сердце",
+  "title": "Доброе сердце · цветок 16",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: что она делает для других без благодарности.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-037",
+  "world": "garden",
+  "category": "Доброе сердце",
+  "title": "Доброе сердце · цветок 17",
+  "text": "С таким сердцем, как у тебя, мир становится чуточку бережнее.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-038",
+  "world": "garden",
+  "category": "Доброе сердце",
+  "title": "Доброе сердце · цветок 18",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её прощение.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-039",
+  "world": "garden",
+  "category": "Доброе сердце",
+  "title": "Доброе сердце · цветок 19",
+  "text": "Твоя доброта — не роль. Это ты.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-040",
+  "world": "garden",
+  "category": "Доброе сердце",
+  "title": "Доброе сердце · цветок 20",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её доброту, которую ты увидел впервые.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-041",
+  "world": "garden",
+  "category": "Ум",
+  "title": "Ум · цветок 1",
+  "text": "Мне нравится, как ты думаешь. Правда нравится.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-042",
+  "world": "garden",
+  "category": "Ум",
+  "title": "Ум · цветок 2",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её мысль, которая тебя удивила.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-043",
+  "world": "garden",
+  "category": "Ум",
+  "title": "Ум · цветок 3",
+  "text": "С тобой интересно говорить — о серьёзном и о глупостях одинаково.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-044",
+  "world": "garden",
+  "category": "Ум",
+  "title": "Ум · цветок 4",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её успехи в учёбе или работе.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-045",
+  "world": "garden",
+  "category": "Ум",
+  "title": "Ум · цветок 5",
+  "text": "Ты умная, и при этом никогда не используешь ум, чтобы кого-то задеть.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-046",
+  "world": "garden",
+  "category": "Ум",
+  "title": "Ум · цветок 6",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её совет, оказавшийся верным.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-047",
+  "world": "garden",
+  "category": "Ум",
+  "title": "Ум · цветок 7",
+  "text": "Твои мысли часто оказываются глубже, чем я ожидал.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-048",
+  "world": "garden",
+  "category": "Ум",
+  "title": "Ум · цветок 8",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: тему, в которой она разбирается лучше тебя.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-049",
+  "world": "garden",
+  "category": "Ум",
+  "title": "Ум · цветок 9",
+  "text": "Ты умеешь видеть суть там, где другие путаются в мелочах.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-050",
+  "world": "garden",
+  "category": "Ум",
+  "title": "Ум · цветок 10",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её смешную, но умную шутку.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-051",
+  "world": "garden",
+  "category": "Ум",
+  "title": "Ум · цветок 11",
+  "text": "Мне нравится, что ты задаёшь вопросы. Это признак живого ума.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-052",
+  "world": "garden",
+  "category": "Ум",
+  "title": "Ум · цветок 12",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её решение сложной ситуации.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-053",
+  "world": "garden",
+  "category": "Ум",
+  "title": "Ум · цветок 13",
+  "text": "Иногда ты говоришь одну фразу — и я думаю о ней весь день.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-054",
+  "world": "garden",
+  "category": "Ум",
+  "title": "Ум · цветок 14",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: книгу или фильм, о которых она рассуждала.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-055",
+  "world": "garden",
+  "category": "Ум",
+  "title": "Ум · цветок 15",
+  "text": "Твой ум красивый. Да, так тоже бывает.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-056",
+  "world": "garden",
+  "category": "Ум",
+  "title": "Ум · цветок 16",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её стратегию в игре.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-057",
+  "world": "garden",
+  "category": "Ум",
+  "title": "Ум · цветок 17",
+  "text": "Ты учишься и растёшь, и мне очень нравится наблюдать за этим.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-058",
+  "world": "garden",
+  "category": "Ум",
+  "title": "Ум · цветок 18",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её вопрос, заставивший задуматься.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-059",
+  "world": "garden",
+  "category": "Ум",
+  "title": "Ум · цветок 19",
+  "text": "С тобой хочется спорить только для того, чтобы услышать твои аргументы.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-060",
+  "world": "garden",
+  "category": "Ум",
+  "title": "Ум · цветок 20",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её интуицию.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-061",
+  "world": "garden",
+  "category": "Сила характера",
+  "title": "Сила характера · цветок 1",
+  "text": "У тебя есть характер — и это прекрасно.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-062",
+  "world": "garden",
+  "category": "Сила характера",
+  "title": "Сила характера · цветок 2",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: случай, когда она отстояла себя.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-063",
+  "world": "garden",
+  "category": "Сила характера",
+  "title": "Сила характера · цветок 3",
+  "text": "Ты умеешь стоять на своём, оставаясь при этом мягкой.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-064",
+  "world": "garden",
+  "category": "Сила характера",
+  "title": "Сила характера · цветок 4",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её решимость в цели.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-065",
+  "world": "garden",
+  "category": "Сила характера",
+  "title": "Сила характера · цветок 5",
+  "text": "Твоя сила не громкая, но очень надёжная.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-066",
+  "world": "garden",
+  "category": "Сила характера",
+  "title": "Сила характера · цветок 6",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её стойкость в трудный период.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-067",
+  "world": "garden",
+  "category": "Сила характера",
+  "title": "Сила характера · цветок 7",
+  "text": "Мне нравится, что ты знаешь, чего хочешь.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-068",
+  "world": "garden",
+  "category": "Сила характера",
+  "title": "Сила характера · цветок 8",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её принцип, который ты уважаешь.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-069",
+  "world": "garden",
+  "category": "Сила характера",
+  "title": "Сила характера · цветок 9",
+  "text": "Ты не сдаёшься так легко, как тебе иногда кажется.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-070",
+  "world": "garden",
+  "category": "Сила характера",
+  "title": "Сила характера · цветок 10",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: как она справляется с расстоянием.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-071",
+  "world": "garden",
+  "category": "Сила характера",
+  "title": "Сила характера · цветок 11",
+  "text": "В тебе есть упрямство в хорошем смысле — то, что двигает вперёд.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-072",
+  "world": "garden",
+  "category": "Сила характера",
+  "title": "Сила характера · цветок 12",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её смелое «нет».",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-073",
+  "world": "garden",
+  "category": "Сила характера",
+  "title": "Сила характера · цветок 13",
+  "text": "Ты умеешь говорить «нет», когда нужно. Это тоже сила.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-074",
+  "world": "garden",
+  "category": "Сила характера",
+  "title": "Сила характера · цветок 14",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её дисциплину.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-075",
+  "world": "garden",
+  "category": "Сила характера",
+  "title": "Сила характера · цветок 15",
+  "text": "Ты переживаешь трудности и остаёшься собой. Это очень много.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-076",
+  "world": "garden",
+  "category": "Сила характера",
+  "title": "Сила характера · цветок 16",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её умение начать заново.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-077",
+  "world": "garden",
+  "category": "Сила характера",
+  "title": "Сила характера · цветок 17",
+  "text": "Твой характер — как крепкий стебель у нежного цветка.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-078",
+  "world": "garden",
+  "category": "Сила характера",
+  "title": "Сила характера · цветок 18",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её честность, когда было трудно.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-079",
+  "world": "garden",
+  "category": "Сила характера",
+  "title": "Сила характера · цветок 19",
+  "text": "Я уважаю тебя. Это не менее важно, чем любить.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-080",
+  "world": "garden",
+  "category": "Сила характера",
+  "title": "Сила характера · цветок 20",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её упрямство в хорошем смысле.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-081",
+  "world": "garden",
+  "category": "Нежность",
+  "title": "Нежность · цветок 1",
+  "text": "Твоя нежность — как утренний свет сквозь занавеску.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-082",
+  "world": "garden",
+  "category": "Нежность",
+  "title": "Нежность · цветок 2",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её нежное прозвище для тебя.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-083",
+  "world": "garden",
+  "category": "Нежность",
+  "title": "Нежность · цветок 3",
+  "text": "Ты умеешь говорить нежно даже о сложном.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-084",
+  "world": "garden",
+  "category": "Нежность",
+  "title": "Нежность · цветок 4",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её ласковое сообщение.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-085",
+  "world": "garden",
+  "category": "Нежность",
+  "title": "Нежность · цветок 5",
+  "text": "В тебе столько мягкости, что рядом невозможно оставаться колючим.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-086",
+  "world": "garden",
+  "category": "Нежность",
+  "title": "Нежность · цветок 6",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: как она говорит с Локи.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-087",
+  "world": "garden",
+  "category": "Нежность",
+  "title": "Нежность · цветок 7",
+  "text": "Нежность — твоя суперсила, о которой ты, возможно, даже не знаешь.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-088",
+  "world": "garden",
+  "category": "Нежность",
+  "title": "Нежность · цветок 8",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её нежность в голосе.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-089",
+  "world": "garden",
+  "category": "Нежность",
+  "title": "Нежность · цветок 9",
+  "text": "Мне нравится, как ты умеешь быть ласковой без лишних слов.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-090",
+  "world": "garden",
+  "category": "Нежность",
+  "title": "Нежность · цветок 10",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её заботливое утреннее сообщение.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-091",
+  "world": "garden",
+  "category": "Нежность",
+  "title": "Нежность · цветок 11",
+  "text": "Твои нежные сообщения я перечитываю чаще, чем признаюсь.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-092",
+  "world": "garden",
+  "category": "Нежность",
+  "title": "Нежность · цветок 12",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её объятие, о котором ты мечтаешь.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-093",
+  "world": "garden",
+  "category": "Нежность",
+  "title": "Нежность · цветок 13",
+  "text": "Твоя нежность делает мир вокруг чуть мягче.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-094",
+  "world": "garden",
+  "category": "Нежность",
+  "title": "Нежность · цветок 14",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её мягкую реакцию на твою ошибку.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-095",
+  "world": "garden",
+  "category": "Нежность",
+  "title": "Нежность · цветок 15",
+  "text": "Ты нежная и сильная одновременно. Это красивое сочетание.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-096",
+  "world": "garden",
+  "category": "Нежность",
+  "title": "Нежность · цветок 16",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её нежность к детям или животным.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-097",
+  "world": "garden",
+  "category": "Нежность",
+  "title": "Нежность · цветок 17",
+  "text": "Даже твоё «спокойной ночи» звучит как маленькая забота.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-098",
+  "world": "garden",
+  "category": "Нежность",
+  "title": "Нежность · цветок 18",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её «я скучаю».",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-099",
+  "world": "garden",
+  "category": "Нежность",
+  "title": "Нежность · цветок 19",
+  "text": "Береги свою нежность. Она очень ценная.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-100",
+  "world": "garden",
+  "category": "Нежность",
+  "title": "Нежность · цветок 20",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её нежный смайлик.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-101",
+  "world": "garden",
+  "category": "Вкус и стиль",
+  "title": "Вкус и стиль · цветок 1",
+  "text": "У тебя есть свой стиль — его невозможно спутать.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-102",
+  "world": "garden",
+  "category": "Вкус и стиль",
+  "title": "Вкус и стиль · цветок 2",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её любимую одежду.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-103",
+  "world": "garden",
+  "category": "Вкус и стиль",
+  "title": "Вкус и стиль · цветок 3",
+  "text": "Мне нравится, что ты выбираешь то, что нравится тебе, а не то, что модно.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-104",
+  "world": "garden",
+  "category": "Вкус и стиль",
+  "title": "Вкус и стиль · цветок 4",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её любимую музыку.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-105",
+  "world": "garden",
+  "category": "Вкус и стиль",
+  "title": "Вкус и стиль · цветок 5",
+  "text": "В твоих вкусах есть что-то очень цельное и красивое.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-106",
+  "world": "garden",
+  "category": "Вкус и стиль",
+  "title": "Вкус и стиль · цветок 6",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её любимый цвет.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-107",
+  "world": "garden",
+  "category": "Вкус и стиль",
+  "title": "Вкус и стиль · цветок 7",
+  "text": "Ты умеешь превращать мелочи в что-то особенное.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-108",
+  "world": "garden",
+  "category": "Вкус и стиль",
+  "title": "Вкус и стиль · цветок 8",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её любимые фильмы или сериалы.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-109",
+  "world": "garden",
+  "category": "Вкус и стиль",
+  "title": "Вкус и стиль · цветок 9",
+  "text": "Мне интересно всё, что тебе нравится, — потому что это выбрала ты.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-110",
+  "world": "garden",
+  "category": "Вкус и стиль",
+  "title": "Вкус и стиль · цветок 10",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её эстетику в соцсетях.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-111",
+  "world": "garden",
+  "category": "Вкус и стиль",
+  "title": "Вкус и стиль · цветок 11",
+  "text": "Твой вкус — это продолжение твоего характера.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-112",
+  "world": "garden",
+  "category": "Вкус и стиль",
+  "title": "Вкус и стиль · цветок 12",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её любимый персонаж в Genshin.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-113",
+  "world": "garden",
+  "category": "Вкус и стиль",
+  "title": "Вкус и стиль · цветок 13",
+  "text": "Ты умеешь видеть красоту там, где другие проходят мимо.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-114",
+  "world": "garden",
+  "category": "Вкус и стиль",
+  "title": "Вкус и стиль · цветок 14",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её аватар или скин в Roblox.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-115",
+  "world": "garden",
+  "category": "Вкус и стиль",
+  "title": "Вкус и стиль · цветок 15",
+  "text": "Если бы этот сад проектировала ты, он был бы ещё красивее.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-116",
+  "world": "garden",
+  "category": "Вкус и стиль",
+  "title": "Вкус и стиль · цветок 16",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её любимые цветы.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-117",
+  "world": "garden",
+  "category": "Вкус и стиль",
+  "title": "Вкус и стиль · цветок 17",
+  "text": "Мне нравится твоя манера писать — её я узнаю из тысячи.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-118",
+  "world": "garden",
+  "category": "Вкус и стиль",
+  "title": "Вкус и стиль · цветок 18",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её любимый аромат.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-119",
+  "world": "garden",
+  "category": "Вкус и стиль",
+  "title": "Вкус и стиль · цветок 19",
+  "text": "У тебя чутьё на всё красивое. И на хороших людей тоже, надеюсь.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-120",
+  "world": "garden",
+  "category": "Вкус и стиль",
+  "title": "Вкус и стиль · цветок 20",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её почерк или манеру писать.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-121",
+  "world": "garden",
+  "category": "Таланты",
+  "title": "Таланты · цветок 1",
+  "text": "У тебя больше талантов, чем ты сама замечаешь.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-122",
+  "world": "garden",
+  "category": "Таланты",
+  "title": "Таланты · цветок 2",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: то, что у неё получается лучше всего.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-123",
+  "world": "garden",
+  "category": "Таланты",
+  "title": "Таланты · цветок 3",
+  "text": "Мне нравится смотреть, как ты делаешь то, что умеешь.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-124",
+  "world": "garden",
+  "category": "Таланты",
+  "title": "Таланты · цветок 4",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её творческое хобби.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-125",
+  "world": "garden",
+  "category": "Таланты",
+  "title": "Таланты · цветок 5",
+  "text": "Ты талантлива — и это не комплимент, а наблюдение.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-126",
+  "world": "garden",
+  "category": "Таланты",
+  "title": "Таланты · цветок 6",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её успех, которым она поделилась.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-127",
+  "world": "garden",
+  "category": "Таланты",
+  "title": "Таланты · цветок 7",
+  "text": "Когда ты увлечена, у тебя получается удивительно.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-128",
+  "world": "garden",
+  "category": "Таланты",
+  "title": "Таланты · цветок 8",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её умение готовить или что-то мастерить.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-129",
+  "world": "garden",
+  "category": "Таланты",
+  "title": "Таланты · цветок 9",
+  "text": "Ты умеешь учиться — а это, пожалуй, главный талант из всех.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-130",
+  "world": "garden",
+  "category": "Таланты",
+  "title": "Таланты · цветок 10",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её игровое мастерство.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-131",
+  "world": "garden",
+  "category": "Таланты",
+  "title": "Таланты · цветок 11",
+  "text": "Я верю, что у тебя получится всё, за что ты возьмёшься всерьёз.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-132",
+  "world": "garden",
+  "category": "Таланты",
+  "title": "Таланты · цветок 12",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её способность к языкам или учёбе.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-133",
+  "world": "garden",
+  "category": "Таланты",
+  "title": "Таланты · цветок 13",
+  "text": "Мне нравится твоя способность разбираться в новом.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-134",
+  "world": "garden",
+  "category": "Таланты",
+  "title": "Таланты · цветок 14",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её талант слушать.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-135",
+  "world": "garden",
+  "category": "Таланты",
+  "title": "Таланты · цветок 15",
+  "text": "Даже в играх видно, какая ты сообразительная.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-136",
+  "world": "garden",
+  "category": "Таланты",
+  "title": "Таланты · цветок 16",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её фотографии.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-137",
+  "world": "garden",
+  "category": "Таланты",
+  "title": "Таланты · цветок 17",
+  "text": "Твои таланты заслуживают того, чтобы их видели.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-138",
+  "world": "garden",
+  "category": "Таланты",
+  "title": "Таланты · цветок 18",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её умение организовать.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-139",
+  "world": "garden",
+  "category": "Таланты",
+  "title": "Таланты · цветок 19",
+  "text": "Ты не обязана быть лучшей во всём — ты и так замечательная.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-140",
+  "world": "garden",
+  "category": "Таланты",
+  "title": "Таланты · цветок 20",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: талант, который она в себе ещё не замечает.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-141",
+  "world": "garden",
+  "category": "Как ты относишься к людям",
+  "title": "Как ты относишься к людям · цветок 1",
+  "text": "Ты бережно относишься к людям — это видно в мелочах.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-142",
+  "world": "garden",
+  "category": "Как ты относишься к людям",
+  "title": "Как ты относишься к людям · цветок 2",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её отношение к маме или семье.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-143",
+  "world": "garden",
+  "category": "Как ты относишься к людям",
+  "title": "Как ты относишься к людям · цветок 3",
+  "text": "Мне нравится, как ты говоришь о своих близких.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-144",
+  "world": "garden",
+  "category": "Как ты относишься к людям",
+  "title": "Как ты относишься к людям · цветок 4",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её лучшую подругу и их дружбу.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-145",
+  "world": "garden",
+  "category": "Как ты относишься к людям",
+  "title": "Как ты относишься к людям · цветок 5",
+  "text": "Ты умеешь быть верной. Это очень редкое качество.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-146",
+  "world": "garden",
+  "category": "Как ты относишься к людям",
+  "title": "Как ты относишься к людям · цветок 6",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: как она общается с незнакомыми.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-147",
+  "world": "garden",
+  "category": "Как ты относишься к людям",
+  "title": "Как ты относишься к людям · цветок 7",
+  "text": "Рядом с тобой людям хочется быть лучше.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-148",
+  "world": "garden",
+  "category": "Как ты относишься к людям",
+  "title": "Как ты относишься к людям · цветок 8",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её верность.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-149",
+  "world": "garden",
+  "category": "Как ты относишься к людям",
+  "title": "Как ты относишься к людям · цветок 9",
+  "text": "Ты не судишь поспешно — и за это тебе доверяют.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-150",
+  "world": "garden",
+  "category": "Как ты относишься к людям",
+  "title": "Как ты относишься к людям · цветок 10",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её такт.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-151",
+  "world": "garden",
+  "category": "Как ты относишься к людям",
+  "title": "Как ты относишься к людям · цветок 11",
+  "text": "Ты умеешь радоваться за других искренне.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-152",
+  "world": "garden",
+  "category": "Как ты относишься к людям",
+  "title": "Как ты относишься к людям · цветок 12",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: как она мирится после ссоры.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-153",
+  "world": "garden",
+  "category": "Как ты относишься к людям",
+  "title": "Как ты относишься к людям · цветок 13",
+  "text": "Ты помнишь важное о людях. Это знак настоящего внимания.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-154",
+  "world": "garden",
+  "category": "Как ты относишься к людям",
+  "title": "Как ты относишься к людям · цветок 14",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её умение слушать.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-155",
+  "world": "garden",
+  "category": "Как ты относишься к людям",
+  "title": "Как ты относишься к людям · цветок 15",
+  "text": "Ты умеешь прощать, но не позволяешь себя обижать. Это мудро.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-156",
+  "world": "garden",
+  "category": "Как ты относишься к людям",
+  "title": "Как ты относишься к людям · цветок 16",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её внимание к деталям о людях.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-157",
+  "world": "garden",
+  "category": "Как ты относишься к людям",
+  "title": "Как ты относишься к людям · цветок 17",
+  "text": "С тобой людям безопасно быть собой.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-158",
+  "world": "garden",
+  "category": "Как ты относишься к людям",
+  "title": "Как ты относишься к людям · цветок 18",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её щедрость.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-159",
+  "world": "garden",
+  "category": "Как ты относишься к людям",
+  "title": "Как ты относишься к людям · цветок 19",
+  "text": "Твоё отношение к людям делает тебя очень красивой.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-160",
+  "world": "garden",
+  "category": "Как ты относишься к людям",
+  "title": "Как ты относишься к людям · цветок 20",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её уважение к чужим границам.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-161",
+  "world": "garden",
+  "category": "Твоя энергия",
+  "title": "Твоя энергия · цветок 1",
+  "text": "От тебя исходит какая-то особенная, светлая энергия.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-162",
+  "world": "garden",
+  "category": "Твоя энергия",
+  "title": "Твоя энергия · цветок 2",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её настроение по утрам.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-163",
+  "world": "garden",
+  "category": "Твоя энергия",
+  "title": "Твоя энергия · цветок 3",
+  "text": "Когда ты в хорошем настроении, это чувствуется даже через экран.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-164",
+  "world": "garden",
+  "category": "Твоя энергия",
+  "title": "Твоя энергия · цветок 4",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её энергию на звонках.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-165",
+  "world": "garden",
+  "category": "Твоя энергия",
+  "title": "Твоя энергия · цветок 5",
+  "text": "Ты умеешь заражать своей радостью.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-166",
+  "world": "garden",
+  "category": "Твоя энергия",
+  "title": "Твоя энергия · цветок 6",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её энтузиазм в новом деле.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-167",
+  "world": "garden",
+  "category": "Твоя энергия",
+  "title": "Твоя энергия · цветок 7",
+  "text": "Твоя энергия — как весенний ветер: свежая и тёплая.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-168",
+  "world": "garden",
+  "category": "Твоя энергия",
+  "title": "Твоя энергия · цветок 8",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её смех в весёлый вечер.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-169",
+  "world": "garden",
+  "category": "Твоя энергия",
+  "title": "Твоя энергия · цветок 9",
+  "text": "С тобой хочется что-то делать, куда-то идти, о чём-то мечтать.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-170",
+  "world": "garden",
+  "category": "Твоя энергия",
+  "title": "Твоя энергия · цветок 10",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её реакцию на сюрпризы.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-171",
+  "world": "garden",
+  "category": "Твоя энергия",
+  "title": "Твоя энергия · цветок 11",
+  "text": "Даже твоя усталость какая-то милая. Но, пожалуйста, отдыхай.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-172",
+  "world": "garden",
+  "category": "Твоя энергия",
+  "title": "Твоя энергия · цветок 12",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её энергию в играх.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-173",
+  "world": "garden",
+  "category": "Твоя энергия",
+  "title": "Твоя энергия · цветок 13",
+  "text": "Ты приносишь жизнь в любой разговор.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-174",
+  "world": "garden",
+  "category": "Твоя энергия",
+  "title": "Твоя энергия · цветок 14",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её вдохновение в любимом деле.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-175",
+  "world": "garden",
+  "category": "Твоя энергия",
+  "title": "Твоя энергия · цветок 15",
+  "text": "Мне нравится, как ты загораешься, когда тебе что-то интересно.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-176",
+  "world": "garden",
+  "category": "Твоя энергия",
+  "title": "Твоя энергия · цветок 16",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её спокойную энергию по вечерам.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-177",
+  "world": "garden",
+  "category": "Твоя энергия",
+  "title": "Твоя энергия · цветок 17",
+  "text": "Твоя энергия — как солнце в этом саду. Без неё ничего бы не выросло.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-178",
+  "world": "garden",
+  "category": "Твоя энергия",
+  "title": "Твоя энергия · цветок 18",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её азарт.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-179",
+  "world": "garden",
+  "category": "Твоя энергия",
+  "title": "Твоя энергия · цветок 19",
+  "text": "Ты умеешь быть и шумной, и тихой — и обе тебе идут.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-180",
+  "world": "garden",
+  "category": "Твоя энергия",
+  "title": "Твоя энергия · цветок 20",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её живость в переписке.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-181",
+  "world": "garden",
+  "category": "Просто ты",
+  "title": "Просто ты · цветок 1",
+  "text": "Ты — замечательная. Без всяких «но».",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-182",
+  "world": "garden",
+  "category": "Просто ты",
+  "title": "Просто ты · цветок 2",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: что ты любишь в ней больше всего.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-183",
+  "world": "garden",
+  "category": "Просто ты",
+  "title": "Просто ты · цветок 3",
+  "text": "Мне не нужно никаких причин, чтобы восхищаться тобой. Но их всё равно много.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-184",
+  "world": "garden",
+  "category": "Просто ты",
+  "title": "Просто ты · цветок 4",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её мелочь, которую больше никто не заметит.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-185",
+  "world": "garden",
+  "category": "Просто ты",
+  "title": "Просто ты · цветок 5",
+  "text": "Ты прекрасна именно такой, какая ты есть сейчас.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-186",
+  "world": "garden",
+  "category": "Просто ты",
+  "title": "Просто ты · цветок 6",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: почему ты выбрал её.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-187",
+  "world": "garden",
+  "category": "Просто ты",
+  "title": "Просто ты · цветок 7",
+  "text": "Ты — мой любимый человек. Это и есть комплимент.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-188",
+  "world": "garden",
+  "category": "Просто ты",
+  "title": "Просто ты · цветок 8",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: что бы ты сказал ей прямо сейчас.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-189",
+  "world": "garden",
+  "category": "Просто ты",
+  "title": "Просто ты · цветок 9",
+  "text": "В тебе нет ничего, что нужно было бы исправлять, чтобы тебя любить.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-190",
+  "world": "garden",
+  "category": "Просто ты",
+  "title": "Просто ты · цветок 10",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её главное качество.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-191",
+  "world": "garden",
+  "category": "Просто ты",
+  "title": "Просто ты · цветок 11",
+  "text": "Ты — это лучшее, что случилось со мной благодаря одному комментарию.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-192",
+  "world": "garden",
+  "category": "Просто ты",
+  "title": "Просто ты · цветок 12",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: что ты чувствуешь, думая о ней.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-193",
+  "world": "garden",
+  "category": "Просто ты",
+  "title": "Просто ты · цветок 13",
+  "text": "Ты достойна всех цветов этого сада и всех садов мира.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-194",
+  "world": "garden",
+  "category": "Просто ты",
+  "title": "Просто ты · цветок 14",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её особенность, которая тебя покорила.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-195",
+  "world": "garden",
+  "category": "Просто ты",
+  "title": "Просто ты · цветок 15",
+  "text": "Просто знай: ты очень хорошая.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-196",
+  "world": "garden",
+  "category": "Просто ты",
+  "title": "Просто ты · цветок 16",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: что она значит для тебя.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-197",
+  "world": "garden",
+  "category": "Просто ты",
+  "title": "Просто ты · цветок 17",
+  "text": "Каждый цветок здесь вырос из одной мысли: ты удивительная.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-198",
+  "world": "garden",
+  "category": "Просто ты",
+  "title": "Просто ты · цветок 18",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: твой любимый момент с ней.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "garden-199",
+  "world": "garden",
+  "category": "Просто ты",
+  "title": "Просто ты · цветок 19",
+  "text": "Ты — моя любимая причина улыбаться.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "garden-200",
+  "world": "garden",
+  "category": "Просто ты",
+  "title": "Просто ты · цветок 20",
+  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: одно слово, которое её описывает, — и почему.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ }
+]

@@ -1,0 +1,1502 @@
+[
+ {
+  "id": "museum-001",
+  "world": "museum",
+  "category": "Наше знакомство",
+  "title": "Комментарий, с которого всё началось",
+  "text": "Однажды я оставил комментарий в TikTok. А ты ответила. Тогда я ещё не знал, что этот маленький ответ станет началом целой вселенной.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "museum-002",
+  "world": "museum",
+  "category": "Наше знакомство",
+  "title": "Первое сообщение",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: ваше первое сообщение — скриншот и что ты почувствовал.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-003",
+  "world": "museum",
+  "category": "Наше знакомство",
+  "title": "Первое сообщение — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: ваше первое сообщение — скриншот и что ты почувствовал. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-004",
+  "world": "museum",
+  "category": "Наше знакомство",
+  "title": "Её первый ответ",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: её первый ответ на твой комментарий.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-005",
+  "world": "museum",
+  "category": "Наше знакомство",
+  "title": "Её первый ответ — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: её первый ответ на твой комментарий. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-006",
+  "world": "museum",
+  "category": "Наше знакомство",
+  "title": "Первое впечатление",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: что ты подумал о ней в самом начале.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-007",
+  "world": "museum",
+  "category": "Наше знакомство",
+  "title": "Первое впечатление — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: что ты подумал о ней в самом начале. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-008",
+  "world": "museum",
+  "category": "Наше знакомство",
+  "title": "Первый звонок",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: ваш первый голосовой или видеозвонок.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-009",
+  "world": "museum",
+  "category": "Наше знакомство",
+  "title": "Первый звонок — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: ваш первый голосовой или видеозвонок. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-010",
+  "world": "museum",
+  "category": "Наше знакомство",
+  "title": "Первая игра вместе",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: вашу первую совместную игру.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-011",
+  "world": "museum",
+  "category": "Наше знакомство",
+  "title": "Первая игра вместе — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: вашу первую совместную игру. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-012",
+  "world": "museum",
+  "category": "Наше знакомство",
+  "title": "Когда я понял",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: момент, когда ты понял, что она особенная.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-013",
+  "world": "museum",
+  "category": "Наше знакомство",
+  "title": "Когда я понял — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: момент, когда ты понял, что она особенная. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-014",
+  "world": "museum",
+  "category": "Наше знакомство",
+  "title": "Первое «доброе утро»",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: первое утреннее сообщение.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-015",
+  "world": "museum",
+  "category": "Наше знакомство",
+  "title": "Первое «доброе утро» — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: первое утреннее сообщение. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-016",
+  "world": "museum",
+  "category": "Наше знакомство",
+  "title": "Первая фотография",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: первое её фото, которое ты увидел (если она не против).",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-017",
+  "world": "museum",
+  "category": "Наше знакомство",
+  "title": "Первая фотография — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: первое её фото, которое ты увидел (если она не против). Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-018",
+  "world": "museum",
+  "category": "Наше знакомство",
+  "title": "Первое признание",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: день, когда вы признались друг другу.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-019",
+  "world": "museum",
+  "category": "Наше знакомство",
+  "title": "Первое признание — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: день, когда вы признались друг другу. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-020",
+  "world": "museum",
+  "category": "Наше знакомство",
+  "title": "Её профиль",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: что было в её профиле, когда вы познакомились.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-021",
+  "world": "museum",
+  "category": "Наше знакомство",
+  "title": "Её профиль — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: что было в её профиле, когда вы познакомились. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-022",
+  "world": "museum",
+  "category": "Наше знакомство",
+  "title": "Первый общий мем",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: самый первый мем, которым вы обменялись.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-023",
+  "world": "museum",
+  "category": "Наше знакомство",
+  "title": "Первый общий мем — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: самый первый мем, которым вы обменялись. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-024",
+  "world": "museum",
+  "category": "Наше знакомство",
+  "title": "Дата знакомства",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: точную дату знакомства и почему она важна.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-025",
+  "world": "museum",
+  "category": "Наше знакомство",
+  "title": "Дата знакомства — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: точную дату знакомства и почему она важна. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-026",
+  "world": "museum",
+  "category": "Смешные моменты",
+  "title": "Приключения в Roblox",
+  "text": "Сколько раз мы терялись, падали и смеялись в Roblox — не сосчитать. Этот зал хранит все эти нелепые и прекрасные моменты.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "museum-027",
+  "world": "museum",
+  "category": "Смешные моменты",
+  "title": "Самая нелепая ошибка в игре",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: смешной провал в Genshin или Roblox.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-028",
+  "world": "museum",
+  "category": "Смешные моменты",
+  "title": "Самая нелепая ошибка в игре — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: смешной провал в Genshin или Roblox. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-029",
+  "world": "museum",
+  "category": "Смешные моменты",
+  "title": "Опечатка века",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: смешную опечатку в переписке.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-030",
+  "world": "museum",
+  "category": "Смешные моменты",
+  "title": "Опечатка века — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: смешную опечатку в переписке. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-031",
+  "world": "museum",
+  "category": "Смешные моменты",
+  "title": "Локи против звонка",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: смешной случай с Локи во время звонка.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-032",
+  "world": "museum",
+  "category": "Смешные моменты",
+  "title": "Локи против звонка — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: смешной случай с Локи во время звонка. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-033",
+  "world": "museum",
+  "category": "Смешные моменты",
+  "title": "Внутренняя шутка",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: историю вашей главной внутренней шутки.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-034",
+  "world": "museum",
+  "category": "Смешные моменты",
+  "title": "Внутренняя шутка — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: историю вашей главной внутренней шутки. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-035",
+  "world": "museum",
+  "category": "Смешные моменты",
+  "title": "Неловкий момент",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: неловкую ситуацию, над которой вы потом смеялись.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-036",
+  "world": "museum",
+  "category": "Смешные моменты",
+  "title": "Неловкий момент — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: неловкую ситуацию, над которой вы потом смеялись. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-037",
+  "world": "museum",
+  "category": "Смешные моменты",
+  "title": "Голосовое сообщение",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: смешное голосовое, которое ты сохранил.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-038",
+  "world": "museum",
+  "category": "Смешные моменты",
+  "title": "Голосовое сообщение — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: смешное голосовое, которое ты сохранил. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-039",
+  "world": "museum",
+  "category": "Смешные моменты",
+  "title": "Путаница с часовыми поясами",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: смешную путаницу из-за разницы во времени.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-040",
+  "world": "museum",
+  "category": "Смешные моменты",
+  "title": "Путаница с часовыми поясами — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: смешную путаницу из-за разницы во времени. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-041",
+  "world": "museum",
+  "category": "Смешные моменты",
+  "title": "Её лучшая шутка",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: её шутку, которая тебя рассмешила сильнее всего.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-042",
+  "world": "museum",
+  "category": "Смешные моменты",
+  "title": "Её лучшая шутка — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: её шутку, которая тебя рассмешила сильнее всего. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-043",
+  "world": "museum",
+  "category": "Смешные моменты",
+  "title": "Мем года",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: мем, который вы пересылали друг другу чаще всего.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-044",
+  "world": "museum",
+  "category": "Смешные моменты",
+  "title": "Мем года — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: мем, который вы пересылали друг другу чаще всего. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-045",
+  "world": "museum",
+  "category": "Смешные моменты",
+  "title": "Смех до слёз",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: момент, когда вы не могли перестать смеяться.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-046",
+  "world": "museum",
+  "category": "Смешные моменты",
+  "title": "Смех до слёз — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: момент, когда вы не могли перестать смеяться. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-047",
+  "world": "museum",
+  "category": "Смешные моменты",
+  "title": "Смешное прозвище",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: историю смешного прозвища.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-048",
+  "world": "museum",
+  "category": "Смешные моменты",
+  "title": "Смешное прозвище — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: историю смешного прозвища. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-049",
+  "world": "museum",
+  "category": "Смешные моменты",
+  "title": "Неудачный сюрприз",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: сюрприз, который пошёл не по плану, но стал смешным.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-050",
+  "world": "museum",
+  "category": "Смешные моменты",
+  "title": "Неудачный сюрприз — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: сюрприз, который пошёл не по плану, но стал смешным. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-051",
+  "world": "museum",
+  "category": "Маленькие радости",
+  "title": "Путешествия по Тейвату",
+  "text": "Наши вечера в Genshin — маленькая радость, которую я очень люблю. Мы исследуем один мир вместе, даже если в реальном между нами тысячи километров.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "museum-052",
+  "world": "museum",
+  "category": "Маленькие радости",
+  "title": "Портрет Локи",
+  "text": "Почётный экспонат музея — твой кот Локи. Хранитель уюта, главный по мурчанию и, наверное, самый важный зритель наших звонков.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "museum-053",
+  "world": "museum",
+  "category": "Маленькие радости",
+  "title": "Любимый персонаж",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: её любимого персонажа и почему.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-054",
+  "world": "museum",
+  "category": "Маленькие радости",
+  "title": "Любимый персонаж — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: её любимого персонажа и почему. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-055",
+  "world": "museum",
+  "category": "Маленькие радости",
+  "title": "Песня для двоих",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: песню, которая ассоциируется у вас друг с другом.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-056",
+  "world": "museum",
+  "category": "Маленькие радости",
+  "title": "Песня для двоих — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: песню, которая ассоциируется у вас друг с другом. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-057",
+  "world": "museum",
+  "category": "Маленькие радости",
+  "title": "Её любимое лакомство",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: то, что она любит есть или пить.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-058",
+  "world": "museum",
+  "category": "Маленькие радости",
+  "title": "Её любимое лакомство — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: то, что она любит есть или пить. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-059",
+  "world": "museum",
+  "category": "Маленькие радости",
+  "title": "Маленький подарок",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: небольшой подарок, который вы сделали друг другу.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-060",
+  "world": "museum",
+  "category": "Маленькие радости",
+  "title": "Маленький подарок — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: небольшой подарок, который вы сделали друг другу. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-061",
+  "world": "museum",
+  "category": "Маленькие радости",
+  "title": "Скриншот на память",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: любимый скриншот из вашей игры.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-062",
+  "world": "museum",
+  "category": "Маленькие радости",
+  "title": "Скриншот на память — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: любимый скриншот из вашей игры. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-063",
+  "world": "museum",
+  "category": "Маленькие радости",
+  "title": "Вечерний ритуал",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: вашу маленькую ежедневную традицию.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-064",
+  "world": "museum",
+  "category": "Маленькие радости",
+  "title": "Вечерний ритуал — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: вашу маленькую ежедневную традицию. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-065",
+  "world": "museum",
+  "category": "Маленькие радости",
+  "title": "Любимый стикер",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: её любимый стикер или эмодзи.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-066",
+  "world": "museum",
+  "category": "Маленькие радости",
+  "title": "Любимый стикер — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: её любимый стикер или эмодзи. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-067",
+  "world": "museum",
+  "category": "Маленькие радости",
+  "title": "Тёплая фотография",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: фото, которое она прислала просто так.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-068",
+  "world": "museum",
+  "category": "Маленькие радости",
+  "title": "Тёплая фотография — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: фото, которое она прислала просто так. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-069",
+  "world": "museum",
+  "category": "Маленькие радости",
+  "title": "Общий сериал или фильм",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: что вы смотрели или обсуждали вместе.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-070",
+  "world": "museum",
+  "category": "Маленькие радости",
+  "title": "Общий сериал или фильм — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: что вы смотрели или обсуждали вместе. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-071",
+  "world": "museum",
+  "category": "Маленькие радости",
+  "title": "Её любимая погода",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: погоду, в которую она счастливее всего.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-072",
+  "world": "museum",
+  "category": "Маленькие радости",
+  "title": "Её любимая погода — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: погоду, в которую она счастливее всего. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-073",
+  "world": "museum",
+  "category": "Маленькие радости",
+  "title": "Утро с хорошими новостями",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: день, когда она поделилась радостью первой с тобой.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-074",
+  "world": "museum",
+  "category": "Маленькие радости",
+  "title": "Утро с хорошими новостями — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: день, когда она поделилась радостью первой с тобой. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-075",
+  "world": "museum",
+  "category": "Маленькие радости",
+  "title": "Наш уголок",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: место (в игре или в жизни), которое стало вашим.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-076",
+  "world": "museum",
+  "category": "Дорогие воспоминания",
+  "title": "Карта двух городов",
+  "text": "Между нами тысячи километров: ты в России, я в Америке. Но на этой карте они совсем короткие — всего одна светящаяся линия.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "museum-077",
+  "world": "museum",
+  "category": "Дорогие воспоминания",
+  "title": "Самый тёплый вечер",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: вечер, который ты хотел бы прожить снова.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-078",
+  "world": "museum",
+  "category": "Дорогие воспоминания",
+  "title": "Самый тёплый вечер — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: вечер, который ты хотел бы прожить снова. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-079",
+  "world": "museum",
+  "category": "Дорогие воспоминания",
+  "title": "Слова, которые я храню",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: её фразу, которую ты помнишь дословно.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-080",
+  "world": "museum",
+  "category": "Дорогие воспоминания",
+  "title": "Слова, которые я храню — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: её фразу, которую ты помнишь дословно. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-081",
+  "world": "museum",
+  "category": "Дорогие воспоминания",
+  "title": "Трудный день, который мы прошли",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: трудный период, который вы пережили вместе (без лишних подробностей).",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-082",
+  "world": "museum",
+  "category": "Дорогие воспоминания",
+  "title": "Трудный день, который мы прошли — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: трудный период, который вы пережили вместе (без лишних подробностей). Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-083",
+  "world": "museum",
+  "category": "Дорогие воспоминания",
+  "title": "Момент гордости",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: день, когда ты особенно гордился ею.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-084",
+  "world": "museum",
+  "category": "Дорогие воспоминания",
+  "title": "Момент гордости — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: день, когда ты особенно гордился ею. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-085",
+  "world": "museum",
+  "category": "Дорогие воспоминания",
+  "title": "Её поддержка",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: момент, когда она поддержала тебя больше всего.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-086",
+  "world": "museum",
+  "category": "Дорогие воспоминания",
+  "title": "Её поддержка — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: момент, когда она поддержала тебя больше всего. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-087",
+  "world": "museum",
+  "category": "Дорогие воспоминания",
+  "title": "Наше обещание",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: обещание, которое вы дали друг другу.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-088",
+  "world": "museum",
+  "category": "Дорогие воспоминания",
+  "title": "Наше обещание — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: обещание, которое вы дали друг другу. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-089",
+  "world": "museum",
+  "category": "Дорогие воспоминания",
+  "title": "Первое «скучаю»",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: первый раз, когда она сказала, что скучает.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-090",
+  "world": "museum",
+  "category": "Дорогие воспоминания",
+  "title": "Первое «скучаю» — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: первый раз, когда она сказала, что скучает. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-091",
+  "world": "museum",
+  "category": "Дорогие воспоминания",
+  "title": "Первое «люблю»",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: первый раз, когда прозвучало это слово.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-092",
+  "world": "museum",
+  "category": "Дорогие воспоминания",
+  "title": "Первое «люблю» — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: первый раз, когда прозвучало это слово. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-093",
+  "world": "museum",
+  "category": "Дорогие воспоминания",
+  "title": "Её голос в важный момент",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: звонок, который много для тебя значил.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-094",
+  "world": "museum",
+  "category": "Дорогие воспоминания",
+  "title": "Её голос в важный момент — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: звонок, который много для тебя значил. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-095",
+  "world": "museum",
+  "category": "Дорогие воспоминания",
+  "title": "Подарок от неё",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: подарок или знак внимания от неё.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-096",
+  "world": "museum",
+  "category": "Дорогие воспоминания",
+  "title": "Подарок от неё — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: подарок или знак внимания от неё. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-097",
+  "world": "museum",
+  "category": "Дорогие воспоминания",
+  "title": "Сон о встрече",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: сон или мечту о вашей встрече.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-098",
+  "world": "museum",
+  "category": "Дорогие воспоминания",
+  "title": "Сон о встрече — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: сон или мечту о вашей встрече. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-099",
+  "world": "museum",
+  "category": "Дорогие воспоминания",
+  "title": "Фотография двух экранов",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: скриншот вашего видеозвонка.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-100",
+  "world": "museum",
+  "category": "Дорогие воспоминания",
+  "title": "Фотография двух экранов — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: скриншот вашего видеозвонка. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-101",
+  "world": "museum",
+  "category": "Наши разговоры",
+  "title": "Звонки через часовые пояса",
+  "text": "У тебя ночь, у меня день — а мы всё равно разговариваем. Эти вечерние звонки — одна из самых тёплых вещей в моей жизни.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "museum-102",
+  "world": "museum",
+  "category": "Наши разговоры",
+  "title": "Разговор до утра",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: самый долгий разговор.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-103",
+  "world": "museum",
+  "category": "Наши разговоры",
+  "title": "Разговор до утра — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: самый долгий разговор. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-104",
+  "world": "museum",
+  "category": "Наши разговоры",
+  "title": "Разговор о будущем",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: что вы говорили о будущем.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-105",
+  "world": "museum",
+  "category": "Наши разговоры",
+  "title": "Разговор о будущем — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: что вы говорили о будущем. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-106",
+  "world": "museum",
+  "category": "Наши разговоры",
+  "title": "Её вопрос",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: вопрос, который она задала и заставила задуматься.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-107",
+  "world": "museum",
+  "category": "Наши разговоры",
+  "title": "Её вопрос — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: вопрос, который она задала и заставила задуматься. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-108",
+  "world": "museum",
+  "category": "Наши разговоры",
+  "title": "Признание в переписке",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: важное признание в чате.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-109",
+  "world": "museum",
+  "category": "Наши разговоры",
+  "title": "Признание в переписке — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: важное признание в чате. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-110",
+  "world": "museum",
+  "category": "Наши разговоры",
+  "title": "Спор, который мы решили",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: спор, после которого вы стали ближе.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-111",
+  "world": "museum",
+  "category": "Наши разговоры",
+  "title": "Спор, который мы решили — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: спор, после которого вы стали ближе. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-112",
+  "world": "museum",
+  "category": "Наши разговоры",
+  "title": "Разговор о детстве",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: её историю из детства.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-113",
+  "world": "museum",
+  "category": "Наши разговоры",
+  "title": "Разговор о детстве — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: её историю из детства. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-114",
+  "world": "museum",
+  "category": "Наши разговоры",
+  "title": "Разговор о мечтах",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: о чём вы мечтали вслух.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-115",
+  "world": "museum",
+  "category": "Наши разговоры",
+  "title": "Разговор о мечтах — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: о чём вы мечтали вслух. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-116",
+  "world": "museum",
+  "category": "Наши разговоры",
+  "title": "Тихий звонок",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: звонок, где вы почти молчали, но было хорошо.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-117",
+  "world": "museum",
+  "category": "Наши разговоры",
+  "title": "Тихий звонок — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: звонок, где вы почти молчали, но было хорошо. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-118",
+  "world": "museum",
+  "category": "Наши разговоры",
+  "title": "Её совет",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: совет, который она тебе дала.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-119",
+  "world": "museum",
+  "category": "Наши разговоры",
+  "title": "Её совет — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: совет, который она тебе дала. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-120",
+  "world": "museum",
+  "category": "Наши разговоры",
+  "title": "Словечки",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: ваши словечки, понятные только вам.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-121",
+  "world": "museum",
+  "category": "Наши разговоры",
+  "title": "Словечки — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: ваши словечки, понятные только вам. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-122",
+  "world": "museum",
+  "category": "Наши разговоры",
+  "title": "Голосовое на ночь",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: голосовое пожелание спокойной ночи.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-123",
+  "world": "museum",
+  "category": "Наши разговоры",
+  "title": "Голосовое на ночь — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: голосовое пожелание спокойной ночи. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-124",
+  "world": "museum",
+  "category": "Наши разговоры",
+  "title": "Разговор о Локи",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: разговор, в котором главным героем был Локи.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-125",
+  "world": "museum",
+  "category": "Наши разговоры",
+  "title": "Разговор о Локи — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: разговор, в котором главным героем был Локи. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-126",
+  "world": "museum",
+  "category": "Особенные дни",
+  "title": "День, которого ещё не было",
+  "text": "Самый особенный экспонат этого зала пока пуст. Он ждёт дня, когда мы впервые увидимся вживую.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": false
+ },
+ {
+  "id": "museum-127",
+  "world": "museum",
+  "category": "Особенные дни",
+  "title": "День рождения",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: как вы отмечали её день рождения на расстоянии.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-128",
+  "world": "museum",
+  "category": "Особенные дни",
+  "title": "День рождения — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: как вы отмечали её день рождения на расстоянии. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-129",
+  "world": "museum",
+  "category": "Особенные дни",
+  "title": "Наша годовщина",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: дату, которую вы считаете своей.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-130",
+  "world": "museum",
+  "category": "Особенные дни",
+  "title": "Наша годовщина — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: дату, которую вы считаете своей. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-131",
+  "world": "museum",
+  "category": "Особенные дни",
+  "title": "Новый год",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: Новый год с разницей во времени.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-132",
+  "world": "museum",
+  "category": "Особенные дни",
+  "title": "Новый год — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: Новый год с разницей во времени. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-133",
+  "world": "museum",
+  "category": "Особенные дни",
+  "title": "День, когда всё получилось",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: её успех, который вы праздновали.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-134",
+  "world": "museum",
+  "category": "Особенные дни",
+  "title": "День, когда всё получилось — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: её успех, который вы праздновали. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-135",
+  "world": "museum",
+  "category": "Особенные дни",
+  "title": "День сюрприза",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: сюрприз, который ты ей сделал.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-136",
+  "world": "museum",
+  "category": "Особенные дни",
+  "title": "День сюрприза — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: сюрприз, который ты ей сделал. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-137",
+  "world": "museum",
+  "category": "Особенные дни",
+  "title": "День её сюрприза",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: сюрприз, который она сделала тебе.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-138",
+  "world": "museum",
+  "category": "Особенные дни",
+  "title": "День её сюрприза — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: сюрприз, который она сделала тебе. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-139",
+  "world": "museum",
+  "category": "Особенные дни",
+  "title": "Праздник в игре",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: праздник, который вы отметили в игре.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-140",
+  "world": "museum",
+  "category": "Особенные дни",
+  "title": "Праздник в игре — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: праздник, который вы отметили в игре. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-141",
+  "world": "museum",
+  "category": "Особенные дни",
+  "title": "Первый месяц",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: как вы отметили первый месяц или первую памятную дату.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-142",
+  "world": "museum",
+  "category": "Особенные дни",
+  "title": "Первый месяц — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: как вы отметили первый месяц или первую памятную дату. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-143",
+  "world": "museum",
+  "category": "Особенные дни",
+  "title": "День без причины",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: обычный день, который вдруг стал особенным.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-144",
+  "world": "museum",
+  "category": "Особенные дни",
+  "title": "День без причины — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: обычный день, который вдруг стал особенным. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-145",
+  "world": "museum",
+  "category": "Особенные дни",
+  "title": "День этого сайта",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: день, когда она впервые открыла эту вселенную.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-146",
+  "world": "museum",
+  "category": "Особенные дни",
+  "title": "День этого сайта — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: день, когда она впервые открыла эту вселенную. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-147",
+  "world": "museum",
+  "category": "Особенные дни",
+  "title": "День встречи",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: день, когда вы наконец увидитесь — заполни, когда он наступит.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-148",
+  "world": "museum",
+  "category": "Особенные дни",
+  "title": "День встречи — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: день, когда вы наконец увидитесь — заполни, когда он наступит. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-149",
+  "world": "museum",
+  "category": "Особенные дни",
+  "title": "Будущий особенный день",
+  "text": "[ЗАГОТОВКА — фото] Добавь фотографию в папку public/photos/ и впиши путь в optionalImage. Подпись к экспонату: день, о котором вы мечтаете вместе.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ },
+ {
+  "id": "museum-150",
+  "world": "museum",
+  "category": "Особенные дни",
+  "title": "Будущий особенный день — история",
+  "text": "[ЗАГОТОВКА — история] Расскажи своими словами: день, о котором вы мечтаете вместе. Можно указать дату в optionalDate.",
+  "optionalImage": null,
+  "optionalDate": null,
+  "isPlaceholder": true
+ }
+]
