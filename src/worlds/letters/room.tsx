@@ -1,8 +1,9 @@
 /* Интерьер Дома писем: комната, шкафы с книгами, стол, свечи, лампа, шторы, лунный луч. */
-import { useEffect, useMemo, useRef } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { useFrame } from '@react-three/fiber';
 import * as THREE from 'three';
 import { mergeGeometries } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
+import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
 import { rng } from '../../lib/rng';
 import { lathe } from '../geo';
 import { bookSpine, paper, planks, rug, wallpaper, wood } from '../textures';
@@ -438,13 +439,81 @@ export function RainGlass() {
   );
 }
 
-/** Стопки писем: конверты с бумажной текстурой, лентой и сургучной печатью. */
+const BASE = import.meta.env.BASE_URL;
+const STEP = 0.024;
+let bundleLoad: Promise<THREE.Object3D | null> | null = null;
+/** Модель связки писем (сделана в Blender). Если файл не загрузился — остаётся запасная процедурная стопка. */
+function loadBundle() {
+  bundleLoad ??= new GLTFLoader().loadAsync(`${BASE}models/letter_bundle.glb`).then((g) => g.scene).catch(() => null);
+  return bundleLoad;
+}
+
+/** Одна связка писем: n конвертов, лента с бантом и сургучная печать цвета категории. */
+function Bundle({ model, n, color, open }: { model: THREE.Object3D; n: number; color: string; open: boolean }) {
+  const obj = useMemo(() => {
+    const o = model.clone(true);
+    const tint = new Map<string, THREE.MeshStandardMaterial>();
+    o.traverse((c) => {
+      const m = c as THREE.Mesh;
+      if (!m.isMesh) return;
+      const mm = m.material as THREE.MeshStandardMaterial;
+      if (mm.name.startsWith('Paper')) {
+        if (!tint.has(mm.name)) { const t = mm.clone(); t.color.multiplyScalar(0.78); tint.set(mm.name, t); }
+        m.material = tint.get(mm.name)!;
+      } else if (mm.name === 'Ribbon' || mm.name === 'Wax') {
+        if (!tint.has(mm.name)) {
+          const t = mm.clone();
+          t.color = new THREE.Color(color);
+          if (mm.name === 'Ribbon') t.color.lerp(new THREE.Color('#ffffff'), 0.08);
+          else t.color.multiplyScalar(0.8);
+          tint.set(mm.name, t);
+        }
+        m.material = tint.get(mm.name)!;
+      }
+    });
+    return o;
+  }, [model, color]);
+  useEffect(() => () => {
+    const seen = new Set<THREE.Material>();
+    obj.traverse((c) => {
+      const m = (c as THREE.Mesh).material as THREE.Material | undefined;
+      if (m && (m.name === 'Ribbon' || m.name === 'Wax' || m.name.startsWith('Paper')) && !seen.has(m)) { seen.add(m); m.dispose(); }
+    });
+  }, [obj]);
+  useEffect(() => {
+    for (let k = 0; k < 5; k++) {
+      const v = k < n;
+      const e = obj.getObjectByName(`Env_${k}`); const f = obj.getObjectByName(`Flap_${k}`);
+      if (e) e.visible = v;
+      if (f) f.visible = v;
+    }
+    const band = obj.getObjectByName('Band'); const top = obj.getObjectByName('Top');
+    if (band) { band.visible = open; band.scale.y = (n * STEP + 0.006) / (5 * STEP + 0.006); }
+    if (top) { top.visible = open; top.position.y = n * STEP; }
+  }, [obj, n, open]);
+  return <primitive object={obj} />;
+}
+
+/** Стопки писем: модель из Blender (связка конвертов с лентой и сургучной печатью). */
 export function Stacks({ stacks, counts, colors }: { stacks: [number, number][]; counts: number[]; colors: string[] }) {
   const pp = paper();
+  const [model, setModel] = useState<THREE.Object3D | null>(null);
+  useEffect(() => {
+    let alive = true;
+    void loadBundle().then((m) => alive && setModel(m));
+    return () => { alive = false; };
+  }, []);
   return (
     <group>
       {stacks.map(([x, z], i) => {
         const n = Math.min(5, 1 + Math.ceil(counts[i] / 4));
+        if (model) {
+          return (
+            <group key={i} position={[x, DESK_Y + 0.003, z]} rotation={[0, (i % 3 - 1) * 0.18 + (i % 2 ? 0.1 : -0.1), 0]}>
+              <Bundle model={model} n={n} color={colors[i]} open={counts[i] > 0} />
+            </group>
+          );
+        }
         return (
           <group key={i} position={[x, DESK_Y + 0.01, z]} rotation={[0, (i % 3 - 1) * 0.18, 0]}>
             {Array.from({ length: n }, (_, k) => (

@@ -34,7 +34,7 @@ test.describe('Вселенная — основной сценарий', () => 
     await seed(page, { quality: 'low' });
     await page.goto('./#/stars');
     await page.getByTestId('random').click();
-    const dialog = page.locator('article.reader');
+    const dialog = page.locator('article.reader, article.letter-sheet');
     await expect(dialog).toBeVisible();
     await expect(dialog).toContainText('Новая мысль');
     let data = await saved(page);
@@ -45,8 +45,8 @@ test.describe('Вселенная — основной сценарий', () => 
     // повторное открытие той же записи через коллекцию
     await page.getByRole('button', { name: /Коллекция/ }).click();
     await page.locator('.item').first().click();
-    await expect(page.locator('article.reader')).toBeVisible();
-    await expect(page.locator('article.reader')).not.toContainText('Новая мысль');
+    await expect(page.locator('article.reader, article.letter-sheet')).toBeVisible();
+    await expect(page.locator('article.reader, article.letter-sheet')).not.toContainText('Новая мысль');
     data = await saved(page);
     expect(data.opened).toEqual([id]);
     expect(data.favorites).toEqual([id]);
@@ -159,7 +159,7 @@ test.describe('Вселенная — основной сценарий', () => 
       await expect(page.getByTestId(`${w}-3d`)).toBeVisible({ timeout: 15_000 });
       await page.waitForTimeout(1200);
       await page.getByTestId('random').click();
-      await expect(page.locator('article.reader')).toBeVisible({ timeout: 8000 });
+      await expect(page.locator('article.reader, article.letter-sheet')).toBeVisible({ timeout: 8000 });
       await page.keyboard.press('Escape');
     }
     expect((await saved(page)).opened).toHaveLength(5);
