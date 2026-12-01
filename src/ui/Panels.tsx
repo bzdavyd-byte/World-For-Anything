@@ -1,10 +1,10 @@
 import { useMemo, useRef, useState } from 'react';
 import { motion } from 'framer-motion';
 import { ENTRY_BY_ID } from '../content';
-import { detectQuality, store, useSave, worldProgress } from '../lib/store';
+import { allOpened, detectQuality, finalAvailable, store, useSave, worldProgress } from '../lib/store';
 import { audio } from '../lib/audio';
 import { go, ui } from '../lib/ui';
-import { WORLD_META, WORLD_ORDER, type Quality, type WorldId } from '../types';
+import { TOTAL_ENTRIES, WORLD_META, WORLD_ORDER, type Quality, type WorldId } from '../types';
 import { IconClose, IconHeart, ProgressRing } from './icons';
 
 function Sheet({ title, children, label }: { title: string; children: React.ReactNode; label: string }) {
@@ -32,6 +32,42 @@ function Sheet({ title, children, label }: { title: string; children: React.Reac
       </div>
     </>
   );
+}
+
+/** Переход к финальному острову досрочно: объясняет, что ничего не потеряется, и просит подтверждение. */
+export function FinalPanel() {
+  const data = useSave();
+  const left = TOTAL_ENTRIES - data.opened.length;
+  const goFinal = () => {
+    store.unlockFinal();
+    audio.chime('magic');
+    ui.patch({ panel: null });
+    go('infinity');
+  };
+  return (
+    <Sheet title="Дорога к финалу" label="Переход к финальному острову">
+      <p className="prose" style={{ fontSize: 17, textAlign: 'left', marginTop: 0 }}>
+        Секретный остров «Бесконечность» откроется сам, когда будут прочитаны все {TOTAL_ENTRIES} мыслей. Но читать всё подряд необязательно: если хочется, можно заглянуть туда прямо сейчас.
+      </p>
+      <p className="muted" style={{ fontSize: 14, margin: '0 0 16px' }}>
+        Открыто {data.opened.length} из {TOTAL_ENTRIES}. Оставшиеся {left} {left % 10 === 1 && left % 100 !== 11 ? 'мысль' : [2, 3, 4].includes(left % 10) && ![12, 13, 14].includes(left % 100) ? 'мысли' : 'мыслей'} никуда не денутся: к ним можно вернуться в любой момент, а остров останется на карте.
+      </p>
+      <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}>
+        <button className="btn primary" onClick={goFinal} data-testid="final-confirm">✦ Перейти к финалу</button>
+        <button className="btn" onClick={() => ui.patch({ panel: null })}>Продолжить путешествие</button>
+      </div>
+    </Sheet>
+  );
+}
+
+/** Нажатие «К финалу»: если остров уже доступен — летим туда, иначе спрашиваем подтверждение. */
+export function toFinal() {
+  if (finalAvailable(store.get())) {
+    audio.chime('soft');
+    go('infinity');
+  } else {
+    ui.patch({ panel: 'final' });
+  }
 }
 
 export function CollectionPanel() {
@@ -141,7 +177,6 @@ export function SettingsPanel() {
         <button aria-pressed={!s.qualityAuto && s.quality === 'medium'} onClick={() => setQ('medium')}>Medium</button>
         <button aria-pressed={!s.qualityAuto && s.quality === 'low'} onClick={() => setQ('low')}>Low · 2D</button>
       </div>
-      <div className="row"><div className="label">Кинематографические эффекты<small>Свечение, отражения и цветокоррекция. Работают только в режиме High</small></div><Switch on={s.postfx} onChange={(v) => upd({ postfx: v })} label="Кинематографические эффекты" /></div>
       <div className="row"><div className="label">Меньше анимаций<small>Спокойные переходы без полётов камеры</small></div><Switch on={s.reducedMotion} onChange={(v) => upd({ reducedMotion: v })} label="Меньше анимаций" /></div>
       <div className="row"><div className="label">Громкость</div><input type="range" min={0} max={1} step={0.05} value={s.volume} onChange={(e) => upd({ volume: +e.target.value })} aria-label="Громкость" /></div>
       <div className="row"><div className="label">Музыка</div><Switch on={s.music} onChange={(v) => upd({ music: v })} label="Музыка" /></div>
@@ -154,6 +189,10 @@ export function SettingsPanel() {
           <button className="btn" onClick={() => fileRef.current?.click()}>Импорт</button>
           <input ref={fileRef} type="file" accept="application/json,.json" hidden onChange={(e) => { void doImport(e.target.files?.[0]); e.target.value = ''; }} />
         </div>
+      </div>
+      <div className="row">
+        <div className="label">Финальный остров<small>{allOpened(data) ? 'Открыт: все мысли прочитаны' : data.finalUnlocked ? 'Открыт досрочно' : 'Можно открыть, не читая все мысли'}</small></div>
+        <button className="btn" onClick={() => { ui.patch({ panel: null }); toFinal(); }}>✦ К финалу</button>
       </div>
       <div className="row"><div className="label">Вступление</div><button className="btn" onClick={() => { ui.patch({ panel: null }); go('intro'); }}>Посмотреть снова</button></div>
       <div className="row" style={{ flexWrap: 'wrap' }}>

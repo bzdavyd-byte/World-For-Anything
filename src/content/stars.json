@@ -1,3002 +1,3002 @@
 [
- {
-  "id": "star-001",
-  "world": "stars",
-  "category": "Тепло",
-  "title": "Созвездие «Тепло» · звезда 1",
-  "text": "Рядом с мыслью о тебе даже самый холодный день становится немного теплее.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-002",
-  "world": "stars",
-  "category": "Тепло",
-  "title": "Созвездие «Тепло» · звезда 2",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: момент, когда тебе стало тепло от её слов.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-003",
-  "world": "stars",
-  "category": "Тепло",
-  "title": "Созвездие «Тепло» · звезда 3",
-  "text": "Ты умеешь согревать, даже не пытаясь. Просто тем, что ты есть.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-004",
-  "world": "stars",
-  "category": "Тепло",
-  "title": "Созвездие «Тепло» · звезда 4",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её привычку, от которой становится уютно.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-005",
-  "world": "stars",
-  "category": "Тепло",
-  "title": "Созвездие «Тепло» · звезда 5",
-  "text": "Иногда я думаю о тебе — и внутри будто зажигается маленькая лампа.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-006",
-  "world": "stars",
-  "category": "Тепло",
-  "title": "Созвездие «Тепло» · звезда 6",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: как она поддержала тебя в холодный день.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-007",
-  "world": "stars",
-  "category": "Тепло",
-  "title": "Созвездие «Тепло» · звезда 7",
-  "text": "Тепло, которое ты оставляешь после разговора, держится у меня очень долго.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-008",
-  "world": "stars",
-  "category": "Тепло",
-  "title": "Созвездие «Тепло» · звезда 8",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: тёплое сообщение от неё, которое ты помнишь.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-009",
-  "world": "stars",
-  "category": "Тепло",
-  "title": "Созвездие «Тепло» · звезда 9",
-  "text": "С тобой я перестаю мёрзнуть изнутри. Это трудно объяснить, но это правда.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-010",
-  "world": "stars",
-  "category": "Тепло",
-  "title": "Созвездие «Тепло» · звезда 10",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: то, как она заботится о близких.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-011",
-  "world": "stars",
-  "category": "Тепло",
-  "title": "Созвездие «Тепло» · звезда 11",
-  "text": "Мне кажется, у тебя есть свой собственный маленький климат — и он очень тёплый.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-012",
-  "world": "stars",
-  "category": "Тепло",
-  "title": "Созвездие «Тепло» · звезда 12",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её жест или фразу, которые согревают.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-013",
-  "world": "stars",
-  "category": "Тепло",
-  "title": "Созвездие «Тепло» · звезда 13",
-  "text": "Даже расстояние не умеет остудить то, что я чувствую, когда думаю о тебе.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-014",
-  "world": "stars",
-  "category": "Тепло",
-  "title": "Созвездие «Тепло» · звезда 14",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: вечер, когда ты почувствовал её тепло особенно сильно.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-015",
-  "world": "stars",
-  "category": "Тепло",
-  "title": "Созвездие «Тепло» · звезда 15",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: что именно в ней ощущается как тепло.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-016",
-  "world": "stars",
-  "category": "Улыбка",
-  "title": "Созвездие «Улыбка» · звезда 1",
-  "text": "Твоя улыбка — одна из тех вещей, ради которых хочется, чтобы день не заканчивался.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-017",
-  "world": "stars",
-  "category": "Улыбка",
-  "title": "Созвездие «Улыбка» · звезда 2",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её улыбку на конкретной фотографии.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-018",
-  "world": "stars",
-  "category": "Улыбка",
-  "title": "Созвездие «Улыбка» · звезда 3",
-  "text": "Я бы хотел собирать твои улыбки, как другие собирают открытки.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-019",
-  "world": "stars",
-  "category": "Улыбка",
-  "title": "Созвездие «Улыбка» · звезда 4",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: момент, когда ты рассмешил её впервые.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-020",
-  "world": "stars",
-  "category": "Улыбка",
-  "title": "Созвездие «Улыбка» · звезда 5",
-  "text": "Когда ты улыбаешься, мне начинает казаться, что всё правда будет хорошо.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-021",
-  "world": "stars",
-  "category": "Улыбка",
-  "title": "Созвездие «Улыбка» · звезда 6",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: как меняется её лицо, когда она улыбается.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-022",
-  "world": "stars",
-  "category": "Улыбка",
-  "title": "Созвездие «Улыбка» · звезда 7",
-  "text": "Есть улыбки вежливые, а есть настоящие. Твоя — настоящая.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-023",
-  "world": "stars",
-  "category": "Улыбка",
-  "title": "Созвездие «Улыбка» · звезда 8",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: то, что вызывает у неё самую искреннюю улыбку.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-024",
-  "world": "stars",
-  "category": "Улыбка",
-  "title": "Созвездие «Улыбка» · звезда 9",
-  "text": "Мне хочется быть причиной хотя бы одной твоей улыбки каждый день.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-025",
-  "world": "stars",
-  "category": "Улыбка",
-  "title": "Созвездие «Улыбка» · звезда 10",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её улыбку, которую ты помнишь лучше всего.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-026",
-  "world": "stars",
-  "category": "Улыбка",
-  "title": "Созвездие «Улыбка» · звезда 11",
-  "text": "Твоя улыбка умеет делать то, чего не умеют слова.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-027",
-  "world": "stars",
-  "category": "Улыбка",
-  "title": "Созвездие «Улыбка» · звезда 12",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её смайлик или эмодзи, который всегда тебя радует.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-028",
-  "world": "stars",
-  "category": "Улыбка",
-  "title": "Созвездие «Улыбка» · звезда 13",
-  "text": "Если бы улыбки светились, ты была бы видна из космоса.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-029",
-  "world": "stars",
-  "category": "Улыбка",
-  "title": "Созвездие «Улыбка» · звезда 14",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: улыбку во время звонка, которую ты запомнил.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-030",
-  "world": "stars",
-  "category": "Улыбка",
-  "title": "Созвездие «Улыбка» · звезда 15",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: чем её улыбка отличается от всех остальных.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-031",
-  "world": "stars",
-  "category": "Голос",
-  "title": "Созвездие «Голос» · звезда 1",
-  "text": "Когда я слышу твой голос после долгого дня, всё внутри становится на свои места.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-032",
-  "world": "stars",
-  "category": "Голос",
-  "title": "Созвездие «Голос» · звезда 2",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: какой у неё голос, когда она сонная.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-033",
-  "world": "stars",
-  "category": "Голос",
-  "title": "Созвездие «Голос» · звезда 3",
-  "text": "Мне нравится, что твой голос можно узнать из тысячи.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-034",
-  "world": "stars",
-  "category": "Голос",
-  "title": "Созвездие «Голос» · звезда 4",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: фразу, которую она говорит особенно мило.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-035",
-  "world": "stars",
-  "category": "Голос",
-  "title": "Созвездие «Голос» · звезда 5",
-  "text": "Иногда я просто вспоминаю, как ты говоришь, — и становится спокойнее.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-036",
-  "world": "stars",
-  "category": "Голос",
-  "title": "Созвездие «Голос» · звезда 6",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её голос, когда она рассказывает о любимом.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-037",
-  "world": "stars",
-  "category": "Голос",
-  "title": "Созвездие «Голос» · звезда 7",
-  "text": "Наши вечерние звонки — когда у тебя уже ночь, а у меня ещё день, — я храню как маленькие сокровища.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-038",
-  "world": "stars",
-  "category": "Голос",
-  "title": "Созвездие «Голос» · звезда 8",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: голосовое сообщение, которое ты сохранил.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-039",
-  "world": "stars",
-  "category": "Голос",
-  "title": "Созвездие «Голос» · звезда 9",
-  "text": "Твой голос — лучший звук, который может раздаться в моих наушниках.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-040",
-  "world": "stars",
-  "category": "Голос",
-  "title": "Созвездие «Голос» · звезда 10",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: как она произносит твоё имя.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-041",
-  "world": "stars",
-  "category": "Голос",
-  "title": "Созвездие «Голос» · звезда 11",
-  "text": "Даже через тысячи километров твой голос звучит так, будто ты совсем рядом.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-042",
-  "world": "stars",
-  "category": "Голос",
-  "title": "Созвездие «Голос» · звезда 12",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: интонацию, по которой ты понимаешь её настроение.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-043",
-  "world": "stars",
-  "category": "Голос",
-  "title": "Созвездие «Голос» · звезда 13",
-  "text": "Хочется, чтобы у каждого был человек, чей голос ощущается как дом. У меня он есть.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-044",
-  "world": "stars",
-  "category": "Голос",
-  "title": "Созвездие «Голос» · звезда 14",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: песню, которую она напевала.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-045",
-  "world": "stars",
-  "category": "Голос",
-  "title": "Созвездие «Голос» · звезда 15",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: первый раз, когда ты услышал её голос.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-046",
-  "world": "stars",
-  "category": "Смех",
-  "title": "Созвездие «Смех» · звезда 1",
-  "text": "Твой смех — это звук, который хочется поставить на повтор.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-047",
-  "world": "stars",
-  "category": "Смех",
-  "title": "Созвездие «Смех» · звезда 2",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: самую смешную ситуацию, когда она не могла перестать смеяться.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-048",
-  "world": "stars",
-  "category": "Смех",
-  "title": "Созвездие «Смех» · звезда 3",
-  "text": "Когда ты смеёшься, я тоже начинаю смеяться, даже если не понял шутку.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-049",
-  "world": "stars",
-  "category": "Смех",
-  "title": "Созвездие «Смех» · звезда 4",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: шутку, над которой вы смеялись вместе.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-050",
-  "world": "stars",
-  "category": "Смех",
-  "title": "Созвездие «Смех» · звезда 5",
-  "text": "Мне кажется, мир становится чуть добрее каждый раз, когда ты смеёшься.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-051",
-  "world": "stars",
-  "category": "Смех",
-  "title": "Созвездие «Смех» · звезда 6",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: как звучит её смех — опиши своими словами.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-052",
-  "world": "stars",
-  "category": "Смех",
-  "title": "Созвездие «Смех» · звезда 7",
-  "text": "Твой смех заразительный — и это лучшая зараза на свете.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-053",
-  "world": "stars",
-  "category": "Смех",
-  "title": "Созвездие «Смех» · звезда 8",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: момент в игре, когда она смеялась.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-054",
-  "world": "stars",
-  "category": "Смех",
-  "title": "Созвездие «Смех» · звезда 9",
-  "text": "Я люблю моменты, когда мы смеёмся над какой-то ерундой и не можем остановиться.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-055",
-  "world": "stars",
-  "category": "Смех",
-  "title": "Созвездие «Смех» · звезда 10",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её смешное слово или выражение.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-056",
-  "world": "stars",
-  "category": "Смех",
-  "title": "Созвездие «Смех» · звезда 11",
-  "text": "Если бы я мог дарить что-то каждый день, я бы дарил тебе поводы смеяться.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-057",
-  "world": "stars",
-  "category": "Смех",
-  "title": "Созвездие «Смех» · звезда 12",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: когда вы смеялись в 3 часа ночи (у неё).",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-058",
-  "world": "stars",
-  "category": "Смех",
-  "title": "Созвездие «Смех» · звезда 13",
-  "text": "Твой смех делает обычный вечер особенным.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-059",
-  "world": "stars",
-  "category": "Смех",
-  "title": "Созвездие «Смех» · звезда 14",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: мем, который стал вашим.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-060",
-  "world": "stars",
-  "category": "Смех",
-  "title": "Созвездие «Смех» · звезда 15",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: как она смеётся над собственными шутками.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-061",
-  "world": "stars",
-  "category": "Доброта",
-  "title": "Созвездие «Доброта» · звезда 1",
-  "text": "В тебе много доброты — такой тихой, без показухи, настоящей.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-062",
-  "world": "stars",
-  "category": "Доброта",
-  "title": "Созвездие «Доброта» · звезда 2",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: случай, когда она помогла кому-то.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-063",
-  "world": "stars",
-  "category": "Доброта",
-  "title": "Созвездие «Доброта» · звезда 3",
-  "text": "Твоя доброта не громкая, но её невозможно не заметить.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-064",
-  "world": "stars",
-  "category": "Доброта",
-  "title": "Созвездие «Доброта» · звезда 4",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её доброе отношение к Локи или другим животным.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-065",
-  "world": "stars",
-  "category": "Доброта",
-  "title": "Созвездие «Доброта» · звезда 5",
-  "text": "Ты умеешь быть мягкой к другим. Пожалуйста, будь такой же мягкой к себе.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-066",
-  "world": "stars",
-  "category": "Доброта",
-  "title": "Созвездие «Доброта» · звезда 6",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: доброе дело, о котором она даже не рассказывала.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-067",
-  "world": "stars",
-  "category": "Доброта",
-  "title": "Созвездие «Доброта» · звезда 7",
-  "text": "Мне кажется, доброта — это твоё естественное состояние.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-068",
-  "world": "stars",
-  "category": "Доброта",
-  "title": "Созвездие «Доброта» · звезда 8",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: как она относится к друзьям.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-069",
-  "world": "stars",
-  "category": "Доброта",
-  "title": "Созвездие «Доброта» · звезда 9",
-  "text": "От твоей доброты хочется самому становиться лучше.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-070",
-  "world": "stars",
-  "category": "Доброта",
-  "title": "Созвездие «Доброта» · звезда 10",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: момент, когда она была добра к тебе без причины.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-071",
-  "world": "stars",
-  "category": "Доброта",
-  "title": "Созвездие «Доброта» · звезда 11",
-  "text": "Ты доказываешь, что быть доброй — это не слабость, а сила.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-072",
-  "world": "stars",
-  "category": "Доброта",
-  "title": "Созвездие «Доброта» · звезда 12",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её доброту к незнакомым людям.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-073",
-  "world": "stars",
-  "category": "Доброта",
-  "title": "Созвездие «Доброта» · звезда 13",
-  "text": "Мир, в котором есть такие люди, как ты, мне нравится больше.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-074",
-  "world": "stars",
-  "category": "Доброта",
-  "title": "Созвездие «Доброта» · звезда 14",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: что она делает, когда кому-то плохо.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-075",
-  "world": "stars",
-  "category": "Доброта",
-  "title": "Созвездие «Доброта» · звезда 15",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её доброе слово, которое тебе запомнилось.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-076",
-  "world": "stars",
-  "category": "Искренность",
-  "title": "Созвездие «Искренность» · звезда 1",
-  "text": "С тобой можно быть настоящим — и это огромная редкость.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-077",
-  "world": "stars",
-  "category": "Искренность",
-  "title": "Созвездие «Искренность» · звезда 2",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: момент, когда она была с тобой очень честна.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-078",
-  "world": "stars",
-  "category": "Искренность",
-  "title": "Созвездие «Искренность» · звезда 3",
-  "text": "Мне нравится, что ты не притворяешься. Ни передо мной, ни перед собой.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-079",
-  "world": "stars",
-  "category": "Искренность",
-  "title": "Созвездие «Искренность» · звезда 4",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её признание, которое много для тебя значило.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-080",
-  "world": "stars",
-  "category": "Искренность",
-  "title": "Созвездие «Искренность» · звезда 5",
-  "text": "Твоя искренность — как чистое окно: через неё видно всё самое красивое.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-081",
-  "world": "stars",
-  "category": "Искренность",
-  "title": "Созвездие «Искренность» · звезда 6",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: как она говорит о своих чувствах.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-082",
-  "world": "stars",
-  "category": "Искренность",
-  "title": "Созвездие «Искренность» · звезда 7",
-  "text": "Когда ты что-то говоришь, я знаю, что ты это действительно имеешь в виду.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-083",
-  "world": "stars",
-  "category": "Искренность",
-  "title": "Созвездие «Искренность» · звезда 8",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: разговор, после которого ты стал ей ещё больше доверять.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-084",
-  "world": "stars",
-  "category": "Искренность",
-  "title": "Созвездие «Искренность» · звезда 9",
-  "text": "Ты научила меня тому, что честность может быть очень нежной.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-085",
-  "world": "stars",
-  "category": "Искренность",
-  "title": "Созвездие «Искренность» · звезда 10",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её честность в трудный момент.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-086",
-  "world": "stars",
-  "category": "Искренность",
-  "title": "Созвездие «Искренность» · звезда 11",
-  "text": "В мире, где многие носят маски, ты остаёшься собой. Спасибо за это.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-087",
-  "world": "stars",
-  "category": "Искренность",
-  "title": "Созвездие «Искренность» · звезда 12",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: что ты ценишь в её прямоте.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-088",
-  "world": "stars",
-  "category": "Искренность",
-  "title": "Созвездие «Искренность» · звезда 13",
-  "text": "Твоя искренность делает каждое твоё слово ценным.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-089",
-  "world": "stars",
-  "category": "Искренность",
-  "title": "Созвездие «Искренность» · звезда 14",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её искренний комплимент тебе.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-090",
-  "world": "stars",
-  "category": "Искренность",
-  "title": "Созвездие «Искренность» · звезда 15",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: секрет, которым она с тобой поделилась (без подробностей).",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-091",
-  "world": "stars",
-  "category": "Нежность",
-  "title": "Созвездие «Нежность» · звезда 1",
-  "text": "В тебе столько нежности, что её хватило бы на целую вселенную. Поэтому я и сделал одну.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-092",
-  "world": "stars",
-  "category": "Нежность",
-  "title": "Созвездие «Нежность» · звезда 2",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её нежное слово или прозвище для тебя.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-093",
-  "world": "stars",
-  "category": "Нежность",
-  "title": "Созвездие «Нежность» · звезда 3",
-  "text": "Нежность — это не слабость. Ты это прекрасно доказываешь.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-094",
-  "world": "stars",
-  "category": "Нежность",
-  "title": "Созвездие «Нежность» · звезда 4",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: момент, когда ты почувствовал её нежность.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-095",
-  "world": "stars",
-  "category": "Нежность",
-  "title": "Созвездие «Нежность» · звезда 5",
-  "text": "Иногда одно твоё слово бывает нежнее, чем целые книги.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-096",
-  "world": "stars",
-  "category": "Нежность",
-  "title": "Созвездие «Нежность» · звезда 6",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: как она пишет «спокойной ночи».",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-097",
-  "world": "stars",
-  "category": "Нежность",
-  "title": "Созвездие «Нежность» · звезда 7",
-  "text": "Мне хочется беречь твою нежность, как берегут что-то очень хрупкое и драгоценное.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-098",
-  "world": "stars",
-  "category": "Нежность",
-  "title": "Созвездие «Нежность» · звезда 8",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её нежность к чему-то маленькому.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-099",
-  "world": "stars",
-  "category": "Нежность",
-  "title": "Созвездие «Нежность» · звезда 9",
-  "text": "Ты умеешь быть нежной даже тогда, когда тебе самой непросто.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-100",
-  "world": "stars",
-  "category": "Нежность",
-  "title": "Созвездие «Нежность» · звезда 10",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: сообщение, от которого ты растаял.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-101",
-  "world": "stars",
-  "category": "Нежность",
-  "title": "Созвездие «Нежность» · звезда 11",
-  "text": "Твоя нежность — как мягкий свет: не слепит, а согревает.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-102",
-  "world": "stars",
-  "category": "Нежность",
-  "title": "Созвездие «Нежность» · звезда 12",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её заботливое «ты поел?».",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-103",
-  "world": "stars",
-  "category": "Нежность",
-  "title": "Созвездие «Нежность» · звезда 13",
-  "text": "Рядом с твоей нежностью хочется говорить тише и думать добрее.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-104",
-  "world": "stars",
-  "category": "Нежность",
-  "title": "Созвездие «Нежность» · звезда 14",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: нежный момент во время звонка.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-105",
-  "world": "stars",
-  "category": "Нежность",
-  "title": "Созвездие «Нежность» · звезда 15",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: как она тебя успокаивает.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-106",
-  "world": "stars",
-  "category": "Свет",
-  "title": "Созвездие «Свет» · звезда 1",
-  "text": "Ты из тех людей, рядом с которыми становится светлее.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-107",
-  "world": "stars",
-  "category": "Свет",
-  "title": "Созвездие «Свет» · звезда 2",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: день, когда она осветила твоё плохое настроение.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-108",
-  "world": "stars",
-  "category": "Свет",
-  "title": "Созвездие «Свет» · звезда 3",
-  "text": "В тебе есть свет, который не гаснет даже в плохие дни. Он просто становится тише.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-109",
-  "world": "stars",
-  "category": "Свет",
-  "title": "Созвездие «Свет» · звезда 4",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: в чём проявляется её внутренний свет.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-110",
-  "world": "stars",
-  "category": "Свет",
-  "title": "Созвездие «Свет» · звезда 5",
-  "text": "Если бы у каждого человека был цвет, твой был бы похож на рассвет.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-111",
-  "world": "stars",
-  "category": "Свет",
-  "title": "Созвездие «Свет» · звезда 6",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: фотографию, где она будто светится.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-112",
-  "world": "stars",
-  "category": "Свет",
-  "title": "Созвездие «Свет» · звезда 7",
-  "text": "Иногда мне кажется, что ты светишься. Просто не все это замечают.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-113",
-  "world": "stars",
-  "category": "Свет",
-  "title": "Созвездие «Свет» · звезда 8",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её оптимизм в конкретной ситуации.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-114",
-  "world": "stars",
-  "category": "Свет",
-  "title": "Созвездие «Свет» · звезда 9",
-  "text": "Твой свет не нужно доказывать — его просто видно.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-115",
-  "world": "stars",
-  "category": "Свет",
-  "title": "Созвездие «Свет» · звезда 10",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: как она меняет атмосферу вокруг.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-116",
-  "world": "stars",
-  "category": "Свет",
-  "title": "Созвездие «Свет» · звезда 11",
-  "text": "Каждая звезда в этом небе — немного о тебе. Но ни одна не светит так, как ты.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-117",
-  "world": "stars",
-  "category": "Свет",
-  "title": "Созвездие «Свет» · звезда 12",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: что ты почувствовал, когда впервые её увидел.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-118",
-  "world": "stars",
-  "category": "Свет",
-  "title": "Созвездие «Свет» · звезда 13",
-  "text": "Даже в самую тёмную ночь я знаю, где-то есть ты, — и это уже свет.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-119",
-  "world": "stars",
-  "category": "Свет",
-  "title": "Созвездие «Свет» · звезда 14",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её светлую мечту.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-120",
-  "world": "stars",
-  "category": "Свет",
-  "title": "Созвездие «Свет» · звезда 15",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: момент, когда ты понял, какой она светлый человек.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-121",
-  "world": "stars",
-  "category": "Сила",
-  "title": "Созвездие «Сила» · звезда 1",
-  "text": "Ты сильнее, чем думаешь. Я видел это много раз.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-122",
-  "world": "stars",
-  "category": "Сила",
-  "title": "Созвездие «Сила» · звезда 2",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: трудность, с которой она справилась.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-123",
-  "world": "stars",
-  "category": "Сила",
-  "title": "Созвездие «Сила» · звезда 3",
-  "text": "Твоя сила — не в том, чтобы никогда не уставать, а в том, что ты продолжаешь.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-124",
-  "world": "stars",
-  "category": "Сила",
-  "title": "Созвездие «Сила» · звезда 4",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: момент, когда ты гордился ею.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-125",
-  "world": "stars",
-  "category": "Сила",
-  "title": "Созвездие «Сила» · звезда 5",
-  "text": "Мне нравится, что твоя сила может быть тихой.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-126",
-  "world": "stars",
-  "category": "Сила",
-  "title": "Созвездие «Сила» · звезда 6",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её решение, которое требовало смелости.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-127",
-  "world": "stars",
-  "category": "Сила",
-  "title": "Созвездие «Сила» · звезда 7",
-  "text": "Ты справлялась с вещами, о которых другие даже не знают. Я горжусь тобой.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-128",
-  "world": "stars",
-  "category": "Сила",
-  "title": "Созвездие «Сила» · звезда 8",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: как она держится в сложные дни.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-129",
-  "world": "stars",
-  "category": "Сила",
-  "title": "Созвездие «Сила» · звезда 9",
-  "text": "Быть сильной — это ещё и разрешать себе отдыхать. Ты имеешь на это полное право.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-130",
-  "world": "stars",
-  "category": "Сила",
-  "title": "Созвездие «Сила» · звезда 10",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её упорство в учёбе или работе.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-131",
-  "world": "stars",
-  "category": "Сила",
-  "title": "Созвездие «Сила» · звезда 11",
-  "text": "В тебе есть стержень, который делает тебя удивительно надёжной.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-132",
-  "world": "stars",
-  "category": "Сила",
-  "title": "Созвездие «Сила» · звезда 12",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: когда она поддержала тебя, хотя ей самой было тяжело.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-133",
-  "world": "stars",
-  "category": "Сила",
-  "title": "Созвездие «Сила» · звезда 13",
-  "text": "Твоя сила вдохновляет меня не сдаваться.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-134",
-  "world": "stars",
-  "category": "Сила",
-  "title": "Созвездие «Сила» · звезда 14",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её силу характера в конкретном поступке.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-135",
-  "world": "stars",
-  "category": "Сила",
-  "title": "Созвездие «Сила» · звезда 15",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: что она преодолела, о чём мало кто знает.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-136",
-  "world": "stars",
-  "category": "Мечта",
-  "title": "Созвездие «Мечта» · звезда 1",
-  "text": "Мне нравится слушать, о чём ты мечтаешь. Твои мечты красивые, как ты.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-137",
-  "world": "stars",
-  "category": "Мечта",
-  "title": "Созвездие «Мечта» · звезда 2",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её мечту, о которой она тебе рассказала.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-138",
-  "world": "stars",
-  "category": "Мечта",
-  "title": "Созвездие «Мечта» · звезда 3",
-  "text": "Я верю, что твои мечты сбудутся. Не потому что так положено, а потому что ты — это ты.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-139",
-  "world": "stars",
-  "category": "Мечта",
-  "title": "Созвездие «Мечта» · звезда 4",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: место, куда она мечтает поехать.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-140",
-  "world": "stars",
-  "category": "Мечта",
-  "title": "Созвездие «Мечта» · звезда 5",
-  "text": "Одна из моих мечт очень простая: однажды увидеть тебя не через экран.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-141",
-  "world": "stars",
-  "category": "Мечта",
-  "title": "Созвездие «Мечта» · звезда 6",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: вашу общую мечту.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-142",
-  "world": "stars",
-  "category": "Мечта",
-  "title": "Созвездие «Мечта» · звезда 7",
-  "text": "Мечтать вместе с тобой — одно из моих любимых занятий.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-143",
-  "world": "stars",
-  "category": "Мечта",
-  "title": "Созвездие «Мечта» · звезда 8",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: кем она хочет стать или что хочет создать.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-144",
-  "world": "stars",
-  "category": "Мечта",
-  "title": "Созвездие «Мечта» · звезда 9",
-  "text": "Пусть у тебя всегда будет место для новых мечтаний.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-145",
-  "world": "stars",
-  "category": "Мечта",
-  "title": "Созвездие «Мечта» · звезда 10",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: что вы сделаете, когда наконец встретитесь.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-146",
-  "world": "stars",
-  "category": "Мечта",
-  "title": "Созвездие «Мечта» · звезда 11",
-  "text": "Я хочу быть человеком, который поддерживает твои мечты, а не спорит с ними.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-147",
-  "world": "stars",
-  "category": "Мечта",
-  "title": "Созвездие «Мечта» · звезда 12",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её детскую мечту.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-148",
-  "world": "stars",
-  "category": "Мечта",
-  "title": "Созвездие «Мечта» · звезда 13",
-  "text": "Твои мечты заслуживают того, чтобы к ним идти. Хоть маленькими шагами.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-149",
-  "world": "stars",
-  "category": "Мечта",
-  "title": "Созвездие «Мечта» · звезда 14",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: мечту, которую ты хочешь помочь ей исполнить.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-150",
-  "world": "stars",
-  "category": "Мечта",
-  "title": "Созвездие «Мечта» · звезда 15",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: как она светится, когда говорит о мечтах.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-151",
-  "world": "stars",
-  "category": "Тишина",
-  "title": "Созвездие «Тишина» · звезда 1",
-  "text": "С тобой даже молчать хорошо. Это много значит.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-152",
-  "world": "stars",
-  "category": "Тишина",
-  "title": "Созвездие «Тишина» · звезда 2",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: момент, когда вы просто молчали на звонке.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-153",
-  "world": "stars",
-  "category": "Тишина",
-  "title": "Созвездие «Тишина» · звезда 3",
-  "text": "Мне нравятся наши тихие моменты — когда не нужно ничего говорить.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-154",
-  "world": "stars",
-  "category": "Тишина",
-  "title": "Созвездие «Тишина» · звезда 4",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: вечер, когда вы оба занимались своими делами, но вместе.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-155",
-  "world": "stars",
-  "category": "Тишина",
-  "title": "Созвездие «Тишина» · звезда 5",
-  "text": "Ты умеешь наполнить тишину чем-то тёплым.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-156",
-  "world": "stars",
-  "category": "Тишина",
-  "title": "Созвездие «Тишина» · звезда 6",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её спокойствие в тишине.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-157",
-  "world": "stars",
-  "category": "Тишина",
-  "title": "Созвездие «Тишина» · звезда 7",
-  "text": "Рядом с тобой тишина перестаёт быть пустой.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-158",
-  "world": "stars",
-  "category": "Тишина",
-  "title": "Созвездие «Тишина» · звезда 8",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: как она засыпает на звонке.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-159",
-  "world": "stars",
-  "category": "Тишина",
-  "title": "Созвездие «Тишина» · звезда 9",
-  "text": "Иногда самые важные вещи происходят в тишине. Например, когда я просто думаю о тебе.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-160",
-  "world": "stars",
-  "category": "Тишина",
-  "title": "Созвездие «Тишина» · звезда 10",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: тихое утро, о котором ты мечтаешь с ней.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-161",
-  "world": "stars",
-  "category": "Тишина",
-  "title": "Созвездие «Тишина» · звезда 11",
-  "text": "Спасибо, что с тобой не страшно помолчать.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-162",
-  "world": "stars",
-  "category": "Тишина",
-  "title": "Созвездие «Тишина» · звезда 12",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: что ты чувствуешь в тишине, думая о ней.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-163",
-  "world": "stars",
-  "category": "Тишина",
-  "title": "Созвездие «Тишина» · звезда 13",
-  "text": "В тишине я иногда слышу, как сильно скучаю по тебе.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-164",
-  "world": "stars",
-  "category": "Тишина",
-  "title": "Созвездие «Тишина» · звезда 14",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её молчаливую поддержку.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-165",
-  "world": "stars",
-  "category": "Тишина",
-  "title": "Созвездие «Тишина» · звезда 15",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: тихий момент, который ты запомнил.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-166",
-  "world": "stars",
-  "category": "Забота",
-  "title": "Созвездие «Забота» · звезда 1",
-  "text": "Ты заботишься так естественно, будто это часть твоего дыхания.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-167",
-  "world": "stars",
-  "category": "Забота",
-  "title": "Созвездие «Забота» · звезда 2",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: как она заботится о тебе, когда ты болеешь.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-168",
-  "world": "stars",
-  "category": "Забота",
-  "title": "Созвездие «Забота» · звезда 3",
-  "text": "Мне хочется заботиться о тебе так же, как ты умеешь заботиться о других.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-169",
-  "world": "stars",
-  "category": "Забота",
-  "title": "Созвездие «Забота» · звезда 4",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её напоминание выспаться или поесть.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-170",
-  "world": "stars",
-  "category": "Забота",
-  "title": "Созвездие «Забота» · звезда 5",
-  "text": "Твоя забота чувствуется даже на расстоянии.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-171",
-  "world": "stars",
-  "category": "Забота",
-  "title": "Созвездие «Забота» · звезда 6",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: заботливый поступок, который тебя тронул.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-172",
-  "world": "stars",
-  "category": "Забота",
-  "title": "Созвездие «Забота» · звезда 7",
-  "text": "Ты замечаешь мелочи, которые другие пропускают. Это и есть настоящая забота.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-173",
-  "world": "stars",
-  "category": "Забота",
-  "title": "Созвездие «Забота» · звезда 8",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: как она заботится о Локи.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-174",
-  "world": "stars",
-  "category": "Забота",
-  "title": "Созвездие «Забота» · звезда 9",
-  "text": "Пусть у тебя всегда будет кто-то, кто позаботится о тебе в ответ. Я стараюсь быть этим человеком.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-175",
-  "world": "stars",
-  "category": "Забота",
-  "title": "Созвездие «Забота» · звезда 10",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её заботу о семье.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-176",
-  "world": "stars",
-  "category": "Забота",
-  "title": "Созвездие «Забота» · звезда 11",
-  "text": "Забота — это язык, на котором ты говоришь лучше всех.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-177",
-  "world": "stars",
-  "category": "Забота",
-  "title": "Созвездие «Забота» · звезда 12",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: мелочь, которую она для тебя сделала.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-178",
-  "world": "stars",
-  "category": "Забота",
-  "title": "Созвездие «Забота» · звезда 13",
-  "text": "Пожалуйста, не забывай заботиться и о себе — ты этого очень достойна.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-179",
-  "world": "stars",
-  "category": "Забота",
-  "title": "Созвездие «Забота» · звезда 14",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её вопрос, который показал, что она помнит.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-180",
-  "world": "stars",
-  "category": "Забота",
-  "title": "Созвездие «Забота» · звезда 15",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: момент, когда ты почувствовал себя важным для неё.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-181",
-  "world": "stars",
-  "category": "Смелость",
-  "title": "Созвездие «Смелость» · звезда 1",
-  "text": "Иногда самая большая смелость — просто открыть кому-то сердце. Спасибо, что открыла своё.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-182",
-  "world": "stars",
-  "category": "Смелость",
-  "title": "Созвездие «Смелость» · звезда 2",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её смелый шаг в отношениях с тобой.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-183",
-  "world": "stars",
-  "category": "Смелость",
-  "title": "Созвездие «Смелость» · звезда 3",
-  "text": "Ты смелее, чем тебе кажется.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-184",
-  "world": "stars",
-  "category": "Смелость",
-  "title": "Созвездие «Смелость» · звезда 4",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: когда она попробовала что-то новое.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-185",
-  "world": "stars",
-  "category": "Смелость",
-  "title": "Созвездие «Смелость» · звезда 5",
-  "text": "Нужно немало смелости, чтобы любить на расстоянии. Ты её нашла.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-186",
-  "world": "stars",
-  "category": "Смелость",
-  "title": "Созвездие «Смелость» · звезда 6",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её смелое решение в жизни.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-187",
-  "world": "stars",
-  "category": "Смелость",
-  "title": "Созвездие «Смелость» · звезда 7",
-  "text": "Мне нравится, что ты пробуешь новое, даже когда страшно.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-188",
-  "world": "stars",
-  "category": "Смелость",
-  "title": "Созвездие «Смелость» · звезда 8",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: как она борется со страхами.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-189",
-  "world": "stars",
-  "category": "Смелость",
-  "title": "Созвездие «Смелость» · звезда 9",
-  "text": "Смелость — это не отсутствие страха. Это когда ты всё равно делаешь шаг. Ты умеешь.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-190",
-  "world": "stars",
-  "category": "Смелость",
-  "title": "Созвездие «Смелость» · звезда 10",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: момент, когда она защитила себя или другого.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-191",
-  "world": "stars",
-  "category": "Смелость",
-  "title": "Созвездие «Смелость» · звезда 11",
-  "text": "Ты вдохновляешь меня быть смелее.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-192",
-  "world": "stars",
-  "category": "Смелость",
-  "title": "Созвездие «Смелость» · звезда 12",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её первую реплику в ответ на твой комментарий в TikTok.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-193",
-  "world": "stars",
-  "category": "Смелость",
-  "title": "Созвездие «Смелость» · звезда 13",
-  "text": "Я верю в тебя, даже в те дни, когда ты сомневаешься.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-194",
-  "world": "stars",
-  "category": "Смелость",
-  "title": "Созвездие «Смелость» · звезда 14",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её смелость быть собой.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-195",
-  "world": "stars",
-  "category": "Смелость",
-  "title": "Созвездие «Смелость» · звезда 15",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: то, на что она решилась ради мечты.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-196",
-  "world": "stars",
-  "category": "Радость",
-  "title": "Созвездие «Радость» · звезда 1",
-  "text": "Твоя радость — заразительная. Хочется радоваться вместе с тобой.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-197",
-  "world": "stars",
-  "category": "Радость",
-  "title": "Созвездие «Радость» · звезда 2",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: что больше всего её радует.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-198",
-  "world": "stars",
-  "category": "Радость",
-  "title": "Созвездие «Радость» · звезда 3",
-  "text": "Мне нравится, как ты умеешь радоваться простым вещам.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-199",
-  "world": "stars",
-  "category": "Радость",
-  "title": "Созвездие «Радость» · звезда 4",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её реакцию на хорошие новости.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-200",
-  "world": "stars",
-  "category": "Радость",
-  "title": "Созвездие «Радость» · звезда 5",
-  "text": "Если ты счастлива — у меня уже хороший день.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-201",
-  "world": "stars",
-  "category": "Радость",
-  "title": "Созвездие «Радость» · звезда 6",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: маленькие радости, которые она любит.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-202",
-  "world": "stars",
-  "category": "Радость",
-  "title": "Созвездие «Радость» · звезда 7",
-  "text": "Пусть радости в твоей жизни будет так много, что её будет сложно сосчитать.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-203",
-  "world": "stars",
-  "category": "Радость",
-  "title": "Созвездие «Радость» · звезда 8",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: как она радуется победе в игре.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-204",
-  "world": "stars",
-  "category": "Радость",
-  "title": "Созвездие «Радость» · звезда 9",
-  "text": "Даже маленькая твоя радость для меня — большой повод улыбнуться.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-205",
-  "world": "stars",
-  "category": "Радость",
-  "title": "Созвездие «Радость» · звезда 10",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: подарок или сюрприз, который её обрадовал.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-206",
-  "world": "stars",
-  "category": "Радость",
-  "title": "Созвездие «Радость» · звезда 11",
-  "text": "Я хочу делиться с тобой всеми хорошими новостями. Первой — тебе.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-207",
-  "world": "stars",
-  "category": "Радость",
-  "title": "Созвездие «Радость» · звезда 12",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её счастливый день, который ты помнишь.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-208",
-  "world": "stars",
-  "category": "Радость",
-  "title": "Созвездие «Радость» · звезда 13",
-  "text": "Ты превращаешь обычные мгновения в маленькие праздники.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-209",
-  "world": "stars",
-  "category": "Радость",
-  "title": "Созвездие «Радость» · звезда 14",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её любимое время года или погоду.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-210",
-  "world": "stars",
-  "category": "Радость",
-  "title": "Созвездие «Радость» · звезда 15",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: момент чистой радости, который вы разделили.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-211",
-  "world": "stars",
-  "category": "Вдохновение",
-  "title": "Созвездие «Вдохновение» · звезда 1",
-  "text": "Этот сайт появился, потому что ты меня вдохновляешь. Это лучшее доказательство.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-212",
-  "world": "stars",
-  "category": "Вдохновение",
-  "title": "Созвездие «Вдохновение» · звезда 2",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: то, в чём она вдохновляет тебя.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-213",
-  "world": "stars",
-  "category": "Вдохновение",
-  "title": "Созвездие «Вдохновение» · звезда 3",
-  "text": "Рядом с тобой хочется что-то создавать.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-214",
-  "world": "stars",
-  "category": "Вдохновение",
-  "title": "Созвездие «Вдохновение» · звезда 4",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её творчество или хобби.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-215",
-  "world": "stars",
-  "category": "Вдохновение",
-  "title": "Созвездие «Вдохновение» · звезда 5",
-  "text": "Ты вдохновляешь меня становиться лучше — без давления, просто своим примером.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-216",
-  "world": "stars",
-  "category": "Вдохновение",
-  "title": "Созвездие «Вдохновение» · звезда 6",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её идею, которая тебе понравилась.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-217",
-  "world": "stars",
-  "category": "Вдохновение",
-  "title": "Созвездие «Вдохновение» · звезда 7",
-  "text": "Иногда одна твоя фраза даёт мне сил на целый день.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-218",
-  "world": "stars",
-  "category": "Вдохновение",
-  "title": "Созвездие «Вдохновение» · звезда 8",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: как она меняет твой взгляд на вещи.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-219",
-  "world": "stars",
-  "category": "Вдохновение",
-  "title": "Созвездие «Вдохновение» · звезда 9",
-  "text": "Ты — та самая муза, ради которой хочется стараться.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-220",
-  "world": "stars",
-  "category": "Вдохновение",
-  "title": "Созвездие «Вдохновение» · звезда 10",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её совет, который тебе помог.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-221",
-  "world": "stars",
-  "category": "Вдохновение",
-  "title": "Созвездие «Вдохновение» · звезда 11",
-  "text": "Когда я думаю о тебе, у меня появляются идеи. Много идей. Например, тысяча звёзд.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-222",
-  "world": "stars",
-  "category": "Вдохновение",
-  "title": "Созвездие «Вдохновение» · звезда 12",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: что ты начал делать благодаря ей.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-223",
-  "world": "stars",
-  "category": "Вдохновение",
-  "title": "Созвездие «Вдохновение» · звезда 13",
-  "text": "Твоё вдохновение передаётся даже через экран.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-224",
-  "world": "stars",
-  "category": "Вдохновение",
-  "title": "Созвездие «Вдохновение» · звезда 14",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её любимые вещи, которые стали и твоими.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-225",
-  "world": "stars",
-  "category": "Вдохновение",
-  "title": "Созвездие «Вдохновение» · звезда 15",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её слова, которые ты запомнил.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-226",
-  "world": "stars",
-  "category": "Любопытство",
-  "title": "Созвездие «Любопытство» · звезда 1",
-  "text": "Мне нравится узнавать тебя. Кажется, я никогда не узнаю тебя до конца — и это прекрасно.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-227",
-  "world": "stars",
-  "category": "Любопытство",
-  "title": "Созвездие «Любопытство» · звезда 2",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: то, что ты узнал о ней недавно.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-228",
-  "world": "stars",
-  "category": "Любопытство",
-  "title": "Созвездие «Любопытство» · звезда 3",
-  "text": "Каждый разговор с тобой открывает что-то новое.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-229",
-  "world": "stars",
-  "category": "Любопытство",
-  "title": "Созвездие «Любопытство» · звезда 4",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её неожиданный факт о себе.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-230",
-  "world": "stars",
-  "category": "Любопытство",
-  "title": "Созвездие «Любопытство» · звезда 5",
-  "text": "Мне интересно всё: что ты думаешь, что чувствуешь, что тебе снилось.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-231",
-  "world": "stars",
-  "category": "Любопытство",
-  "title": "Созвездие «Любопытство» · звезда 6",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её интересное увлечение.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-232",
-  "world": "stars",
-  "category": "Любопытство",
-  "title": "Созвездие «Любопытство» · звезда 7",
-  "text": "Ты как книга, которую хочется читать медленно, смакуя каждую страницу.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-233",
-  "world": "stars",
-  "category": "Любопытство",
-  "title": "Созвездие «Любопытство» · звезда 8",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: вопрос, на который она ответила удивительно.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-234",
-  "world": "stars",
-  "category": "Любопытство",
-  "title": "Созвездие «Любопытство» · звезда 9",
-  "text": "Я люблю задавать тебе вопросы — и ещё больше люблю слушать ответы.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-235",
-  "world": "stars",
-  "category": "Любопытство",
-  "title": "Созвездие «Любопытство» · звезда 10",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её любимую тему для разговоров.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-236",
-  "world": "stars",
-  "category": "Любопытство",
-  "title": "Созвездие «Любопытство» · звезда 11",
-  "text": "С тобой не бывает скучно. Ни минуты.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-237",
-  "world": "stars",
-  "category": "Любопытство",
-  "title": "Созвездие «Любопытство» · звезда 12",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: то, о чём она может говорить часами.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-238",
-  "world": "stars",
-  "category": "Любопытство",
-  "title": "Созвездие «Любопытство» · звезда 13",
-  "text": "Твой взгляд на мир делает мой мир шире.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-239",
-  "world": "stars",
-  "category": "Любопытство",
-  "title": "Созвездие «Любопытство» · звезда 14",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её необычную привычку.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-240",
-  "world": "stars",
-  "category": "Любопытство",
-  "title": "Созвездие «Любопытство» · звезда 15",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: что ты ещё хочешь о ней узнать.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-241",
-  "world": "stars",
-  "category": "Спокойствие",
-  "title": "Созвездие «Спокойствие» · звезда 1",
-  "text": "Рядом с тобой мне спокойно. Это, наверное, самое ценное чувство.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-242",
-  "world": "stars",
-  "category": "Спокойствие",
-  "title": "Созвездие «Спокойствие» · звезда 2",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: как она успокаивает тебя, когда ты волнуешься.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-243",
-  "world": "stars",
-  "category": "Спокойствие",
-  "title": "Созвездие «Спокойствие» · звезда 3",
-  "text": "Ты умеешь успокаивать — даже когда сама об этом не знаешь.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-244",
-  "world": "stars",
-  "category": "Спокойствие",
-  "title": "Созвездие «Спокойствие» · звезда 4",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её спокойную фразу в трудный момент.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-245",
-  "world": "stars",
-  "category": "Спокойствие",
-  "title": "Созвездие «Спокойствие» · звезда 5",
-  "text": "Когда всё вокруг шумит, мысль о тебе становится тихой гаванью.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-246",
-  "world": "stars",
-  "category": "Спокойствие",
-  "title": "Созвездие «Спокойствие» · звезда 6",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её умение не паниковать.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-247",
-  "world": "stars",
-  "category": "Спокойствие",
-  "title": "Созвездие «Спокойствие» · звезда 7",
-  "text": "Мне хочется подарить тебе столько же спокойствия, сколько даришь ты.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-248",
-  "world": "stars",
-  "category": "Спокойствие",
-  "title": "Созвездие «Спокойствие» · звезда 8",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: вечер, когда с ней было особенно спокойно.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-249",
-  "world": "stars",
-  "category": "Спокойствие",
-  "title": "Созвездие «Спокойствие» · звезда 9",
-  "text": "Пусть в твоей жизни будет больше спокойных вечеров и мягких утр.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-250",
-  "world": "stars",
-  "category": "Спокойствие",
-  "title": "Созвездие «Спокойствие» · звезда 10",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её способ отдыхать.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-251",
-  "world": "stars",
-  "category": "Спокойствие",
-  "title": "Созвездие «Спокойствие» · звезда 11",
-  "text": "С тобой не нужно спешить. Это удивительно хорошо.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-252",
-  "world": "stars",
-  "category": "Спокойствие",
-  "title": "Созвездие «Спокойствие» · звезда 12",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её мудрый взгляд на проблему.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-253",
-  "world": "stars",
-  "category": "Спокойствие",
-  "title": "Созвездие «Спокойствие» · звезда 13",
-  "text": "Твоё спокойствие — как ровное дыхание моря.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-254",
-  "world": "stars",
-  "category": "Спокойствие",
-  "title": "Созвездие «Спокойствие» · звезда 14",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: как её присутствие меняет твоё настроение.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-255",
-  "world": "stars",
-  "category": "Спокойствие",
-  "title": "Созвездие «Спокойствие» · звезда 15",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её любимый способ расслабиться.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-256",
-  "world": "stars",
-  "category": "Восхищение",
-  "title": "Созвездие «Восхищение» · звезда 1",
-  "text": "Я восхищаюсь тобой. Не иногда, а постоянно.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-257",
-  "world": "stars",
-  "category": "Восхищение",
-  "title": "Созвездие «Восхищение» · звезда 2",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её черту, которой ты восхищаешься больше всего.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-258",
-  "world": "stars",
-  "category": "Восхищение",
-  "title": "Созвездие «Восхищение» · звезда 3",
-  "text": "Ты даже не представляешь, сколько всего в тебе можно любить.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-259",
-  "world": "stars",
-  "category": "Восхищение",
-  "title": "Созвездие «Восхищение» · звезда 4",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: момент, когда ты подумал «какая же она».",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-260",
-  "world": "stars",
-  "category": "Восхищение",
-  "title": "Созвездие «Восхищение» · звезда 5",
-  "text": "Иногда я смотрю на тебя и думаю: как мне так повезло?",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-261",
-  "world": "stars",
-  "category": "Восхищение",
-  "title": "Созвездие «Восхищение» · звезда 6",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её внешность на любимой фотографии (без лишних подробностей).",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-262",
-  "world": "stars",
-  "category": "Восхищение",
-  "title": "Созвездие «Восхищение» · звезда 7",
-  "text": "Мне хочется рассказывать о тебе всем — и в то же время оставить тебя только своей тайной.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-263",
-  "world": "stars",
-  "category": "Восхищение",
-  "title": "Созвездие «Восхищение» · звезда 8",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её поступок, которым ты гордишься.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-264",
-  "world": "stars",
-  "category": "Восхищение",
-  "title": "Созвездие «Восхищение» · звезда 9",
-  "text": "В тебе прекрасно не что-то одно, а то, как всё сочетается.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-265",
-  "world": "stars",
-  "category": "Восхищение",
-  "title": "Созвездие «Восхищение» · звезда 10",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её умение, которому ты завидуешь по-хорошему.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-266",
-  "world": "stars",
-  "category": "Восхищение",
-  "title": "Созвездие «Восхищение» · звезда 11",
-  "text": "Я замечаю в тебе так много хорошего, что пришлось построить целую вселенную.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-267",
-  "world": "stars",
-  "category": "Восхищение",
-  "title": "Созвездие «Восхищение» · звезда 12",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: что ты рассказываешь о ней друзьям.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-268",
-  "world": "stars",
-  "category": "Восхищение",
-  "title": "Созвездие «Восхищение» · звезда 13",
-  "text": "Восхищаться тобой — моё любимое занятие.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-269",
-  "world": "stars",
-  "category": "Восхищение",
-  "title": "Созвездие «Восхищение» · звезда 14",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её особенность, которую больше никто не замечает.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-270",
-  "world": "stars",
-  "category": "Восхищение",
-  "title": "Созвездие «Восхищение» · звезда 15",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: что бы ты сказал, если бы описывал её незнакомцу.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-271",
-  "world": "stars",
-  "category": "Уют",
-  "title": "Созвездие «Уют» · звезда 1",
-  "text": "Ты похожа на тёплый плед в холодный вечер.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-272",
-  "world": "stars",
-  "category": "Уют",
-  "title": "Созвездие «Уют» · звезда 2",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её уютную привычку.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-273",
-  "world": "stars",
-  "category": "Уют",
-  "title": "Созвездие «Уют» · звезда 3",
-  "text": "С тобой уютно — даже через экран и тысячи километров.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-274",
-  "world": "stars",
-  "category": "Уют",
-  "title": "Созвездие «Уют» · звезда 4",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: как выглядит её уютный вечер.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-275",
-  "world": "stars",
-  "category": "Уют",
-  "title": "Созвездие «Уют» · звезда 5",
-  "text": "Хочу однажды сидеть с тобой рядом, пить что-нибудь горячее и никуда не торопиться.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-276",
-  "world": "stars",
-  "category": "Уют",
-  "title": "Созвездие «Уют» · звезда 6",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её любимый напиток или еду.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-277",
-  "world": "stars",
-  "category": "Уют",
-  "title": "Созвездие «Уют» · звезда 7",
-  "text": "Ты умеешь делать любой разговор уютным.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-278",
-  "world": "stars",
-  "category": "Уют",
-  "title": "Созвездие «Уют» · звезда 8",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её комнату или любимое место (без адресов).",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-279",
-  "world": "stars",
-  "category": "Уют",
-  "title": "Созвездие «Уют» · звезда 9",
-  "text": "Думать о тебе — как возвращаться домой после долгой дороги.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-280",
-  "world": "stars",
-  "category": "Уют",
-  "title": "Созвездие «Уют» · звезда 10",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: уют ваших вечеров в Genshin или Roblox.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-281",
-  "world": "stars",
-  "category": "Уют",
-  "title": "Созвездие «Уют» · звезда 11",
-  "text": "Мне кажется, уют — это не место. Это человек. Ты.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-282",
-  "world": "stars",
-  "category": "Уют",
-  "title": "Созвездие «Уют» · звезда 12",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: как с ней уютно даже в переписке.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-283",
-  "world": "stars",
-  "category": "Уют",
-  "title": "Созвездие «Уют» · звезда 13",
-  "text": "Пусть в твоей жизни будет много уютных вечеров. И пусть в некоторых из них буду я.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-284",
-  "world": "stars",
-  "category": "Уют",
-  "title": "Созвездие «Уют» · звезда 14",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её любимый плед, свитер или вещь.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-285",
-  "world": "stars",
-  "category": "Уют",
-  "title": "Созвездие «Уют» · звезда 15",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: уютный момент с Локи.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-286",
-  "world": "stars",
-  "category": "Ты",
-  "title": "Созвездие «Ты» · звезда 1",
-  "text": "Ты — не просто человек, которого я люблю. Ты — человек, которым я восхищаюсь.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-287",
-  "world": "stars",
-  "category": "Ты",
-  "title": "Созвездие «Ты» · звезда 2",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: самое главное, что ты хочешь ей сказать.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-288",
-  "world": "stars",
-  "category": "Ты",
-  "title": "Созвездие «Ты» · звезда 3",
-  "text": "Если бы меня спросили, что самое прекрасное я встретил в жизни, я бы ответил одним словом — тебя.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-289",
-  "world": "stars",
-  "category": "Ты",
-  "title": "Созвездие «Ты» · звезда 4",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: почему именно она.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-290",
-  "world": "stars",
-  "category": "Ты",
-  "title": "Созвездие «Ты» · звезда 5",
-  "text": "Ты — причина, по которой эта вселенная существует.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-291",
-  "world": "stars",
-  "category": "Ты",
-  "title": "Созвездие «Ты» · звезда 6",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: что изменилось в тебе, когда она появилась.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-292",
-  "world": "stars",
-  "category": "Ты",
-  "title": "Созвездие «Ты» · звезда 7",
-  "text": "Мне не нужно, чтобы ты была идеальной. Мне нравишься ты — настоящая.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-293",
-  "world": "stars",
-  "category": "Ты",
-  "title": "Созвездие «Ты» · звезда 8",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её главную особенность одним предложением.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-294",
-  "world": "stars",
-  "category": "Ты",
-  "title": "Созвездие «Ты» · звезда 9",
-  "text": "Спасибо, что ты — это ты.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-295",
-  "world": "stars",
-  "category": "Ты",
-  "title": "Созвездие «Ты» · звезда 10",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: что ты чувствуешь, когда видишь её сообщение.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-296",
-  "world": "stars",
-  "category": "Ты",
-  "title": "Созвездие «Ты» · звезда 11",
-  "text": "Ты — моё любимое «доброе утро» и моё любимое «спокойной ночи».",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-297",
-  "world": "stars",
-  "category": "Ты",
-  "title": "Созвездие «Ты» · звезда 12",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: за что ты её любишь — своими словами.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-298",
-  "world": "stars",
-  "category": "Ты",
-  "title": "Созвездие «Ты» · звезда 13",
-  "text": "Сколько бы звёзд ни было на этом небе, ты всё равно ярче.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": false
- },
- {
-  "id": "star-299",
-  "world": "stars",
-  "category": "Ты",
-  "title": "Созвездие «Ты» · звезда 14",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: её имя и что оно для тебя значит.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- },
- {
-  "id": "star-300",
-  "world": "stars",
-  "category": "Ты",
-  "title": "Созвездие «Ты» · звезда 15",
-  "text": "[ЗАГОТОВКА] Напиши здесь свою мысль: обещание, которое ты хочешь ей дать.",
-  "optionalImage": null,
-  "optionalDate": null,
-  "isPlaceholder": true
- }
+  {
+    "id": "star-001",
+    "world": "stars",
+    "category": "Тепло",
+    "title": "Созвездие «Тепло» · звезда 1",
+    "text": "Рядом с мыслью о тебе даже самый холодный день становится немного теплее.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-002",
+    "world": "stars",
+    "category": "Тепло",
+    "title": "Мысль · 1",
+    "text": "Даже короткий разговор с тобой может оставить во мне тёплое чувство на весь день.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-003",
+    "world": "stars",
+    "category": "Тепло",
+    "title": "Созвездие «Тепло» · звезда 3",
+    "text": "Ты умеешь согревать, даже не пытаясь. Просто тем, что ты есть.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-004",
+    "world": "stars",
+    "category": "Тепло",
+    "title": "Мысль · 2",
+    "text": "Мне нравится знать, что где-то есть человек, чьи слова способны так согреть.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-005",
+    "world": "stars",
+    "category": "Тепло",
+    "title": "Созвездие «Тепло» · звезда 5",
+    "text": "Иногда я думаю о тебе — и внутри будто зажигается маленькая лампа.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-006",
+    "world": "stars",
+    "category": "Тепло",
+    "title": "Мысль · 3",
+    "text": "Иногда достаточно увидеть твоё сообщение, чтобы день стал немного мягче.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-007",
+    "world": "stars",
+    "category": "Тепло",
+    "title": "Созвездие «Тепло» · звезда 7",
+    "text": "Тепло, которое ты оставляешь после разговора, держится у меня очень долго.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-008",
+    "world": "stars",
+    "category": "Тепло",
+    "title": "Мысль · 4",
+    "text": "Ты умеешь приносить тепло даже через экран.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-009",
+    "world": "stars",
+    "category": "Тепло",
+    "title": "Созвездие «Тепло» · звезда 9",
+    "text": "С тобой я перестаю мёрзнуть изнутри. Это трудно объяснить, но это правда.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-010",
+    "world": "stars",
+    "category": "Тепло",
+    "title": "Мысль · 5",
+    "text": "Мне дорого то спокойствие, которое появляется, когда мы просто разговариваем.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-011",
+    "world": "stars",
+    "category": "Тепло",
+    "title": "Созвездие «Тепло» · звезда 11",
+    "text": "Мне кажется, у тебя есть свой собственный маленький климат — и он очень тёплый.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-012",
+    "world": "stars",
+    "category": "Тепло",
+    "title": "Мысль · 6",
+    "text": "Я не всегда умею красиво объяснить это чувство, но рядом с мыслью о тебе становится светлее.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-013",
+    "world": "stars",
+    "category": "Тепло",
+    "title": "Созвездие «Тепло» · звезда 13",
+    "text": "Даже расстояние не умеет остудить то, что я чувствую, когда думаю о тебе.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-014",
+    "world": "stars",
+    "category": "Тепло",
+    "title": "Мысль · 7",
+    "text": "Есть особенное тепло в том, что ты остаёшься собой.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-015",
+    "world": "stars",
+    "category": "Тепло",
+    "title": "Мысль · 8",
+    "text": "Мне хочется беречь те маленькие моменты, после которых на душе спокойно.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-016",
+    "world": "stars",
+    "category": "Улыбка",
+    "title": "Созвездие «Улыбка» · звезда 1",
+    "text": "Твоя улыбка — одна из тех вещей, ради которых хочется, чтобы день не заканчивался.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-017",
+    "world": "stars",
+    "category": "Улыбка",
+    "title": "Мысль · 1",
+    "text": "Мне нравится представлять твою улыбку, особенно когда ты радуешься какой-нибудь мелочи.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-018",
+    "world": "stars",
+    "category": "Улыбка",
+    "title": "Созвездие «Улыбка» · звезда 3",
+    "text": "Я бы хотел собирать твои улыбки, как другие собирают открытки.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-019",
+    "world": "stars",
+    "category": "Улыбка",
+    "title": "Мысль · 2",
+    "text": "Твоя радость часто оказывается заразительной — я невольно улыбаюсь вместе с тобой.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-020",
+    "world": "stars",
+    "category": "Улыбка",
+    "title": "Созвездие «Улыбка» · звезда 5",
+    "text": "Когда ты улыбаешься, мне начинает казаться, что всё правда будет хорошо.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-021",
+    "world": "stars",
+    "category": "Улыбка",
+    "title": "Мысль · 3",
+    "text": "Мне хочется, чтобы у тебя было как можно больше поводов улыбаться.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-022",
+    "world": "stars",
+    "category": "Улыбка",
+    "title": "Созвездие «Улыбка» · звезда 7",
+    "text": "Есть улыбки вежливые, а есть настоящие. Твоя — настоящая.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-023",
+    "world": "stars",
+    "category": "Улыбка",
+    "title": "Мысль · 4",
+    "text": "Даже обычная история становится веселее, если ты рассказываешь её с улыбкой.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-024",
+    "world": "stars",
+    "category": "Улыбка",
+    "title": "Созвездие «Улыбка» · звезда 9",
+    "text": "Мне хочется быть причиной хотя бы одной твоей улыбки каждый день.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-025",
+    "world": "stars",
+    "category": "Улыбка",
+    "title": "Мысль · 5",
+    "text": "Я люблю мысль о том, что однажды смогу увидеть твою улыбку не через экран.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-026",
+    "world": "stars",
+    "category": "Улыбка",
+    "title": "Созвездие «Улыбка» · звезда 11",
+    "text": "Твоя улыбка умеет делать то, чего не умеют слова.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-027",
+    "world": "stars",
+    "category": "Улыбка",
+    "title": "Мысль · 6",
+    "text": "Твоя улыбка не обязана быть идеальной или постоянной — она просто твоя, и этим дорога.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-028",
+    "world": "stars",
+    "category": "Улыбка",
+    "title": "Созвездие «Улыбка» · звезда 13",
+    "text": "Если бы улыбки светились, ты была бы видна из космоса.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-029",
+    "world": "stars",
+    "category": "Улыбка",
+    "title": "Мысль · 7",
+    "text": "Мне нравится, когда ты делишься тем, что тебя порадовало.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-030",
+    "world": "stars",
+    "category": "Улыбка",
+    "title": "Мысль · 8",
+    "text": "Пусть у тебя будет много дней, в которых улыбка появляется сама собой.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-031",
+    "world": "stars",
+    "category": "Голос",
+    "title": "Созвездие «Голос» · звезда 1",
+    "text": "Когда я слышу твой голос после долгого дня, всё внутри становится на свои места.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-032",
+    "world": "stars",
+    "category": "Голос",
+    "title": "Мысль · 1",
+    "text": "Мне нравится слушать твой голос во время наших звонков.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-033",
+    "world": "stars",
+    "category": "Голос",
+    "title": "Созвездие «Голос» · звезда 3",
+    "text": "Мне нравится, что твой голос можно узнать из тысячи.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-034",
+    "world": "stars",
+    "category": "Голос",
+    "title": "Мысль · 2",
+    "text": "Даже если мы говорим о пустяках, мне приятно просто слышать тебя.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-035",
+    "world": "stars",
+    "category": "Голос",
+    "title": "Созвездие «Голос» · звезда 5",
+    "text": "Иногда я просто вспоминаю, как ты говоришь, — и становится спокойнее.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-036",
+    "world": "stars",
+    "category": "Голос",
+    "title": "Мысль · 3",
+    "text": "Твой голос стал одной из тех мелочей, которые я узнаю и ценю.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-037",
+    "world": "stars",
+    "category": "Голос",
+    "title": "Созвездие «Голос» · звезда 7",
+    "text": "Наши вечерние звонки — когда у тебя уже ночь, а у меня ещё день, — я храню как маленькие сокровища.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-038",
+    "world": "stars",
+    "category": "Голос",
+    "title": "Мысль · 4",
+    "text": "Я люблю, когда разговор не нужно специально придумывать — можно просто говорить.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-039",
+    "world": "stars",
+    "category": "Голос",
+    "title": "Созвездие «Голос» · звезда 9",
+    "text": "Твой голос — лучший звук, который может раздаться в моих наушниках.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-040",
+    "world": "stars",
+    "category": "Голос",
+    "title": "Мысль · 5",
+    "text": "Иногда важнее не тема разговора, а то, что на другом конце именно ты.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-041",
+    "world": "stars",
+    "category": "Голос",
+    "title": "Созвездие «Голос» · звезда 11",
+    "text": "Даже через тысячи километров твой голос звучит так, будто ты совсем рядом.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-042",
+    "world": "stars",
+    "category": "Голос",
+    "title": "Мысль · 6",
+    "text": "Мне хочется сохранить в памяти наши звонки и обычные разговоры.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-043",
+    "world": "stars",
+    "category": "Голос",
+    "title": "Созвездие «Голос» · звезда 13",
+    "text": "Хочется, чтобы у каждого был человек, чей голос ощущается как дом. У меня он есть.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-044",
+    "world": "stars",
+    "category": "Голос",
+    "title": "Мысль · 7",
+    "text": "Твой голос напоминает мне, что за экраном есть настоящий человек, которого я ценю.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-045",
+    "world": "stars",
+    "category": "Голос",
+    "title": "Мысль · 8",
+    "text": "Я рад, что у нас есть возможность слышать друг друга.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-046",
+    "world": "stars",
+    "category": "Смех",
+    "title": "Созвездие «Смех» · звезда 1",
+    "text": "Твой смех — это звук, который хочется поставить на повтор.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-047",
+    "world": "stars",
+    "category": "Смех",
+    "title": "Мысль · 1",
+    "text": "Я люблю, как ты можешь рассмеяться совершенно неожиданно.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-048",
+    "world": "stars",
+    "category": "Смех",
+    "title": "Созвездие «Смех» · звезда 3",
+    "text": "Когда ты смеёшься, я тоже начинаю смеяться, даже если не понял шутку.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-049",
+    "world": "stars",
+    "category": "Смех",
+    "title": "Мысль · 2",
+    "text": "Твой смех часто заставляет меня смеяться следом, даже если я не сразу понял причину.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-050",
+    "world": "stars",
+    "category": "Смех",
+    "title": "Созвездие «Смех» · звезда 5",
+    "text": "Мне кажется, мир становится чуть добрее каждый раз, когда ты смеёшься.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-051",
+    "world": "stars",
+    "category": "Смех",
+    "title": "Мысль · 3",
+    "text": "Мне нравится твоя способность находить смешное в мелочах.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-052",
+    "world": "stars",
+    "category": "Смех",
+    "title": "Созвездие «Смех» · звезда 7",
+    "text": "Твой смех заразительный — и это лучшая зараза на свете.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-053",
+    "world": "stars",
+    "category": "Смех",
+    "title": "Мысль · 4",
+    "text": "Иногда ты начинаешь смеяться — и мне уже становится весело просто от этого.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-054",
+    "world": "stars",
+    "category": "Смех",
+    "title": "Созвездие «Смех» · звезда 9",
+    "text": "Я люблю моменты, когда мы смеёмся над какой-то ерундой и не можем остановиться.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-055",
+    "world": "stars",
+    "category": "Смех",
+    "title": "Мысль · 5",
+    "text": "Твой смех делает наши разговоры живыми и непохожими друг на друга.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-056",
+    "world": "stars",
+    "category": "Смех",
+    "title": "Созвездие «Смех» · звезда 11",
+    "text": "Если бы я мог дарить что-то каждый день, я бы дарил тебе поводы смеяться.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-057",
+    "world": "stars",
+    "category": "Смех",
+    "title": "Мысль · 6",
+    "text": "Мне не нужно всегда понимать шутку с первой секунды, чтобы смеяться вместе с тобой.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-058",
+    "world": "stars",
+    "category": "Смех",
+    "title": "Созвездие «Смех» · звезда 13",
+    "text": "Твой смех делает обычный вечер особенным.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-059",
+    "world": "stars",
+    "category": "Смех",
+    "title": "Мысль · 7",
+    "text": "Я хочу, чтобы в твоей жизни было много поводов смеяться от души.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-060",
+    "world": "stars",
+    "category": "Смех",
+    "title": "Мысль · 8",
+    "text": "Твой смех — одна из тех маленьких особенностей, которые я особенно ценю.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-061",
+    "world": "stars",
+    "category": "Доброта",
+    "title": "Созвездие «Доброта» · звезда 1",
+    "text": "В тебе много доброты — такой тихой, без показухи, настоящей.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-062",
+    "world": "stars",
+    "category": "Доброта",
+    "title": "Мысль · 1",
+    "text": "Мне нравится, как внимательно ты относишься к чувствам других людей.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-063",
+    "world": "stars",
+    "category": "Доброта",
+    "title": "Созвездие «Доброта» · звезда 3",
+    "text": "Твоя доброта не громкая, но её невозможно не заметить.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-064",
+    "world": "stars",
+    "category": "Доброта",
+    "title": "Мысль · 2",
+    "text": "Ты переживаешь, чтобы случайно никого не обидеть, и я замечаю эту заботу.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-065",
+    "world": "stars",
+    "category": "Доброта",
+    "title": "Созвездие «Доброта» · звезда 5",
+    "text": "Ты умеешь быть мягкой к другим. Пожалуйста, будь такой же мягкой к себе.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-066",
+    "world": "stars",
+    "category": "Доброта",
+    "title": "Мысль · 3",
+    "text": "Твоя доброта проявляется не только в больших поступках, но и в осторожности со словами.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-067",
+    "world": "stars",
+    "category": "Доброта",
+    "title": "Созвездие «Доброта» · звезда 7",
+    "text": "Мне кажется, доброта — это твоё естественное состояние.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-068",
+    "world": "stars",
+    "category": "Доброта",
+    "title": "Мысль · 4",
+    "text": "Мне ценно, что тебе небезразлично, как чувствуют себя окружающие.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-069",
+    "world": "stars",
+    "category": "Доброта",
+    "title": "Созвездие «Доброта» · звезда 9",
+    "text": "От твоей доброты хочется самому становиться лучше.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-070",
+    "world": "stars",
+    "category": "Доброта",
+    "title": "Мысль · 5",
+    "text": "Ты стараешься быть бережной с людьми — это многое говорит о твоём сердце.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-071",
+    "world": "stars",
+    "category": "Доброта",
+    "title": "Созвездие «Доброта» · звезда 11",
+    "text": "Ты доказываешь, что быть доброй — это не слабость, а сила.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-072",
+    "world": "stars",
+    "category": "Доброта",
+    "title": "Мысль · 6",
+    "text": "Я надеюсь, что ты будешь так же бережна и к себе, как стараешься быть к другим.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-073",
+    "world": "stars",
+    "category": "Доброта",
+    "title": "Созвездие «Доброта» · звезда 13",
+    "text": "Мир, в котором есть такие люди, как ты, мне нравится больше.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-074",
+    "world": "stars",
+    "category": "Доброта",
+    "title": "Мысль · 7",
+    "text": "Мне нравится, что забота для тебя не просто красивое слово.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-075",
+    "world": "stars",
+    "category": "Доброта",
+    "title": "Мысль · 8",
+    "text": "Твоя доброта заслуживает того, чтобы её замечали.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-076",
+    "world": "stars",
+    "category": "Искренность",
+    "title": "Созвездие «Искренность» · звезда 1",
+    "text": "С тобой можно быть настоящим — и это огромная редкость.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-077",
+    "world": "stars",
+    "category": "Искренность",
+    "title": "Мысль · 1",
+    "text": "Мне нравится, что ты не торопишься доверять каждому встречному.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-078",
+    "world": "stars",
+    "category": "Искренность",
+    "title": "Созвездие «Искренность» · звезда 3",
+    "text": "Мне нравится, что ты не притворяешься. Ни передо мной, ни перед собой.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-079",
+    "world": "stars",
+    "category": "Искренность",
+    "title": "Мысль · 2",
+    "text": "Твоё доверие не кажется мне чем-то случайным, и поэтому я особенно его ценю.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-080",
+    "world": "stars",
+    "category": "Искренность",
+    "title": "Созвездие «Искренность» · звезда 5",
+    "text": "Твоя искренность — как чистое окно: через неё видно всё самое красивое.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-081",
+    "world": "stars",
+    "category": "Искренность",
+    "title": "Мысль · 3",
+    "text": "Мне близко твоё понимание любви как искренней близости, а не только красивых слов.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-082",
+    "world": "stars",
+    "category": "Искренность",
+    "title": "Созвездие «Искренность» · звезда 7",
+    "text": "Когда ты что-то говоришь, я знаю, что ты это действительно имеешь в виду.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-083",
+    "world": "stars",
+    "category": "Искренность",
+    "title": "Мысль · 4",
+    "text": "Ты показала мне, что чувства могут быть спокойными, честными и бережными.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-084",
+    "world": "stars",
+    "category": "Искренность",
+    "title": "Созвездие «Искренность» · звезда 9",
+    "text": "Ты научила меня тому, что честность может быть очень нежной.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-085",
+    "world": "stars",
+    "category": "Искренность",
+    "title": "Мысль · 5",
+    "text": "Мне нравится, что для тебя важно узнать человека, прежде чем подпускать его близко.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-086",
+    "world": "stars",
+    "category": "Искренность",
+    "title": "Созвездие «Искренность» · звезда 11",
+    "text": "В мире, где многие носят маски, ты остаёшься собой. Спасибо за это.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-087",
+    "world": "stars",
+    "category": "Искренность",
+    "title": "Мысль · 6",
+    "text": "Я ценю возможность постепенно узнавать тебя настоящую.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-088",
+    "world": "stars",
+    "category": "Искренность",
+    "title": "Созвездие «Искренность» · звезда 13",
+    "text": "Твоя искренность делает каждое твоё слово ценным.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-089",
+    "world": "stars",
+    "category": "Искренность",
+    "title": "Мысль · 7",
+    "text": "Искренность не всегда громкая. Иногда она просто в том, что человек остаётся собой.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-090",
+    "world": "stars",
+    "category": "Искренность",
+    "title": "Мысль · 8",
+    "text": "Мне хочется всегда относиться к твоему доверию с уважением.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-091",
+    "world": "stars",
+    "category": "Нежность",
+    "title": "Созвездие «Нежность» · звезда 1",
+    "text": "В тебе столько нежности, что её хватило бы на целую вселенную. Поэтому я и сделал одну.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-092",
+    "world": "stars",
+    "category": "Нежность",
+    "title": "Мысль · 1",
+    "text": "Мне нравится твоя забота, даже когда она выражается в совсем маленьких вещах.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-093",
+    "world": "stars",
+    "category": "Нежность",
+    "title": "Созвездие «Нежность» · звезда 3",
+    "text": "Нежность — это не слабость. Ты это прекрасно доказываешь.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-094",
+    "world": "stars",
+    "category": "Нежность",
+    "title": "Мысль · 2",
+    "text": "В тебе есть нежность, которая заметна по тому, как ты стараешься не ранить других.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-095",
+    "world": "stars",
+    "category": "Нежность",
+    "title": "Созвездие «Нежность» · звезда 5",
+    "text": "Иногда одно твоё слово бывает нежнее, чем целые книги.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-096",
+    "world": "stars",
+    "category": "Нежность",
+    "title": "Мысль · 3",
+    "text": "Мне хочется, чтобы рядом с тобой тоже были люди, умеющие быть бережными.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-097",
+    "world": "stars",
+    "category": "Нежность",
+    "title": "Созвездие «Нежность» · звезда 7",
+    "text": "Мне хочется беречь твою нежность, как берегут что-то очень хрупкое и драгоценное.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-098",
+    "world": "stars",
+    "category": "Нежность",
+    "title": "Мысль · 4",
+    "text": "Тебе не нужно скрывать мягкость, чтобы казаться сильной.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-099",
+    "world": "stars",
+    "category": "Нежность",
+    "title": "Созвездие «Нежность» · звезда 9",
+    "text": "Ты умеешь быть нежной даже тогда, когда тебе самой непросто.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-100",
+    "world": "stars",
+    "category": "Нежность",
+    "title": "Мысль · 5",
+    "text": "Мне нравится, что в тебе сочетаются доброта и характер.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-101",
+    "world": "stars",
+    "category": "Нежность",
+    "title": "Созвездие «Нежность» · звезда 11",
+    "text": "Твоя нежность — как мягкий свет: не слепит, а согревает.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-102",
+    "world": "stars",
+    "category": "Нежность",
+    "title": "Мысль · 6",
+    "text": "Твоя нежность не делает тебя слабой — она просто часть тебя.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-103",
+    "world": "stars",
+    "category": "Нежность",
+    "title": "Созвездие «Нежность» · звезда 13",
+    "text": "Рядом с твоей нежностью хочется говорить тише и думать добрее.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-104",
+    "world": "stars",
+    "category": "Нежность",
+    "title": "Мысль · 7",
+    "text": "Я ценю ласковые слова и маленькие проявления заботы.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-105",
+    "world": "stars",
+    "category": "Нежность",
+    "title": "Мысль · 8",
+    "text": "Пусть к тебе возвращается та доброта, которую ты отдаёшь другим.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-106",
+    "world": "stars",
+    "category": "Свет",
+    "title": "Созвездие «Свет» · звезда 1",
+    "text": "Ты из тех людей, рядом с которыми становится светлее.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-107",
+    "world": "stars",
+    "category": "Свет",
+    "title": "Мысль · 1",
+    "text": "Ты умеешь добавить радости даже в самый обычный разговор.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-108",
+    "world": "stars",
+    "category": "Свет",
+    "title": "Созвездие «Свет» · звезда 3",
+    "text": "В тебе есть свет, который не гаснет даже в плохие дни. Он просто становится тише.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-109",
+    "world": "stars",
+    "category": "Свет",
+    "title": "Мысль · 2",
+    "text": "Когда ты чем-то увлечена, это чувствуется даже через экран.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-110",
+    "world": "stars",
+    "category": "Свет",
+    "title": "Созвездие «Свет» · звезда 5",
+    "text": "Если бы у каждого человека был цвет, твой был бы похож на рассвет.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-111",
+    "world": "stars",
+    "category": "Свет",
+    "title": "Мысль · 3",
+    "text": "Мне нравится видеть, как ты радуешься тому, что тебе интересно.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-112",
+    "world": "stars",
+    "category": "Свет",
+    "title": "Созвездие «Свет» · звезда 7",
+    "text": "Иногда мне кажется, что ты светишься. Просто не все это замечают.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-113",
+    "world": "stars",
+    "category": "Свет",
+    "title": "Мысль · 4",
+    "text": "Твоя радость не обязана быть громкой, чтобы быть заметной.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-114",
+    "world": "stars",
+    "category": "Свет",
+    "title": "Созвездие «Свет» · звезда 9",
+    "text": "Твой свет не нужно доказывать — его просто видно.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-115",
+    "world": "stars",
+    "category": "Свет",
+    "title": "Мысль · 5",
+    "text": "Ты приносишь в мои дни немало светлых моментов.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-116",
+    "world": "stars",
+    "category": "Свет",
+    "title": "Созвездие «Свет» · звезда 11",
+    "text": "Каждая звезда в этом небе — немного о тебе. Но ни одна не светит так, как ты.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-117",
+    "world": "stars",
+    "category": "Свет",
+    "title": "Мысль · 6",
+    "text": "Мне нравится, что ты можешь быть смешной, серьёзной, тихой и весёлой — разной.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-118",
+    "world": "stars",
+    "category": "Свет",
+    "title": "Созвездие «Свет» · звезда 13",
+    "text": "Даже в самую тёмную ночь я знаю, где-то есть ты, — и это уже свет.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-119",
+    "world": "stars",
+    "category": "Свет",
+    "title": "Мысль · 7",
+    "text": "Пусть никто не заставляет тебя прятать свою радость.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-120",
+    "world": "stars",
+    "category": "Свет",
+    "title": "Мысль · 8",
+    "text": "В тебе есть много хорошего, что не всегда видно с первого взгляда.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-121",
+    "world": "stars",
+    "category": "Сила",
+    "title": "Созвездие «Сила» · звезда 1",
+    "text": "Ты сильнее, чем думаешь. Я видел это много раз.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-122",
+    "world": "stars",
+    "category": "Сила",
+    "title": "Мысль · 1",
+    "text": "Я замечаю, сколько старания ты вкладываешь в то, что для тебя важно.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-123",
+    "world": "stars",
+    "category": "Сила",
+    "title": "Созвездие «Сила» · звезда 3",
+    "text": "Твоя сила — не в том, чтобы никогда не уставать, а в том, что ты продолжаешь.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-124",
+    "world": "stars",
+    "category": "Сила",
+    "title": "Мысль · 2",
+    "text": "Ты сильнее, чем иногда сама о себе думаешь.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-125",
+    "world": "stars",
+    "category": "Сила",
+    "title": "Созвездие «Сила» · звезда 5",
+    "text": "Мне нравится, что твоя сила может быть тихой.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-126",
+    "world": "stars",
+    "category": "Сила",
+    "title": "Мысль · 3",
+    "text": "Мне нравится, что даже когда ты боишься ошибиться, ты всё равно стараешься.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-127",
+    "world": "stars",
+    "category": "Сила",
+    "title": "Созвездие «Сила» · звезда 7",
+    "text": "Ты справлялась с вещами, о которых другие даже не знают. Я горжусь тобой.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-128",
+    "world": "stars",
+    "category": "Сила",
+    "title": "Мысль · 4",
+    "text": "Твоя сила не в том, чтобы никогда не сомневаться, а в том, что ты продолжаешь идти дальше.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-129",
+    "world": "stars",
+    "category": "Сила",
+    "title": "Созвездие «Сила» · звезда 9",
+    "text": "Быть сильной — это ещё и разрешать себе отдыхать. Ты имеешь на это полное право.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-130",
+    "world": "stars",
+    "category": "Сила",
+    "title": "Мысль · 5",
+    "text": "Я горжусь твоими стараниями, даже если результат не сразу заметен другим.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-131",
+    "world": "stars",
+    "category": "Сила",
+    "title": "Созвездие «Сила» · звезда 11",
+    "text": "В тебе есть стержень, который делает тебя удивительно надёжной.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-132",
+    "world": "stars",
+    "category": "Сила",
+    "title": "Мысль · 6",
+    "text": "Ошибки не отменяют твоих достоинств и не делают тебя хуже.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-133",
+    "world": "stars",
+    "category": "Сила",
+    "title": "Созвездие «Сила» · звезда 13",
+    "text": "Твоя сила вдохновляет меня не сдаваться.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-134",
+    "world": "stars",
+    "category": "Сила",
+    "title": "Мысль · 7",
+    "text": "Ты можешь быть одновременно нежной, смешной и сильной.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-135",
+    "world": "stars",
+    "category": "Сила",
+    "title": "Мысль · 8",
+    "text": "Мне хочется, чтобы ты сама чаще замечала, как много уже умеешь.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-136",
+    "world": "stars",
+    "category": "Мечта",
+    "title": "Созвездие «Мечта» · звезда 1",
+    "text": "Мне нравится слушать, о чём ты мечтаешь. Твои мечты красивые, как ты.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-137",
+    "world": "stars",
+    "category": "Мечта",
+    "title": "Мысль · 1",
+    "text": "Я желаю тебе не терять интерес к тому, что зажигает твои глаза.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-138",
+    "world": "stars",
+    "category": "Мечта",
+    "title": "Созвездие «Мечта» · звезда 3",
+    "text": "Я верю, что твои мечты сбудутся. Не потому что так положено, а потому что ты — это ты.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-139",
+    "world": "stars",
+    "category": "Мечта",
+    "title": "Мысль · 2",
+    "text": "Мне хочется, чтобы у тебя было пространство для собственных мечтаний.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-140",
+    "world": "stars",
+    "category": "Мечта",
+    "title": "Созвездие «Мечта» · звезда 5",
+    "text": "Одна из моих мечт очень простая: однажды увидеть тебя не через экран.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-141",
+    "world": "stars",
+    "category": "Мечта",
+    "title": "Мысль · 3",
+    "text": "Пусть рисование приносит тебе удовольствие и свободу выражать себя.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-142",
+    "world": "stars",
+    "category": "Мечта",
+    "title": "Созвездие «Мечта» · звезда 7",
+    "text": "Мечтать вместе с тобой — одно из моих любимых занятий.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-143",
+    "world": "stars",
+    "category": "Мечта",
+    "title": "Мысль · 4",
+    "text": "Пусть у тебя будет возможность пробовать новое без страха ошибиться.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-144",
+    "world": "stars",
+    "category": "Мечта",
+    "title": "Созвездие «Мечта» · звезда 9",
+    "text": "Пусть у тебя всегда будет место для новых мечтаний.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-145",
+    "world": "stars",
+    "category": "Мечта",
+    "title": "Мысль · 5",
+    "text": "Мне хочется однажды услышать, как ты рассказываешь о мечте, которая сбылась.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-146",
+    "world": "stars",
+    "category": "Мечта",
+    "title": "Созвездие «Мечта» · звезда 11",
+    "text": "Я хочу быть человеком, который поддерживает твои мечты, а не спорит с ними.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-147",
+    "world": "stars",
+    "category": "Мечта",
+    "title": "Мысль · 6",
+    "text": "Твои интересы заслуживают времени и внимания.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-148",
+    "world": "stars",
+    "category": "Мечта",
+    "title": "Созвездие «Мечта» · звезда 13",
+    "text": "Твои мечты заслуживают того, чтобы к ним идти. Хоть маленькими шагами.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-149",
+    "world": "stars",
+    "category": "Мечта",
+    "title": "Мысль · 7",
+    "text": "Не обязательно сразу знать весь путь — можно идти к мечте маленькими шагами.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-150",
+    "world": "stars",
+    "category": "Мечта",
+    "title": "Мысль · 8",
+    "text": "Я надеюсь, что в твоей жизни будет много возможностей выбирать то, что делает тебя счастливой.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-151",
+    "world": "stars",
+    "category": "Тишина",
+    "title": "Созвездие «Тишина» · звезда 1",
+    "text": "С тобой даже молчать хорошо. Это много значит.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-152",
+    "world": "stars",
+    "category": "Тишина",
+    "title": "Мысль · 1",
+    "text": "Мне нравится, что не каждый разговор должен быть наполнен важными словами.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-153",
+    "world": "stars",
+    "category": "Тишина",
+    "title": "Созвездие «Тишина» · звезда 3",
+    "text": "Мне нравятся наши тихие моменты — когда не нужно ничего говорить.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-154",
+    "world": "stars",
+    "category": "Тишина",
+    "title": "Мысль · 2",
+    "text": "Иногда достаточно просто знать, что мы можем созвониться и побыть на связи.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-155",
+    "world": "stars",
+    "category": "Тишина",
+    "title": "Созвездие «Тишина» · звезда 5",
+    "text": "Ты умеешь наполнить тишину чем-то тёплым.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-156",
+    "world": "stars",
+    "category": "Тишина",
+    "title": "Мысль · 3",
+    "text": "Мне дороги спокойные минуты между шутками и длинными разговорами.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-157",
+    "world": "stars",
+    "category": "Тишина",
+    "title": "Созвездие «Тишина» · звезда 7",
+    "text": "Рядом с тобой тишина перестаёт быть пустой.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-158",
+    "world": "stars",
+    "category": "Тишина",
+    "title": "Мысль · 4",
+    "text": "С тобой не обязательно всё время искать тему — само общение уже приятно.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-159",
+    "world": "stars",
+    "category": "Тишина",
+    "title": "Созвездие «Тишина» · звезда 9",
+    "text": "Иногда самые важные вещи происходят в тишине. Например, когда я просто думаю о тебе.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-160",
+    "world": "stars",
+    "category": "Тишина",
+    "title": "Мысль · 5",
+    "text": "Я ценю моменты, когда можно быть собой и не пытаться казаться кем-то другим.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-161",
+    "world": "stars",
+    "category": "Тишина",
+    "title": "Созвездие «Тишина» · звезда 11",
+    "text": "Спасибо, что с тобой не страшно помолчать.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-162",
+    "world": "stars",
+    "category": "Тишина",
+    "title": "Мысль · 6",
+    "text": "Даже обычная пауза в разговоре не отменяет того, что мне приятно быть с тобой на связи.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-163",
+    "world": "stars",
+    "category": "Тишина",
+    "title": "Созвездие «Тишина» · звезда 13",
+    "text": "В тишине я иногда слышу, как сильно скучаю по тебе.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-164",
+    "world": "stars",
+    "category": "Тишина",
+    "title": "Мысль · 7",
+    "text": "Мне хочется, чтобы рядом со мной ты могла чувствовать себя спокойно.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-165",
+    "world": "stars",
+    "category": "Тишина",
+    "title": "Мысль · 8",
+    "text": "Пусть у тебя всегда будет время на отдых и тишину.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-166",
+    "world": "stars",
+    "category": "Забота",
+    "title": "Созвездие «Забота» · звезда 1",
+    "text": "Ты заботишься так естественно, будто это часть твоего дыхания.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-167",
+    "world": "stars",
+    "category": "Забота",
+    "title": "Мысль · 1",
+    "text": "Мне нравится, что ты умеешь поддерживать и замечать настроение близких.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-168",
+    "world": "stars",
+    "category": "Забота",
+    "title": "Созвездие «Забота» · звезда 3",
+    "text": "Мне хочется заботиться о тебе так же, как ты умеешь заботиться о других.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-169",
+    "world": "stars",
+    "category": "Забота",
+    "title": "Мысль · 2",
+    "text": "Твоя забота чувствуется в том, как ты выбираешь слова.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-170",
+    "world": "stars",
+    "category": "Забота",
+    "title": "Созвездие «Забота» · звезда 5",
+    "text": "Твоя забота чувствуется даже на расстоянии.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-171",
+    "world": "stars",
+    "category": "Забота",
+    "title": "Мысль · 3",
+    "text": "Я замечаю, что ты стараешься не причинять людям боль.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-172",
+    "world": "stars",
+    "category": "Забота",
+    "title": "Созвездие «Забота» · звезда 7",
+    "text": "Ты замечаешь мелочи, которые другие пропускают. Это и есть настоящая забота.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-173",
+    "world": "stars",
+    "category": "Забота",
+    "title": "Мысль · 4",
+    "text": "Мне хочется отвечать на твою заботу такой же внимательностью.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-174",
+    "world": "stars",
+    "category": "Забота",
+    "title": "Созвездие «Забота» · звезда 9",
+    "text": "Пусть у тебя всегда будет кто-то, кто позаботится о тебе в ответ. Я стараюсь быть этим человеком.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-175",
+    "world": "stars",
+    "category": "Забота",
+    "title": "Мысль · 5",
+    "text": "Ты заслуживаешь заботы не только тогда, когда тебе тяжело, но и в обычные дни.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-176",
+    "world": "stars",
+    "category": "Забота",
+    "title": "Созвездие «Забота» · звезда 11",
+    "text": "Забота — это язык, на котором ты говоришь лучше всех.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-177",
+    "world": "stars",
+    "category": "Забота",
+    "title": "Мысль · 6",
+    "text": "Мне важно, чтобы ты знала: о твоих чувствах тоже можно говорить открыто.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-178",
+    "world": "stars",
+    "category": "Забота",
+    "title": "Созвездие «Забота» · звезда 13",
+    "text": "Пожалуйста, не забывай заботиться и о себе — ты этого очень достойна.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-179",
+    "world": "stars",
+    "category": "Забота",
+    "title": "Мысль · 7",
+    "text": "Тебе не нужно решать чужие проблемы, чтобы быть хорошим человеком.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-180",
+    "world": "stars",
+    "category": "Забота",
+    "title": "Мысль · 8",
+    "text": "Спасибо за твою поддержку и за то, что делишься со мной теплом.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-181",
+    "world": "stars",
+    "category": "Смелость",
+    "title": "Созвездие «Смелость» · звезда 1",
+    "text": "Иногда самая большая смелость — просто открыть кому-то сердце. Спасибо, что открыла своё.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-182",
+    "world": "stars",
+    "category": "Смелость",
+    "title": "Мысль · 1",
+    "text": "Мне нравится, что ты не отдаёшь своё доверие просто так.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-183",
+    "world": "stars",
+    "category": "Смелость",
+    "title": "Созвездие «Смелость» · звезда 3",
+    "text": "Ты смелее, чем тебе кажется.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-184",
+    "world": "stars",
+    "category": "Смелость",
+    "title": "Мысль · 2",
+    "text": "В твоей осторожности есть не холодность, а желание беречь себя и свои чувства.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-185",
+    "world": "stars",
+    "category": "Смелость",
+    "title": "Созвездие «Смелость» · звезда 5",
+    "text": "Нужно немало смелости, чтобы любить на расстоянии. Ты её нашла.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-186",
+    "world": "stars",
+    "category": "Смелость",
+    "title": "Мысль · 3",
+    "text": "Мне кажется важным, что ты стараешься строить отношения искренне.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-187",
+    "world": "stars",
+    "category": "Смелость",
+    "title": "Созвездие «Смелость» · звезда 7",
+    "text": "Мне нравится, что ты пробуешь новое, даже когда страшно.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-188",
+    "world": "stars",
+    "category": "Смелость",
+    "title": "Мысль · 4",
+    "text": "Ты имеешь право говорить о том, что тебе нравится и что тебе не подходит.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-189",
+    "world": "stars",
+    "category": "Смелость",
+    "title": "Созвездие «Смелость» · звезда 9",
+    "text": "Смелость — это не отсутствие страха. Это когда ты всё равно делаешь шаг. Ты умеешь.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-190",
+    "world": "stars",
+    "category": "Смелость",
+    "title": "Мысль · 5",
+    "text": "Не бойся ошибаться: никто не становится хуже из-за одной ошибки.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-191",
+    "world": "stars",
+    "category": "Смелость",
+    "title": "Созвездие «Смелость» · звезда 11",
+    "text": "Ты вдохновляешь меня быть смелее.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-192",
+    "world": "stars",
+    "category": "Смелость",
+    "title": "Мысль · 6",
+    "text": "Мне нравится, что ты продолжаешь пробовать, даже если иногда сомневаешься.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-193",
+    "world": "stars",
+    "category": "Смелость",
+    "title": "Созвездие «Смелость» · звезда 13",
+    "text": "Я верю в тебя, даже в те дни, когда ты сомневаешься.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-194",
+    "world": "stars",
+    "category": "Смелость",
+    "title": "Мысль · 7",
+    "text": "Твоя смелость может быть тихой — например, в том, чтобы честно говорить о чувствах.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-195",
+    "world": "stars",
+    "category": "Смелость",
+    "title": "Мысль · 8",
+    "text": "Я желаю тебе уверенности в собственных решениях.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-196",
+    "world": "stars",
+    "category": "Радость",
+    "title": "Созвездие «Радость» · звезда 1",
+    "text": "Твоя радость — заразительная. Хочется радоваться вместе с тобой.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-197",
+    "world": "stars",
+    "category": "Радость",
+    "title": "Мысль · 1",
+    "text": "Мне нравится, как ты умеешь радоваться маленьким вещам.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-198",
+    "world": "stars",
+    "category": "Радость",
+    "title": "Созвездие «Радость» · звезда 3",
+    "text": "Мне нравится, как ты умеешь радоваться простым вещам.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-199",
+    "world": "stars",
+    "category": "Радость",
+    "title": "Мысль · 2",
+    "text": "Твоя радость иногда начинается с такой пустяковой причины, что я сам начинаю улыбаться.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-200",
+    "world": "stars",
+    "category": "Радость",
+    "title": "Созвездие «Радость» · звезда 5",
+    "text": "Если ты счастлива — у меня уже хороший день.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-201",
+    "world": "stars",
+    "category": "Радость",
+    "title": "Мысль · 3",
+    "text": "Я люблю, когда ты показываешь мне то, что тебя порадовало.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-202",
+    "world": "stars",
+    "category": "Радость",
+    "title": "Созвездие «Радость» · звезда 7",
+    "text": "Пусть радости в твоей жизни будет так много, что её будет сложно сосчитать.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-203",
+    "world": "stars",
+    "category": "Радость",
+    "title": "Мысль · 4",
+    "text": "Пусть у тебя будет больше дней, когда можно смеяться без причины.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-204",
+    "world": "stars",
+    "category": "Радость",
+    "title": "Созвездие «Радость» · звезда 9",
+    "text": "Даже маленькая твоя радость для меня — большой повод улыбнуться.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-205",
+    "world": "stars",
+    "category": "Радость",
+    "title": "Мысль · 5",
+    "text": "Мне нравится делить с тобой даже самые простые весёлые моменты.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-206",
+    "world": "stars",
+    "category": "Радость",
+    "title": "Созвездие «Радость» · звезда 11",
+    "text": "Я хочу делиться с тобой всеми хорошими новостями. Первой — тебе.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-207",
+    "world": "stars",
+    "category": "Радость",
+    "title": "Мысль · 6",
+    "text": "Твоя способность радоваться — одна из твоих милых особенностей.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-208",
+    "world": "stars",
+    "category": "Радость",
+    "title": "Созвездие «Радость» · звезда 13",
+    "text": "Ты превращаешь обычные мгновения в маленькие праздники.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-209",
+    "world": "stars",
+    "category": "Радость",
+    "title": "Мысль · 7",
+    "text": "Я хочу, чтобы ты не стеснялась своего восторга и смеха.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-210",
+    "world": "stars",
+    "category": "Радость",
+    "title": "Мысль · 8",
+    "text": "Пусть хорошее чаще приходит к тебе неожиданно.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-211",
+    "world": "stars",
+    "category": "Вдохновение",
+    "title": "Созвездие «Вдохновение» · звезда 1",
+    "text": "Этот сайт появился, потому что ты меня вдохновляешь. Это лучшее доказательство.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-212",
+    "world": "stars",
+    "category": "Вдохновение",
+    "title": "Мысль · 1",
+    "text": "Твоя любовь к рисованию напоминает мне, как здорово иметь дело, которое увлекает.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-213",
+    "world": "stars",
+    "category": "Вдохновение",
+    "title": "Созвездие «Вдохновение» · звезда 3",
+    "text": "Рядом с тобой хочется что-то создавать.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-214",
+    "world": "stars",
+    "category": "Вдохновение",
+    "title": "Мысль · 2",
+    "text": "Мне нравится, что ты интересуешься макияжем и своим стилем.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-215",
+    "world": "stars",
+    "category": "Вдохновение",
+    "title": "Созвездие «Вдохновение» · звезда 5",
+    "text": "Ты вдохновляешь меня становиться лучше — без давления, просто своим примером.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-216",
+    "world": "stars",
+    "category": "Вдохновение",
+    "title": "Мысль · 3",
+    "text": "Мне приятно видеть, когда ты рассказываешь о том, что тебе нравится.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-217",
+    "world": "stars",
+    "category": "Вдохновение",
+    "title": "Созвездие «Вдохновение» · звезда 7",
+    "text": "Иногда одна твоя фраза даёт мне сил на целый день.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-218",
+    "world": "stars",
+    "category": "Вдохновение",
+    "title": "Мысль · 4",
+    "text": "Не позволяй чужим оценкам отнимать у тебя радость творчества.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-219",
+    "world": "stars",
+    "category": "Вдохновение",
+    "title": "Созвездие «Вдохновение» · звезда 9",
+    "text": "Ты — та самая муза, ради которой хочется стараться.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-220",
+    "world": "stars",
+    "category": "Вдохновение",
+    "title": "Мысль · 5",
+    "text": "Мне нравится, что у тебя есть собственные интересы и увлечения.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-221",
+    "world": "stars",
+    "category": "Вдохновение",
+    "title": "Созвездие «Вдохновение» · звезда 11",
+    "text": "Когда я думаю о тебе, у меня появляются идеи. Много идей. Например, тысяча звёзд.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-222",
+    "world": "stars",
+    "category": "Вдохновение",
+    "title": "Мысль · 6",
+    "text": "Твои рисунки — это способ показать частичку своего взгляда на мир.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-223",
+    "world": "stars",
+    "category": "Вдохновение",
+    "title": "Созвездие «Вдохновение» · звезда 13",
+    "text": "Твоё вдохновение передаётся даже через экран.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-224",
+    "world": "stars",
+    "category": "Вдохновение",
+    "title": "Мысль · 7",
+    "text": "Пусть рядом будут люди, которые поддерживают твои увлечения.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-225",
+    "world": "stars",
+    "category": "Вдохновение",
+    "title": "Мысль · 8",
+    "text": "Мне хочется чаще узнавать, что нового ты придумала или нарисовала.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-226",
+    "world": "stars",
+    "category": "Любопытство",
+    "title": "Созвездие «Любопытство» · звезда 1",
+    "text": "Мне нравится узнавать тебя. Кажется, я никогда не узнаю тебя до конца — и это прекрасно.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-227",
+    "world": "stars",
+    "category": "Любопытство",
+    "title": "Мысль · 1",
+    "text": "Мне нравится узнавать, о чём ты думаешь и что тебе интересно.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-228",
+    "world": "stars",
+    "category": "Любопытство",
+    "title": "Созвездие «Любопытство» · звезда 3",
+    "text": "Каждый разговор с тобой открывает что-то новое.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-229",
+    "world": "stars",
+    "category": "Любопытство",
+    "title": "Мысль · 2",
+    "text": "Каждый новый разговор помогает мне увидеть ещё одну сторону тебя.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-230",
+    "world": "stars",
+    "category": "Любопытство",
+    "title": "Созвездие «Любопытство» · звезда 5",
+    "text": "Мне интересно всё: что ты думаешь, что чувствуешь, что тебе снилось.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-231",
+    "world": "stars",
+    "category": "Любопытство",
+    "title": "Мысль · 3",
+    "text": "Мне интересно слушать даже те истории, которые ты считаешь совершенно обычными.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-232",
+    "world": "stars",
+    "category": "Любопытство",
+    "title": "Созвездие «Любопытство» · звезда 7",
+    "text": "Ты как книга, которую хочется читать медленно, смакуя каждую страницу.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-233",
+    "world": "stars",
+    "category": "Любопытство",
+    "title": "Мысль · 4",
+    "text": "Я люблю задавать тебе вопросы и узнавать твои ответы.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-234",
+    "world": "stars",
+    "category": "Любопытство",
+    "title": "Созвездие «Любопытство» · звезда 9",
+    "text": "Я люблю задавать тебе вопросы — и ещё больше люблю слушать ответы.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-235",
+    "world": "stars",
+    "category": "Любопытство",
+    "title": "Мысль · 5",
+    "text": "Мне нравится, что у тебя есть свои вкусы и взгляды.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-236",
+    "world": "stars",
+    "category": "Любопытство",
+    "title": "Созвездие «Любопытство» · звезда 11",
+    "text": "С тобой не бывает скучно. Ни минуты.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-237",
+    "world": "stars",
+    "category": "Любопытство",
+    "title": "Мысль · 6",
+    "text": "Хочу узнавать не только то, что ты любишь, но и почему это тебе близко.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-238",
+    "world": "stars",
+    "category": "Любопытство",
+    "title": "Созвездие «Любопытство» · звезда 13",
+    "text": "Твой взгляд на мир делает мой мир шире.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-239",
+    "world": "stars",
+    "category": "Любопытство",
+    "title": "Мысль · 7",
+    "text": "В тебе всегда остаётся что-то новое, что можно узнать.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-240",
+    "world": "stars",
+    "category": "Любопытство",
+    "title": "Мысль · 8",
+    "text": "Мне интересно, какие идеи однажды придут тебе в голову.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-241",
+    "world": "stars",
+    "category": "Спокойствие",
+    "title": "Созвездие «Спокойствие» · звезда 1",
+    "text": "Рядом с тобой мне спокойно. Это, наверное, самое ценное чувство.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-242",
+    "world": "stars",
+    "category": "Спокойствие",
+    "title": "Мысль · 1",
+    "text": "Твой смех приносит мне спокойствие и хорошее настроение одновременно.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-243",
+    "world": "stars",
+    "category": "Спокойствие",
+    "title": "Созвездие «Спокойствие» · звезда 3",
+    "text": "Ты умеешь успокаивать — даже когда сама об этом не знаешь.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-244",
+    "world": "stars",
+    "category": "Спокойствие",
+    "title": "Мысль · 2",
+    "text": "Мне нравится, что я могу просто поговорить с тобой и немного отвлечься от всего.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-245",
+    "world": "stars",
+    "category": "Спокойствие",
+    "title": "Созвездие «Спокойствие» · звезда 5",
+    "text": "Когда всё вокруг шумит, мысль о тебе становится тихой гаванью.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-246",
+    "world": "stars",
+    "category": "Спокойствие",
+    "title": "Мысль · 3",
+    "text": "Я ценю те минуты, когда мы не торопимся и просто общаемся.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-247",
+    "world": "stars",
+    "category": "Спокойствие",
+    "title": "Созвездие «Спокойствие» · звезда 7",
+    "text": "Мне хочется подарить тебе столько же спокойствия, сколько даришь ты.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-248",
+    "world": "stars",
+    "category": "Спокойствие",
+    "title": "Мысль · 4",
+    "text": "Мне хочется, чтобы и ты могла находить спокойствие рядом с близкими людьми.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-249",
+    "world": "stars",
+    "category": "Спокойствие",
+    "title": "Созвездие «Спокойствие» · звезда 9",
+    "text": "Пусть в твоей жизни будет больше спокойных вечеров и мягких утр.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-250",
+    "world": "stars",
+    "category": "Спокойствие",
+    "title": "Мысль · 5",
+    "text": "Ты не обязана быть весёлой каждую минуту — мне важна ты настоящая.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-251",
+    "world": "stars",
+    "category": "Спокойствие",
+    "title": "Созвездие «Спокойствие» · звезда 11",
+    "text": "С тобой не нужно спешить. Это удивительно хорошо.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-252",
+    "world": "stars",
+    "category": "Спокойствие",
+    "title": "Мысль · 6",
+    "text": "Иногда мысль о тебе помогает мне замедлиться и выдохнуть.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-253",
+    "world": "stars",
+    "category": "Спокойствие",
+    "title": "Созвездие «Спокойствие» · звезда 13",
+    "text": "Твоё спокойствие — как ровное дыхание моря.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-254",
+    "world": "stars",
+    "category": "Спокойствие",
+    "title": "Мысль · 7",
+    "text": "Пусть в твоей жизни будет больше спокойных и безопасных дней.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-255",
+    "world": "stars",
+    "category": "Спокойствие",
+    "title": "Мысль · 8",
+    "text": "Мне нравится ощущение простоты, которое бывает в наших разговорах.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-256",
+    "world": "stars",
+    "category": "Восхищение",
+    "title": "Созвездие «Восхищение» · звезда 1",
+    "text": "Я восхищаюсь тобой. Не иногда, а постоянно.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-257",
+    "world": "stars",
+    "category": "Восхищение",
+    "title": "Мысль · 1",
+    "text": "Я восхищаюсь тем, как много старания ты вкладываешь в важные для тебя вещи.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-258",
+    "world": "stars",
+    "category": "Восхищение",
+    "title": "Созвездие «Восхищение» · звезда 3",
+    "text": "Ты даже не представляешь, сколько всего в тебе можно любить.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-259",
+    "world": "stars",
+    "category": "Восхищение",
+    "title": "Мысль · 2",
+    "text": "Мне нравится, что твоя доброта сочетается с чувством юмора.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-260",
+    "world": "stars",
+    "category": "Восхищение",
+    "title": "Созвездие «Восхищение» · звезда 5",
+    "text": "Иногда я смотрю на тебя и думаю: как мне так повезло?",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-261",
+    "world": "stars",
+    "category": "Восхищение",
+    "title": "Мысль · 3",
+    "text": "Я замечаю в тебе качества, которые другие могут не сразу увидеть.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-262",
+    "world": "stars",
+    "category": "Восхищение",
+    "title": "Созвездие «Восхищение» · звезда 7",
+    "text": "Мне хочется рассказывать о тебе всем — и в то же время оставить тебя только своей тайной.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-263",
+    "world": "stars",
+    "category": "Восхищение",
+    "title": "Мысль · 4",
+    "text": "Мне нравится твоя способность заботиться и при этом оставаться собой.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-264",
+    "world": "stars",
+    "category": "Восхищение",
+    "title": "Созвездие «Восхищение» · звезда 9",
+    "text": "В тебе прекрасно не что-то одно, а то, как всё сочетается.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-265",
+    "world": "stars",
+    "category": "Восхищение",
+    "title": "Мысль · 5",
+    "text": "Я восхищаюсь тем, что ты не спешишь доверять, а относишься к чувствам серьёзно.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-266",
+    "world": "stars",
+    "category": "Восхищение",
+    "title": "Созвездие «Восхищение» · звезда 11",
+    "text": "Я замечаю в тебе так много хорошего, что пришлось построить целую вселенную.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-267",
+    "world": "stars",
+    "category": "Восхищение",
+    "title": "Мысль · 6",
+    "text": "Твои старания заслуживают признания, даже если никто не аплодирует.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-268",
+    "world": "stars",
+    "category": "Восхищение",
+    "title": "Созвездие «Восхищение» · звезда 13",
+    "text": "Восхищаться тобой — моё любимое занятие.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-269",
+    "world": "stars",
+    "category": "Восхищение",
+    "title": "Мысль · 7",
+    "text": "Мне нравится не придуманная идеальная версия тебя, а настоящая Алеся.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-270",
+    "world": "stars",
+    "category": "Восхищение",
+    "title": "Мысль · 8",
+    "text": "Чем больше я узнаю тебя, тем больше деталей начинаю ценить.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-271",
+    "world": "stars",
+    "category": "Уют",
+    "title": "Созвездие «Уют» · звезда 1",
+    "text": "Ты похожа на тёплый плед в холодный вечер.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-272",
+    "world": "stars",
+    "category": "Уют",
+    "title": "Мысль · 1",
+    "text": "Мне нравится, когда ты называешь меня «Котик» или «Котя».",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-273",
+    "world": "stars",
+    "category": "Уют",
+    "title": "Созвездие «Уют» · звезда 3",
+    "text": "С тобой уютно — даже через экран и тысячи километров.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-274",
+    "world": "stars",
+    "category": "Уют",
+    "title": "Мысль · 2",
+    "text": "В этих маленьких обращениях есть что-то очень тёплое для меня.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-275",
+    "world": "stars",
+    "category": "Уют",
+    "title": "Созвездие «Уют» · звезда 5",
+    "text": "Хочу однажды сидеть с тобой рядом, пить что-нибудь горячее и никуда не торопиться.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-276",
+    "world": "stars",
+    "category": "Уют",
+    "title": "Мысль · 3",
+    "text": "Наши звонки иногда ощущаются как уютное место, куда хочется возвращаться.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-277",
+    "world": "stars",
+    "category": "Уют",
+    "title": "Созвездие «Уют» · звезда 7",
+    "text": "Ты умеешь делать любой разговор уютным.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-278",
+    "world": "stars",
+    "category": "Уют",
+    "title": "Мысль · 4",
+    "text": "Мне нравится, что мы можем и смеяться, и говорить о серьёзном.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-279",
+    "world": "stars",
+    "category": "Уют",
+    "title": "Созвездие «Уют» · звезда 9",
+    "text": "Думать о тебе — как возвращаться домой после долгой дороги.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-280",
+    "world": "stars",
+    "category": "Уют",
+    "title": "Мысль · 5",
+    "text": "Даже через расстояние можно делиться простыми моментами дня.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-281",
+    "world": "stars",
+    "category": "Уют",
+    "title": "Созвездие «Уют» · звезда 11",
+    "text": "Мне кажется, уют — это не место. Это человек. Ты.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-282",
+    "world": "stars",
+    "category": "Уют",
+    "title": "Мысль · 6",
+    "text": "Я надеюсь, однажды мы сможем спокойно посидеть рядом и поговорить без спешки.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-283",
+    "world": "stars",
+    "category": "Уют",
+    "title": "Созвездие «Уют» · звезда 13",
+    "text": "Пусть в твоей жизни будет много уютных вечеров. И пусть в некоторых из них буду я.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-284",
+    "world": "stars",
+    "category": "Уют",
+    "title": "Мысль · 7",
+    "text": "Мне дорого чувство, когда не нужно придумывать особенный повод, чтобы написать тебе.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-285",
+    "world": "stars",
+    "category": "Уют",
+    "title": "Мысль · 8",
+    "text": "Пусть у тебя будет свой маленький уголок спокойствия и уюта.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-286",
+    "world": "stars",
+    "category": "Ты",
+    "title": "Созвездие «Ты» · звезда 1",
+    "text": "Ты — не просто человек, которого я люблю. Ты — человек, которым я восхищаюсь.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-287",
+    "world": "stars",
+    "category": "Ты",
+    "title": "Мысль · 1",
+    "text": "Ты не обязана быть похожей на кого-то другого, чтобы быть замечательной.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-288",
+    "world": "stars",
+    "category": "Ты",
+    "title": "Созвездие «Ты» · звезда 3",
+    "text": "Если бы меня спросили, что самое прекрасное я встретил в жизни, я бы ответил одним словом — тебя.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-289",
+    "world": "stars",
+    "category": "Ты",
+    "title": "Мысль · 2",
+    "text": "Мне нравится, что ты — это ты, со своими привычками, интересами и смешными моментами.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-290",
+    "world": "stars",
+    "category": "Ты",
+    "title": "Созвездие «Ты» · звезда 5",
+    "text": "Ты — причина, по которой эта вселенная существует.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-291",
+    "world": "stars",
+    "category": "Ты",
+    "title": "Мысль · 3",
+    "text": "Я не хочу сводить тебя к одному качеству: ты гораздо больше любого комплимента.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-292",
+    "world": "stars",
+    "category": "Ты",
+    "title": "Созвездие «Ты» · звезда 7",
+    "text": "Мне не нужно, чтобы ты была идеальной. Мне нравишься ты — настоящая.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-293",
+    "world": "stars",
+    "category": "Ты",
+    "title": "Мысль · 4",
+    "text": "Мне нравится узнавать тебя постепенно, а не придумывать образ заранее.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-294",
+    "world": "stars",
+    "category": "Ты",
+    "title": "Созвездие «Ты» · звезда 9",
+    "text": "Спасибо, что ты — это ты.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-295",
+    "world": "stars",
+    "category": "Ты",
+    "title": "Мысль · 5",
+    "text": "Тебе не нужно быть идеальной, чтобы заслуживать уважения и доброты.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-296",
+    "world": "stars",
+    "category": "Ты",
+    "title": "Созвездие «Ты» · звезда 11",
+    "text": "Ты — моё любимое «доброе утро» и моё любимое «спокойной ночи».",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-297",
+    "world": "stars",
+    "category": "Ты",
+    "title": "Мысль · 6",
+    "text": "Я ценю в тебе и серьёзность, и ту самую забавную глупость, о которой ты сама знаешь.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-298",
+    "world": "stars",
+    "category": "Ты",
+    "title": "Созвездие «Ты» · звезда 13",
+    "text": "Сколько бы звёзд ни было на этом небе, ты всё равно ярче.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-299",
+    "world": "stars",
+    "category": "Ты",
+    "title": "Мысль · 7",
+    "text": "Ты заслуживаешь любви, в которой можно оставаться собой.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  },
+  {
+    "id": "star-300",
+    "world": "stars",
+    "category": "Ты",
+    "title": "Мысль · 8",
+    "text": "Спасибо, что однажды наши дороги пересеклись.",
+    "optionalImage": null,
+    "optionalDate": null,
+    "isPlaceholder": false
+  }
 ]

@@ -21,8 +21,6 @@ export interface Settings {
   music: boolean;
   ambience: boolean;
   reducedMotion: boolean;
-  /** bloom, виньетка, отражения — только в режиме High */
-  postfx: boolean;
 }
 
 export interface GardenFlower {
@@ -41,6 +39,8 @@ export interface SaveData {
   favorites: string[];
   garden: GardenFlower[];
   infinitySeen: boolean;
+  /** финальный остров открыт кнопкой «К финалу», не дожидаясь всех 1000 записей */
+  finalUnlocked: boolean;
   eggs: string[];
   settings: Settings;
 }

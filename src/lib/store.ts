@@ -34,7 +34,6 @@ function defaultSettings(): Settings {
     music: true,
     ambience: true,
     reducedMotion: !!reduced,
-    postfx: true,
   };
 }
 
@@ -47,6 +46,7 @@ function fresh(): SaveData {
     favorites: [],
     garden: [],
     infinitySeen: false,
+    finalUnlocked: false,
     eggs: [],
     settings: defaultSettings(),
   };
@@ -78,6 +78,7 @@ export function sanitize(raw: unknown): SaveData {
     favorites: uniq(r.favorites),
     garden: dedupeGarden(garden),
     infinitySeen: !!r.infinitySeen,
+    finalUnlocked: !!r.finalUnlocked,
     eggs: Array.isArray(r.eggs) ? r.eggs.filter((x) => typeof x === 'string') : [],
     settings: {
       quality: s.quality === 'high' || s.quality === 'medium' || s.quality === 'low' ? s.quality : base.settings.quality,
@@ -86,7 +87,6 @@ export function sanitize(raw: unknown): SaveData {
       music: typeof s.music === 'boolean' ? s.music : true,
       ambience: typeof s.ambience === 'boolean' ? s.ambience : true,
       reducedMotion: typeof s.reducedMotion === 'boolean' ? s.reducedMotion : base.settings.reducedMotion,
-      postfx: typeof s.postfx === 'boolean' ? s.postfx : true,
     },
   };
 }
@@ -151,6 +151,10 @@ export const store = {
   },
   setIntroSeen() {
     if (!state.introSeen) set({ ...state, introSeen: true });
+  },
+  /** Открывает финальный остров досрочно (кнопка «К финалу»). */
+  unlockFinal() {
+    if (!state.finalUnlocked) set({ ...state, finalUnlocked: true });
   },
   setInfinitySeen() {
     if (!state.infinitySeen) set({ ...state, infinitySeen: true });
@@ -220,4 +224,9 @@ export function randomUnread(world?: WorldId): Entry | null {
 
 export function allOpened(data: SaveData) {
   return data.opened.length >= TOTAL_ENTRIES;
+}
+
+/** Доступен ли финальный остров: прочитано всё ИЛИ путешественница сама решила пройти к финалу. */
+export function finalAvailable(data: SaveData) {
+  return allOpened(data) || data.finalUnlocked;
 }

@@ -8,11 +8,11 @@ import { CONTENT, LETTER_CATEGORIES, SPECIAL } from '../../content';
 import { PREFIX, useSave } from '../../lib/store';
 import { useFocusRequest } from '../../lib/ui';
 import { egg, reveal } from '../../lib/actions';
-import { Particles, useScreenPick } from '../common3d';
+import { Particles, glowTexture, useScreenPick } from '../common3d';
+import { rng } from '../../lib/rng';
 import { LetterDrawer, SEAL_COLORS } from './Drawer';
-import { Env } from '../fx';
-import { Bookcases, Candle, Curtains, DESK_Y, Desk, DeskProps, Moonbeam, OilLamp, RainGlass, Room, Stacks } from './room';
 
+const DESK_Y = 1.0;
 const STACKS: [number, number][] = [
   [-1.25, -1.45], [-0.42, -1.5], [0.42, -1.5], [1.25, -1.45],
   [-0.85, -0.85], [0, -0.9], [0.85, -0.85],
@@ -74,7 +74,7 @@ function WindowView() {
               float drop = step(0.55, h(vec2(col, 7.0))) * smoothstep(0.08, 0.0, abs(fract(rx) - 0.5)) * smoothstep(0.82, 1.0, ry);
               c += drop * vec3(0.7, 0.8, 1.0) * 0.4;
               gl_FragColor = vec4(c, 1.0);
-             gl_FragColor = linearToOutputTexel(vec4(pow(max(gl_FragColor.rgb, vec3(0.0)), vec3(2.2)), gl_FragColor.a)); }`}
+            }`}
         />
       </mesh>
       <mesh geometry={frame} position={[0, 0.08, 0.08]}>
@@ -115,6 +115,91 @@ function Cat() {
         <mesh key={sd} position={[sd * 0.045, 0.47, 0.15]}><sphereGeometry args={[0.018, 8, 6]} /><meshBasicMaterial color="#b8e0d2" /></mesh>
       ))}
       <mesh ref={tail} position={[-0.2, 0.06, 0]}><torusGeometry args={[0.16, 0.03, 6, 16, Math.PI]} />{m}</mesh>
+    </group>
+  );
+}
+
+function Shelves() {
+  const ref = useRef<THREE.InstancedMesh>(null);
+  const books = useMemo(() => {
+    const r = rng(4);
+    const out: { p: [number, number, number]; s: [number, number, number]; c: string }[] = [];
+    for (const side of [-1, 1])
+      for (let row = 0; row < 4; row++)
+        for (let k = 0; k < 11; k++) {
+          const h = 0.28 + r() * 0.12;
+          out.push({ p: [side * 3.85, 1.2 + row * 0.62 + h / 2, -2.9 + k * 0.17], s: [0.22, h, 0.13], c: ['#8a5a7a', '#5a6a9a', '#b07a5a', '#6a8a7a', '#9a6a8a', '#c0a070'][Math.floor(r() * 6)] });
+        }
+    return out;
+  }, []);
+  useEffect(() => {
+    const o = new THREE.Object3D();
+    const c = new THREE.Color();
+    books.forEach((b, i) => {
+      o.position.set(...b.p);
+      o.scale.set(...b.s);
+      o.rotation.set(0, 0, 0);
+      o.updateMatrix();
+      ref.current!.setMatrixAt(i, o.matrix);
+      ref.current!.setColorAt(i, c.set(b.c));
+    });
+    ref.current!.instanceMatrix.needsUpdate = true;
+    if (ref.current!.instanceColor) ref.current!.instanceColor.needsUpdate = true;
+  }, [books]);
+  return (
+    <group>
+      <instancedMesh ref={ref} args={[undefined, undefined, books.length]}>
+        <boxGeometry />
+        <meshStandardMaterial roughness={0.8} />
+      </instancedMesh>
+      {[-1, 1].map((side) =>
+        [0, 1, 2, 3].map((row) => (
+          <mesh key={`${side}${row}`} position={[side * 3.8, 1.17 + row * 0.62, -2.05]}>
+            <boxGeometry args={[0.4, 0.05, 2.0]} />
+            <meshStandardMaterial color="#4a3226" />
+          </mesh>
+        )),
+      )}
+    </group>
+  );
+}
+
+function Candle({ x, z }: { x: number; z: number }) {
+  const light = useRef<THREE.PointLight>(null);
+  const flame = useRef<THREE.Sprite>(null);
+  useFrame(({ clock }) => {
+    const t = clock.elapsedTime;
+    const f = 0.85 + Math.sin(t * 13 + x) * 0.06 + Math.sin(t * 7.3) * 0.05;
+    if (light.current) light.current.intensity = 5 * f;
+    if (flame.current) flame.current.scale.set(0.18, 0.32 * f, 1);
+  });
+  return (
+    <group position={[x, DESK_Y, z]}>
+      <mesh position={[0, 0.2, 0]}><cylinderGeometry args={[0.07, 0.08, 0.4, 14]} /><meshStandardMaterial color="#f6e7c8" roughness={0.6} /></mesh>
+      <sprite ref={flame} position={[0, 0.5, 0]}><spriteMaterial map={glowTexture()} color="#ffcf6b" depthWrite={false} blending={THREE.AdditiveBlending} /></sprite>
+      <sprite position={[0, 0.5, 0]} scale={[1.6, 1.6, 1]}><spriteMaterial map={glowTexture()} color="#ffb860" transparent opacity={0.35} depthWrite={false} blending={THREE.AdditiveBlending} /></sprite>
+      <pointLight ref={light} position={[0, 0.6, 0]} color="#ffb870" intensity={5} distance={5} decay={1.6} />
+    </group>
+  );
+}
+
+function Stacks3D({ counts }: { counts: number[] }) {
+  return (
+    <group>
+      {STACKS.map(([x, z], i) => (
+        <group key={i} position={[x, DESK_Y + 0.02, z]} rotation={[0, (i % 3 - 1) * 0.15, 0]}>
+          {Array.from({ length: Math.min(4, 1 + Math.ceil(counts[i] / 5)) }, (_, k) => (
+            <mesh key={k} position={[k * 0.015, k * 0.025, -k * 0.01]} rotation={[0, (k % 2 ? 0.08 : -0.06), 0]}>
+              <boxGeometry args={[0.52, 0.02, 0.34]} />
+              <meshStandardMaterial color={k % 2 ? '#f3e3d3' : '#fbefe4'} roughness={0.9} />
+            </mesh>
+          ))}
+          <mesh position={[0, 0.03 + Math.min(4, 1 + Math.ceil(counts[i] / 5)) * 0.025, 0.02]} rotation={[-Math.PI / 2, 0, 0]}>
+            <circleGeometry args={[0.07, 16]} />
+            <meshStandardMaterial color={SEAL_COLORS[i]} roughness={0.5} />
+          </mesh>
+        </group>
+      ))}
     </group>
   );
 }
@@ -167,24 +252,51 @@ export default function Letters3D({ quality, reduced }: SceneProps) {
   const counts = LETTER_CATEGORIES.map((c) => CONTENT.letters.filter((e) => e.category === c && !data.opened.includes(e.id)).length);
   return (
     <div className="flat" data-testid="letters-3d">
-      <Stage quality={quality} label="Дом писем" camera={{ fov: 52, position: [0, 2.9, 3.6] }} background="#1c1630" bloom={{ strength: 0.4, radius: 0.5, threshold: 0.92, vignette: 0.55, warmth: 0.9 }}>
-        <Env intensity={0.35} />
-        <ambientLight color="#c9b2e8" intensity={0.22} />
-        <hemisphereLight args={['#b8a1e3', '#2a1d22', 0.28]} />
-        <Room />
+      <Stage quality={quality} label="Дом писем" camera={{ fov: 52, position: [0, 2.9, 3.6] }} background="#1c1630">
+        <ambientLight color="#c9b2e8" intensity={0.35} />
+        <hemisphereLight args={['#b8a1e3', '#2a1d22', 0.35]} />
+        {/* комната */}
+        <mesh position={[0, 3, -4]}>
+          <planeGeometry args={[8, 6]} />
+          <meshStandardMaterial color="#4a3a72" roughness={0.95} />
+        </mesh>
+        {[-1, 1].map((s) => (
+          <mesh key={s} position={[s * 4, 3, 0]} rotation={[0, -s * Math.PI / 2, 0]}>
+            <planeGeometry args={[8, 6]} />
+            <meshStandardMaterial color="#3e3062" roughness={0.95} />
+          </mesh>
+        ))}
+        <mesh rotation={[-Math.PI / 2, 0, 0]}>
+          <planeGeometry args={[8, 8]} />
+          <meshStandardMaterial color="#4a3226" roughness={0.85} />
+        </mesh>
+        <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.01, 0.6]}>
+          <circleGeometry args={[1.6, 32]} />
+          <meshStandardMaterial color="#7a4f6a" roughness={1} />
+        </mesh>
         <WindowView />
-        <RainGlass />
-        <Curtains />
-        <Moonbeam quality={quality} />
         <Cat />
-        <Bookcases quality={quality} />
-        <Desk />
-        <DeskProps />
+        <Shelves />
+        {/* стол */}
+        <mesh position={[0, DESK_Y - 0.05, -0.85]}>
+          <boxGeometry args={[3.6, 0.1, 1.6]} />
+          <meshStandardMaterial color="#7a5640" roughness={0.7} />
+        </mesh>
+        {[[-1.65, -1.5], [1.65, -1.5], [-1.65, -0.2], [1.65, -0.2]].map(([x, z], i) => (
+          <mesh key={i} position={[x, (DESK_Y - 0.1) / 2, z]}>
+            <boxGeometry args={[0.12, DESK_Y - 0.1, 0.12]} />
+            <meshStandardMaterial color="#5a3e2e" />
+          </mesh>
+        ))}
         <Candle x={-1.6} z={-1.4} />
-        <Candle x={-1.42} z={-1.55} h={0.3} />
-        <OilLamp x={1.55} z={-1.35} />
-        <Stacks stacks={STACKS} counts={counts} colors={SEAL_COLORS} />
-        {!reduced && <Particles count={quality === 'high' ? 24 : 12} colors={['#ffe2a0', '#fff6d0']} size={[1.2, 2.4]} drift={0.5} speed={0.5} spawn={(_, o) => o.set((Math.random() - 0.5) * 7, 1.2 + Math.random() * 3.5, -3.5 + Math.random() * 4)} />}
+        <Candle x={1.6} z={-1.45} />
+        {/* чернильница и перо */}
+        <group position={[1.55, DESK_Y, -0.35]} rotation={[0, 0, -0.35]}>
+          <mesh position={[0, 0.08, 0]}><cylinderGeometry args={[0.08, 0.1, 0.16, 12]} /><meshStandardMaterial color="#2a2240" roughness={0.3} /></mesh>
+          <mesh position={[0, 0.45, 0]} rotation={[0, 0, 0.1]} scale={[0.08, 0.6, 0.02]}><sphereGeometry args={[1, 10, 8]} /><meshStandardMaterial color="#e9e3f2" /></mesh>
+        </group>
+        <Stacks3D counts={counts} />
+        {!reduced && <Particles count={quality === 'high' ? 36 : 18} colors={['#e9ff9a', '#fff6b0']} size={[3, 6]} drift={0.5} speed={0.5} spawn={(_, o) => o.set((Math.random() - 0.5) * 7, 1.2 + Math.random() * 3.5, -3.5 + Math.random() * 4)} />}
         <Rig onOpen={setCat} setHot={setHot} />
       </Stage>
       <div className="world-controls letter-rack">

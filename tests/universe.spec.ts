@@ -123,6 +123,32 @@ test.describe('Вселенная — основной сценарий', () => 
     await expect(page.getByTestId('island-infinity')).toHaveCount(0);
   });
 
+  test('кнопка «К финалу» открывает финальный остров без чтения всех мыслей', async ({ page }) => {
+    await seed(page, { quality: 'low', opened: idsFor(10) });
+    await page.goto('./#/map');
+    await expect(page.getByTestId('island-infinity')).toHaveCount(0);
+    await page.getByTestId('to-final').click();
+    await expect(page.getByTestId('final-confirm')).toBeVisible();
+    // «Продолжить путешествие» ничего не открывает
+    await page.getByRole('button', { name: 'Продолжить путешествие' }).click();
+    await expect(page.getByTestId('island-infinity')).toHaveCount(0);
+    await page.getByTestId('to-final').click();
+    await page.getByTestId('final-confirm').click();
+    await expect(page.getByTestId('final-letter')).toBeVisible({ timeout: 10_000 });
+    await expect(page.getByTestId('final-letter')).not.toContainText('Ты прочитала тысячу');
+    expect((await saved(page)).finalUnlocked).toBe(true);
+    // после перехода остров остаётся на карте, а следующий клик ведёт сразу к нему
+    await page.getByRole('button', { name: 'Вернуться во вселенную' }).click({ timeout: 40_000 });
+    await expect(page.getByTestId('island-infinity')).toBeVisible();
+  });
+
+  test('картинки музея открываются в окне чтения', async ({ page }) => {
+    await seed(page, { quality: 'low', opened: ['museum-003'] });
+    await page.goto('./#/museum');
+    const r = await page.evaluate(async () => (await fetch('./photos/museum-01.webp')).status);
+    expect(r).toBe(200);
+  });
+
   test('3D-миры (high) работают без ошибок', async ({ page }) => {
     const errors = collectErrors(page);
     await seed(page, { quality: 'high', reducedMotion: true });
@@ -137,20 +163,6 @@ test.describe('Вселенная — основной сценарий', () => 
       await page.keyboard.press('Escape');
     }
     expect((await saved(page)).opened).toHaveLength(5);
-    expect(errors).toEqual([]);
-  });
-
-  test('кинематографические эффекты можно выключить', async ({ page }) => {
-    const errors = collectErrors(page);
-    await seed(page, { quality: 'high', reducedMotion: true });
-    await page.goto('./#/garden');
-    await expect(page.getByTestId('garden-3d')).toBeVisible({ timeout: 15_000 });
-    await page.getByRole('button', { name: 'Настройки' }).click();
-    await page.getByRole('switch', { name: 'Кинематографические эффекты' }).click();
-    expect((await saved(page)).settings.postfx).toBe(false);
-    await page.keyboard.press('Escape');
-    await page.waitForTimeout(1500);
-    await expect(page.getByTestId('garden-3d')).toBeVisible();
     expect(errors).toEqual([]);
   });
 

@@ -10,14 +10,12 @@ import { PREFIX, store, useSave, worldProgress } from '../../lib/store';
 import { ui, useFocusRequest } from '../../lib/ui';
 import { egg, reveal } from '../../lib/actions';
 import { Particles, SkyDome, glowTexture, useDragLook, useScreenPick } from '../common3d';
-import { Clouds } from '../fx';
-import { FloatingIsland } from '../islands3d';
-import { Bridge, Butterfly, GardenTrees, Hills, Lanterns3D, Meadow, R, Shore, StonePath, Vegetation, Water } from './scenery';
 import { rng } from '../../lib/rng';
 import { IconEye } from '../../ui/icons';
-import { POND, canPlant, flowerColor, makeFlower, nextGardenEntry, onPath, randomFreeSpot } from './layout';
+import { POND, canPlant, flowerColor, makeFlower, nextGardenEntry, randomFreeSpot } from './layout';
 import type { GardenFlower } from '../../types';
 
+const R = 11; // радиус поляны в мире
 const GROW = 1.7; // секунд от ростка до цветка
 
 /* ───── геометрии цветов (один раз) ───── */
@@ -103,7 +101,7 @@ function Grass({ count, life }: { count: number; life: number }) {
             vec3 tipLive = mix(vec3(0.62, 0.86, 0.74), vec3(0.85, 0.80, 0.95), vShade*0.35);
             vec3 tip = mix(tipDull, tipLive, uLife);
             gl_FragColor = vec4(mix(base, tip, vH) * (0.85 + vShade*0.3), 1.0);
-           gl_FragColor = linearToOutputTexel(vec4(pow(max(gl_FragColor.rgb, vec3(0.0)), vec3(2.2)), gl_FragColor.a)); }`,
+          }`,
       }),
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [],
@@ -129,7 +127,6 @@ function Grass({ count, life }: { count: number; life: number }) {
       const d = Math.sqrt(r()) * R * 1.05;
       const x = Math.cos(a) * d, z = Math.sin(a) * d;
       if ((x / R - POND.x) ** 2 + (z / R - POND.z) ** 2 < POND.r * POND.r) continue;
-      if (onPath(x / R, z / R)) continue;
       o.position.set(x, 0, z);
       o.rotation.set(0, r() * Math.PI, (r() - 0.5) * 0.3);
       o.scale.setScalar(0.6 + r() * 0.9);
@@ -203,7 +200,7 @@ function Flowers({ flowers, born }: { flowers: GardenFlower[]; born: React.Mutab
       const e = bloom < 1 ? 1 - Math.pow(1 - bloom, 3) * (1 + 1.6 * bloom) : 1; // лёгкое «пружинное» раскрытие
       o.position.set(x + Math.sin(sway) * stemH * -1, stemH * grow, z);
       o.rotation.set(sway * 0.5, f.hue * 6.28 + t * 0.05, sway);
-      o.scale.setScalar(Math.max(0.0001, e) * 1.5);
+      o.scale.setScalar(Math.max(0.0001, e) * 1.75);
       o.updateMatrix();
       m.setMatrixAt(counters[f.kind]++, o.matrix);
     });
@@ -229,6 +226,85 @@ function Flowers({ flowers, born }: { flowers: GardenFlower[]; born: React.Mutab
         <instancedMesh key={k} ref={(el) => (heads.current[k] = el)} args={[g, undefined, 200]} frustumCulled={false}>
           <meshStandardMaterial roughness={0.6} emissive="#ffffff" emissiveIntensity={0.08} side={THREE.DoubleSide} flatShading={k === 0} />
         </instancedMesh>
+      ))}
+    </group>
+  );
+}
+
+function Pond() {
+  const mat = useRef<THREE.MeshStandardMaterial>(null);
+  useFrame(({ clock }) => mat.current && (mat.current.emissiveIntensity = 0.25 + Math.sin(clock.elapsedTime * 0.8) * 0.05));
+  return (
+    <group position={[POND.x * R, 0.02, POND.z * R]}>
+      <mesh rotation={[-Math.PI / 2, 0, 0]}>
+        <circleGeometry args={[POND.r * R, 40]} />
+        <meshStandardMaterial ref={mat} color="#3f5f8f" emissive="#6f8fd0" emissiveIntensity={0.25} roughness={0.08} metalness={0.6} />
+      </mesh>
+      <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, -0.005, 0]}>
+        <ringGeometry args={[POND.r * R, POND.r * R + 0.25, 40]} />
+        <meshStandardMaterial color="#5b5170" roughness={1} />
+      </mesh>
+      {[[0.6, 0.4], [-0.7, -0.3], [0.2, -0.9]].map(([x, z], i) => (
+        <mesh key={i} position={[x, 0.01, z]} rotation={[-Math.PI / 2, 0, i]}>
+          <circleGeometry args={[0.28, 12, 0, Math.PI * 1.8]} />
+          <meshStandardMaterial color="#7fb59c" />
+        </mesh>
+      ))}
+      <sprite position={[0.5, 0.18, 0.3]} scale={[1.1, 1.1, 1]}>
+        <spriteMaterial map={glowTexture()} color="#F5B8D2" transparent opacity={0.6} depthWrite={false} blending={THREE.AdditiveBlending} />
+      </sprite>
+    </group>
+  );
+}
+
+function Trees() {
+  const trees = useMemo(() => {
+    const r = rng(17);
+    return Array.from({ length: 11 }, (_, i) => {
+      const a = (i / 11) * Math.PI * 2 + r() * 0.3;
+      const d = R * (1.18 + r() * 0.35);
+      return { x: Math.cos(a) * d, z: Math.sin(a) * d, s: 0.9 + r() * 0.8, c: ['#f2a7c3', '#f6c3d7', '#d996c8', '#b8a1e3'][i % 4] };
+    });
+  }, []);
+  return (
+    <group>
+      {trees.map((t, i) => (
+        <group key={i} position={[t.x, 0, t.z]} scale={t.s}>
+          <mesh position={[0, 1.1, 0]}>
+            <cylinderGeometry args={[0.12, 0.22, 2.2, 6]} />
+            <meshStandardMaterial color="#4a3a55" flatShading />
+          </mesh>
+          {[[0, 2.6, 0, 1.2], [0.7, 2.2, 0.3, 0.8], [-0.6, 2.3, -0.2, 0.85], [0.1, 3.2, 0.2, 0.75]].map(([x, y, z, s], k) => (
+            <mesh key={k} position={[x, y, z]} scale={s}>
+              <icosahedronGeometry args={[1, 0]} />
+              <meshStandardMaterial color={t.c} emissive={t.c} emissiveIntensity={0.18} flatShading />
+            </mesh>
+          ))}
+        </group>
+      ))}
+    </group>
+  );
+}
+
+function Lanterns() {
+  const spots = [[0.55, -0.55], [-0.75, -0.35], [0.7, 0.5]];
+  return (
+    <group>
+      {spots.map(([x, z], i) => (
+        <group key={i} position={[x * R, 0, z * R]}>
+          <mesh position={[0, 0.9, 0]}>
+            <cylinderGeometry args={[0.04, 0.05, 1.8, 6]} />
+            <meshStandardMaterial color="#2e2540" />
+          </mesh>
+          <mesh position={[0, 1.85, 0]}>
+            <boxGeometry args={[0.22, 0.28, 0.22]} />
+            <meshBasicMaterial color="#ffd9a0" />
+          </mesh>
+          <sprite position={[0, 1.85, 0]} scale={[2.4, 2.4, 1]}>
+            <spriteMaterial map={glowTexture()} color="#ffcf8a" transparent opacity={0.6} depthWrite={false} blending={THREE.AdditiveBlending} />
+          </sprite>
+          <pointLight position={[0, 1.85, 0]} color="#ffc98a" intensity={6} distance={6} decay={1.5} />
+        </group>
       ))}
     </group>
   );
@@ -263,7 +339,7 @@ function Petals({ count }: { count: number }) {
             float a = c.x*c.x*4.0 + c.y*c.y*9.0;
             if (a > 0.25) discard;
             gl_FragColor = vec4(mix(vec3(1.0,0.78,0.86), vec3(1.0,0.93,0.96), vSeed), 0.9);
-           gl_FragColor = linearToOutputTexel(vec4(pow(max(gl_FragColor.rgb, vec3(0.0)), vec3(2.2)), gl_FragColor.a)); }`,
+          }`,
       }),
     [],
   );
@@ -282,6 +358,32 @@ function Petals({ count }: { count: number }) {
   useEffect(() => () => { geo.dispose(); mat.dispose(); }, [geo, mat]);
   useFrame((_, dt) => (mat.uniforms.uTime.value += dt));
   return <points geometry={geo} material={mat} frustumCulled={false} />;
+}
+
+function Butterfly({ seed }: { seed: number }) {
+  const ref = useRef<THREE.Group>(null);
+  const l = useRef<THREE.Mesh>(null);
+  const r = useRef<THREE.Mesh>(null);
+  const c = ['#b8a1e3', '#f5b8d2', '#EBCB91', '#D6E5FF'][seed % 4];
+  useFrame(({ clock }) => {
+    const t = clock.elapsedTime * 0.35 + seed * 10;
+    const g = ref.current!;
+    g.position.set(Math.sin(t * 0.7) * 6 + Math.sin(t * 1.9) * 1.5, 1.2 + Math.sin(t * 2.3) * 0.5, Math.cos(t * 0.5) * 5);
+    g.rotation.y = Math.atan2(Math.cos(t * 0.7) * 0.7, -Math.sin(t * 0.5) * 0.5);
+    const f = Math.sin(clock.elapsedTime * 14 + seed) * 0.9;
+    l.current!.rotation.z = f;
+    r.current!.rotation.z = -f;
+  });
+  return (
+    <group ref={ref} scale={0.5}>
+      {[l, r].map((ref2, i) => (
+        <mesh key={i} ref={ref2}>
+          <circleGeometry args={[0.3, 6, i ? Math.PI / 2 : -Math.PI / 2, Math.PI]} />
+          <meshBasicMaterial color={c} side={THREE.DoubleSide} transparent opacity={0.9} />
+        </mesh>
+      ))}
+    </group>
+  );
 }
 
 /** Золотой светлячок — пасхалка. */
@@ -379,26 +481,24 @@ export default function Garden3D({ quality, reduced }: SceneProps) {
   const hi = quality === 'high';
   return (
     <div className="flat" data-testid="garden-3d">
-      <Stage bloom={{ strength: 0.55, radius: 0.6, threshold: 0.88, vignette: 0.45, warmth: 0.6 }} quality={quality} label="Сад нежности" camera={{ fov: 50, position: [0, 6, 14] }} background="#2b2350">
-        <SkyDome top="#140f36" mid="#6a5094" bottom="#e9a9c4" radius={140} />
-        <fog attach="fog" args={['#6a5390', 22, 90]} />
-        <ambientLight color="#d9c6f2" intensity={0.35 + life * 0.3} />
-        <hemisphereLight args={['#ffd9e8', '#2a2246', 0.6]} />
-        <directionalLight position={[-10, 14, -8]} color="#ffe6d0" intensity={1.3} />
-        <directionalLight position={[10, 6, 10]} color="#9fb0ff" intensity={0.4} />
-        <Clouds count={hi ? 26 : 12} area={160} y={26} yJitter={8} size={[14, 28]} opacity={0.55} light="#ffd6e6" shadow="#6a5094" seed={7} avoid={30} />
-        <group position={[-34, 18, -52]} scale={2.2}><FloatingIsland seed={61} radius={2.4} depth={4} quality="medium" waterfall={Math.PI / 2} /></group>
-        <group position={[40, 24, -40]} scale={1.4}><FloatingIsland seed={62} radius={2.2} depth={3.6} quality="medium" /></group>
-        <Hills />
-        <Meadow />
+      <Stage quality={quality} label="Сад нежности" camera={{ fov: 50, position: [0, 6, 14] }} background="#2b2350">
+        <SkyDome top="#1b1640" mid="#7a5f9e" bottom="#f0b7c9" radius={120} />
+        <fog attach="fog" args={['#6f5a96', 16, 60]} />
+        <ambientLight color="#d9c6f2" intensity={0.55 + life * 0.35} />
+        <hemisphereLight args={['#ffd9e8', '#2a2246', 0.7]} />
+        <directionalLight position={[-8, 12, -6]} color="#fff1e0" intensity={1.1} />
+        <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, -0.01, 0]}>
+          <circleGeometry args={[R * 2.4, 48]} />
+          <meshStandardMaterial color="#2c3a46" roughness={1} />
+        </mesh>
+        <mesh rotation={[-Math.PI / 2, 0, 0]}>
+          <circleGeometry args={[R * 1.08, 48]} />
+          <meshStandardMaterial color="#35544f" roughness={1} />
+        </mesh>
         <Grass count={hi ? 9000 : 3500} life={life} />
-        <Water />
-        <Shore />
-        <Bridge />
-        <StonePath />
-        <Vegetation quality={quality} />
-        <GardenTrees quality={quality} />
-        <Lanterns3D />
+        <Pond />
+        <Trees />
+        <Lanterns />
         <Flowers flowers={flowers} born={born} />
         {!reduced && <Petals count={hi ? 260 : 110} />}
         <Particles count={hi ? 90 : 45} colors={['#ffe9a8', '#fff6d0', '#d9ffcf']} size={[3, 6]} drift={0.9} speed={0.6} opacity={0.4 + life * 0.6} spawn={(_, o) => o.set((Math.random() - 0.5) * 22, 0.3 + Math.random() * 2.6, (Math.random() - 0.5) * 20)} />

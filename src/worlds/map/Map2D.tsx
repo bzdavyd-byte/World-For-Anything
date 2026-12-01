@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
 import type { SceneProps } from '../../scenes/WorldView';
-import { allOpened, useSave, worldProgress } from '../../lib/store';
+import { finalAvailable, useSave, worldProgress } from '../../lib/store';
 import { go } from '../../lib/ui';
 import { audio } from '../../lib/audio';
 import { IslandArt, StarField, SvgDefs, useSize } from '../flat2d';
@@ -10,7 +10,7 @@ import { DailyCard, INFINITY_ISLAND, ISLANDS, islandName } from './common';
 export default function Map2D(_: SceneProps) {
   const { w, h } = useSize();
   const data = useSave();
-  const unlocked = allOpened(data);
+  const unlocked = finalAvailable(data);
   const [hot, setHot] = useState<string | null>(null);
   const portrait = h > w;
   const cx = w / 2;

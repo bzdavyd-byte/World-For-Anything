@@ -6,9 +6,7 @@ import { Stage } from '../../scenes/Stage';
 import type { SceneProps } from '../../scenes/WorldView';
 import { store } from '../../lib/store';
 import { audio } from '../../lib/audio';
-import { Particles, glowTexture } from '../common3d';
-import { NebulaSky } from '../fx';
-import { Beyond, CameraPath, Portal, Ribbons, Warp, type Story } from './cinema';
+import { Nebula, Particles, glowTexture } from '../common3d';
 import { FinalLetter } from './FinalLetter';
 
 const lemniscate = (t: number, s: number, out: THREE.Vector3) => {
@@ -36,14 +34,14 @@ function Gathering({ st, count }: { st: { gather: number; spin: number }; count:
             p += vec3(0.0, 0.0, sin(uT*2.0 + aSeed*60.0) * 0.15 * g);
             vec4 mv = modelViewMatrix * vec4(p, 1.0);
             gl_Position = projectionMatrix * mv;
-            gl_PointSize = (3.0 + aSeed*4.5) * uPix * (30.0 / -mv.z) * (0.7 + 0.3*sin(uT*3.0 + aSeed*50.0));
+            gl_PointSize = (4.0 + aSeed*6.0) * uPix * (30.0 / -mv.z) * (0.7 + 0.3*sin(uT*3.0 + aSeed*50.0));
             vS = aSeed;
           }`,
         fragmentShader: /* glsl */ `
           uniform sampler2D uTex; varying float vS;
           void main(){ vec4 t = texture2D(uTex, gl_PointCoord);
             vec3 c = mix(vec3(1.0,0.83,0.55), mix(vec3(0.96,0.72,0.82), vec3(0.72,0.63,0.89), vS), 0.45);
-            gl_FragColor = vec4(c, t.a);  gl_FragColor = linearToOutputTexel(vec4(pow(max(gl_FragColor.rgb, vec3(0.0)), vec3(2.2)), gl_FragColor.a)); }`,
+            gl_FragColor = vec4(c, t.a); }`,
       }),
     [],
   );
@@ -76,6 +74,42 @@ function Gathering({ st, count }: { st: { gather: number; spin: number }; count:
   return <points ref={ref} geometry={geo} material={mat} frustumCulled={false} />;
 }
 
+function Portal({ st }: { st: { portal: number } }) {
+  const g = useRef<THREE.Group>(null);
+  const r1 = useRef<THREE.Mesh>(null);
+  useFrame((_, dt) => {
+    const s = st.portal;
+    g.current!.scale.setScalar(Math.max(0.0001, s));
+    g.current!.visible = s > 0.01;
+    r1.current!.rotation.z += dt * 0.6;
+  });
+  return (
+    <group ref={g} position={[0, 0, -2]}>
+      <mesh ref={r1}>
+        <torusGeometry args={[3.2, 0.06, 12, 128]} />
+        <meshBasicMaterial color="#ffe3b0" />
+      </mesh>
+      <mesh>
+        <circleGeometry args={[3.15, 64]} />
+        <meshBasicMaterial color="#B8A1E3" transparent opacity={0.18} blending={THREE.AdditiveBlending} depthWrite={false} />
+      </mesh>
+      <sprite scale={[12, 12, 1]}>
+        <spriteMaterial map={glowTexture()} color="#EBCB91" transparent opacity={0.7} depthWrite={false} blending={THREE.AdditiveBlending} />
+      </sprite>
+    </group>
+  );
+}
+
+function CameraFly({ st }: { st: { fly: number; spin: number } }) {
+  useFrame(({ camera, clock }) => {
+    const z = 26 - st.fly * 30;
+    camera.position.set(Math.sin(clock.elapsedTime * 0.1) * 1.5 * (1 - st.fly), Math.cos(clock.elapsedTime * 0.13) * 0.8, z);
+    camera.lookAt(0, 0, z - 10);
+    camera.rotation.z = st.spin;
+  });
+  return null;
+}
+
 function Stars({ st, quality }: { st: { stars: number }; quality: SceneProps['quality'] }) {
   const ref = useRef<THREE.Group>(null);
   useFrame((_, dt) => (ref.current!.rotation.z += dt * 0.02 * (1 + st.stars * 6)));
@@ -87,39 +121,38 @@ function Stars({ st, quality }: { st: { stars: number }; quality: SceneProps['qu
 }
 
 export default function Infinity3D({ quality, reduced }: SceneProps) {
-  const st = useMemo<Story & { spin: number }>(() => ({ stars: 0, gather: 0, ribbons: 0, portal: 0, fly: 0, spin: 0, space: 0 }), []);
+  const st = useMemo(() => ({ stars: 0, gather: 0, portal: 0, fly: 0, spin: 0, space: 0 }), []);
   const [letter, setLetter] = useState(false);
   useEffect(() => {
     store.setInfinitySeen();
     if (reduced) {
-      Object.assign(st, { stars: 1, gather: 1, ribbons: 1, portal: 1, fly: 1, space: 1 });
+      Object.assign(st, { stars: 1, gather: 1, portal: 1, fly: 1, space: 1 });
       setLetter(true);
       return;
     }
     const tl = gsap.timeline();
     tl.to(st, { stars: 1, duration: 3, ease: 'sine.inOut' })
       .to(st, { gather: 1, duration: 5, ease: 'power2.inOut' }, 1)
-      .to(st, { ribbons: 1, duration: 2, ease: 'sine.out' }, '-=1.2')
       .call(() => audio.chime('magic'))
-      .to(st, { portal: 1, duration: 2.2, ease: 'back.out(1.4)' }, '+=0.4')
-      .to(st, { fly: 1, duration: 6.5, ease: 'power2.inOut' }, '+=0.6')
-      .to(st, { space: 1, duration: 2.5, ease: 'sine.out' }, '-=2.2')
-      .call(() => setLetter(true), [], '-=0.6');
+      .to(st, { portal: 1, duration: 2.2, ease: 'back.out(1.4)' }, '+=0.6')
+      .to(st, { fly: 1, spin: 0.25, space: 1, duration: 4, ease: 'power2.inOut' }, '+=0.4')
+      .call(() => setLetter(true), [], '-=0.8');
     return () => {
       tl.kill();
     };
   }, [st, reduced]);
   return (
     <div className="flat" data-testid="infinity-3d">
-      <Stage quality={quality} label="Бесконечность" camera={{ fov: 55, position: [0, 0, 26], far: 700 }} background="#07061a" bloom={{ strength: 0.65, radius: 0.6, threshold: 0.85, vignette: 0.55, warmth: 0.7 }}>
-        <NebulaSky quality={quality} radius={300} colors={['#a070e0', '#ff9ac8', '#5a60d0', '#ffcf80']} base={['#05031a', '#1a0f3a']} milky={1.4} intensity={1.6} />
+      <Stage quality={quality} label="Бесконечность" camera={{ fov: 55, position: [0, 0, 26], far: 600 }} background="#07061a">
         <Stars st={st} quality={quality} />
-        <Warp st={st} quality={quality} />
-        <Gathering st={st} count={quality === 'high' ? 6000 : 2600} />
-        <Ribbons st={st} />
+        <Nebula position={[-30, 10, -60]} scale={90} color="#B8A1E3" seed={21} opacity={0.6} />
+        <Nebula position={[30, -10, -70]} scale={90} color="#F5B8D2" seed={22} opacity={0.5} />
+        <Nebula position={[0, 0, -40]} scale={120} color="#EBCB91" seed={23} opacity={0.35} />
+        <group position={[0, 0, 0]}>
+          <Gathering st={st} count={quality === 'high' ? 5000 : 2200} />
+        </group>
         <Portal st={st} />
-        <Beyond st={st} quality={quality} />
-        <CameraPath st={st} />
+        <CameraFly st={st} />
       </Stage>
       <FinalLetter show={letter} />
       {!letter && (

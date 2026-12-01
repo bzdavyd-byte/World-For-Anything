@@ -9,14 +9,10 @@ import { useSave, PREFIX } from '../../lib/store';
 import { useFocusRequest, useUI } from '../../lib/ui';
 import { reveal, egg } from '../../lib/actions';
 import { SPECIAL } from '../../content';
-import { Particles, glowTexture, useDragLook, useScreenPick } from '../common3d';
-import { NebulaSky } from '../fx';
-import { Aurora, Galaxies, Moon3D, Mountains, RingedPlanet } from './deepspace';
+import { Nebula, Particles, glowTexture, useDragLook, useScreenPick } from '../common3d';
 import { STARS, STAR_LINKS, STAR_COUNT } from './layout';
 
 const R = 60;
-const MOON = { az: 1.15, el: 0.95 };
-const MOON_POS = new THREE.Vector3(-Math.sin(MOON.az) * Math.cos(MOON.el), Math.sin(MOON.el), -Math.cos(MOON.az) * Math.cos(MOON.el)).multiplyScalar(R * 1.4);
 const dirOf = (az: number, el: number, out = new THREE.Vector3()) => out.set(-Math.sin(az) * Math.cos(el), Math.sin(el), -Math.cos(az) * Math.cos(el));
 
 const starVert = /* glsl */ `
@@ -46,7 +42,7 @@ const starFrag = /* glsl */ `
     float a = t.a + ray * (0.35 + vOpen*0.5 + vHot*0.4);
     a *= smoothstep(0.5, 0.35, d) * (0.6 + 0.4*vTw);
     gl_FragColor = vec4(col * (1.0 + vHot*0.6), a);
-   gl_FragColor = linearToOutputTexel(vec4(pow(max(gl_FragColor.rgb, vec3(0.0)), vec3(2.2)), gl_FragColor.a)); }`;
+  }`;
 
 function StarField({ openedIdx, hot }: { openedIdx: Set<number>; hot: React.MutableRefObject<number | null> }) {
   const { gl } = useThree();
@@ -168,6 +164,48 @@ function ShootingStars({ reduced }: { reduced: boolean }) {
   );
 }
 
+const MOON = { az: 1.15, el: 0.95 };
+
+function Moon() {
+  const p = useMemo(() => dirOf(MOON.az, MOON.el).multiplyScalar(R * 1.4), []);
+  const tex = useMemo(() => {
+    const c = document.createElement('canvas');
+    c.width = c.height = 256;
+    const g = c.getContext('2d')!;
+    const gr = g.createRadialGradient(110, 100, 10, 128, 128, 128);
+    gr.addColorStop(0, '#fffaf0');
+    gr.addColorStop(1, '#d9def5');
+    g.fillStyle = gr;
+    g.beginPath();
+    g.arc(128, 128, 126, 0, 7);
+    g.fill();
+    for (let i = 0; i < 18; i++) {
+      g.fillStyle = `rgba(150,150,200,${0.08 + Math.random() * 0.1})`;
+      g.beginPath();
+      g.arc(40 + Math.random() * 176, 40 + Math.random() * 176, 6 + Math.random() * 18, 0, 7);
+      g.fill();
+    }
+    // серп: затемняем часть
+    g.globalCompositeOperation = 'destination-out';
+    g.beginPath();
+    g.arc(170, 110, 118, 0, 7);
+    g.fill();
+    const t = new THREE.CanvasTexture(c);
+    t.colorSpace = THREE.SRGBColorSpace;
+    return t;
+  }, []);
+  useEffect(() => () => tex.dispose(), [tex]);
+  return (
+    <group position={p}>
+      <sprite scale={[11, 11, 1]}>
+        <spriteMaterial map={tex} transparent depthWrite={false} />
+      </sprite>
+      <sprite scale={[34, 34, 1]}>
+        <spriteMaterial map={glowTexture()} color="#D6E5FF" transparent opacity={0.35} depthWrite={false} blending={THREE.AdditiveBlending} />
+      </sprite>
+    </group>
+  );
+}
 
 function Rig({ reduced, openedIdx }: { reduced: boolean; openedIdx: Set<number> }) {
   const { camera, size } = useThree();
@@ -237,8 +275,7 @@ function Rig({ reduced, openedIdx }: { reduced: boolean; openedIdx: Set<number> 
     camera.rotation.order = 'YXZ';
     camera.rotation.y = look.current.yaw;
     camera.rotation.x = look.current.pitch;
-    const t = performance.now() / 1000;
-    camera.position.set(Math.sin(t * 0.13) * 0.6, Math.sin(t * 0.17) * 0.3, Math.cos(t * 0.11) * 0.4);
+    camera.position.set(0, 0, 0);
     void tmp;
   });
   return (
@@ -303,25 +340,18 @@ export default function Stars3D({ quality, reduced }: SceneProps) {
   }, [data.opened]);
   return (
     <div className="flat" data-testid="stars-3d">
-      <Stage quality={quality} label="Мир звёзд" camera={{ fov: 60, position: [0, 0, 0], far: 500 }} background="#0b0920" bloom={{ strength: 0.9, radius: 0.7, threshold: 0.7, vignette: 0.5, warmth: 0.3 }}>
-        <NebulaSky quality={quality} colors={['#9a7ad8', '#f0a0c8', '#4a5ac0', '#ebcb91']} base={['#05041a', '#100c30']} milky={1.8} intensity={1.7} />
-        <Particles count={quality === 'high' ? 4200 : 1800} colors={['#FFF1F5', '#D6E5FF', '#B8A1E3', '#F5B8D2', '#ffe0b0']} size={[2.5, 8]} drift={0} twinkle={0.8} spawn={(_, o) => o.setFromSphericalCoords(150 + Math.random() * 30, Math.acos(Math.random() * 1.9 - 0.9), Math.random() * Math.PI * 2)} />
-        {/* Млечный Путь — плотная звёздная пыль вдоль полосы */}
-        <Particles count={quality === 'high' ? 3000 : 1200} colors={['#fff1f5', '#f5d8e8', '#d6e5ff']} size={[1.5, 4]} drift={0} twinkle={0.5} spawn={(_, o) => {
-          const axis = new THREE.Vector3(0.35, 0.85, -0.4).normalize();
-          const t1 = new THREE.Vector3(1, 0, 0).cross(axis).normalize();
-          const t2 = axis.clone().cross(t1);
-          const a = Math.random() * Math.PI * 2;
-          const off = (Math.random() + Math.random() + Math.random() - 1.5) * 0.18;
-          o.copy(t1).multiplyScalar(Math.cos(a)).addScaledVector(t2, Math.sin(a)).addScaledVector(axis, off).normalize().multiplyScalar(160);
-        }} />
-        {/* ближняя пыль — даёт параллакс и глубину */}
-        <Particles count={quality === 'high' ? 260 : 100} colors={['#b8a1e3', '#f5b8d2', '#d6e5ff']} size={[2, 5]} drift={1.5} speed={0.3} opacity={0.5} spawn={(_, o) => o.setFromSphericalCoords(12 + Math.random() * 30, Math.acos(Math.random() * 1.6 - 0.6), Math.random() * Math.PI * 2)} />
-        <Galaxies />
-        <RingedPlanet az={-1.75} el={0.55} dist={150} />
-        {quality === 'high' || quality === 'medium' ? <Aurora quality={quality} /> : null}
-        <Mountains />
-        <Moon3D position={MOON_POS} />
+      <Stage quality={quality} label="Мир звёзд" camera={{ fov: 60, position: [0, 0, 0], far: 500 }} background="#0b0920">
+        <Particles count={quality === 'high' ? 3500 : 1600} colors={['#FFF1F5', '#D6E5FF', '#B8A1E3', '#F5B8D2']} size={[4, 9]} drift={0} twinkle={0.8} spawn={(_, o) => o.setFromSphericalCoords(140 + Math.random() * 40, Math.acos(Math.random() * 2 - 1), Math.random() * Math.PI * 2)} />
+        <Nebula position={[-60, 40, -90]} scale={120} color="#B8A1E3" seed={1} opacity={0.55} />
+        <Nebula position={[70, 25, -80]} scale={110} color="#F5B8D2" seed={2} opacity={0.4} />
+        <Nebula position={[0, 70, -60]} scale={130} color="#6a73c9" seed={5} opacity={0.45} />
+        <Nebula position={[-90, 10, 20]} scale={100} color="#B8E0D2" seed={6} opacity={0.25} />
+        <Nebula position={[90, 30, 10]} scale={100} color="#EBCB91" seed={8} opacity={0.2} />
+        <mesh position={[0, -30, 0]} rotation={[-Math.PI / 2, 0, 0]}>
+          <circleGeometry args={[400, 32]} />
+          <meshBasicMaterial color="#0e0b24" />
+        </mesh>
+        <Moon />
         <ShootingStars reduced={reduced} />
         <Rig reduced={reduced} openedIdx={openedIdx} />
         <ConstellationNames openedIdx={openedIdx} />

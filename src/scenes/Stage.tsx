@@ -4,8 +4,6 @@ import { Canvas } from '@react-three/fiber';
 export interface CamOpts { fov?: number; near?: number; far?: number; position?: [number, number, number] }
 import * as THREE from 'three';
 import { markWebglBroken } from './guards';
-import { useSave } from '../lib/store';
-import { FpsGuard, PostFX, type BloomOpts } from '../worlds/fx';
 import type { Quality } from '../types';
 
 function usePageVisible() {
@@ -24,9 +22,7 @@ export function Stage({
   camera,
   background = '#100D24',
   label,
-  bloom,
 }: {
-  bloom?: BloomOpts;
   quality: Quality;
   children: ReactNode;
   camera?: CamOpts;
@@ -34,8 +30,6 @@ export function Stage({
   label: string;
 }) {
   const visible = usePageVisible();
-  const { postfx } = useSave().settings;
-  const fx = quality === 'high' && postfx;
   // при размонтировании R3F сам вызывает forceContextLoss — это не авария
   const alive = useRef(true);
   useEffect(() => {
@@ -50,7 +44,7 @@ export function Stage({
         dpr={quality === 'high' ? [1, 2] : [1, 1.5]}
         frameloop={visible ? 'always' : 'never'}
         camera={{ fov: 50, near: 0.1, far: 400, position: [0, 0, 10], ...camera }}
-        gl={{ antialias: quality === 'high' && !fx, powerPreference: 'high-performance', alpha: false, stencil: false }}
+        gl={{ antialias: quality === 'high', powerPreference: 'high-performance', alpha: false, stencil: false }}
         onCreated={({ gl, scene }) => {
           gl.toneMapping = THREE.ACESFilmicToneMapping;
           gl.toneMappingExposure = 1.05;
@@ -64,8 +58,6 @@ export function Stage({
         }}
       >
         <Suspense fallback={null}>{children}</Suspense>
-        <FpsGuard />
-        {fx && <PostFX {...bloom} />}
       </Canvas>
     </div>
   );

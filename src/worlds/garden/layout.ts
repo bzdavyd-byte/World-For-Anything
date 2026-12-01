@@ -6,28 +6,9 @@ import type { GardenFlower } from '../../types';
 export const POND = { x: -0.42, z: 0.28, r: 0.22 };
 export const MIN_GAP = 0.075;
 
-/** Каменная дорожка через поляну и мостик над прудом (нормализованные координаты). */
-export const PATH: [number, number][] = [
-  [-1.05, 0.05], [-0.86, 0.16], [-0.7, 0.28],
-  [-0.14, 0.28], [0.02, 0.4], [0.12, 0.58], [0.2, 0.78], [0.26, 1.02],
-];
-export const BRIDGE = { from: [-0.7, 0.28] as [number, number], to: [-0.14, 0.28] as [number, number] };
-const PATH_W = 0.055;
-
-function distToSeg(px: number, pz: number, a: [number, number], b: [number, number]) {
-  const dx = b[0] - a[0], dz = b[1] - a[1];
-  const t = Math.max(0, Math.min(1, ((px - a[0]) * dx + (pz - a[1]) * dz) / (dx * dx + dz * dz)));
-  return Math.hypot(px - a[0] - dx * t, pz - a[1] - dz * t);
-}
-export function onPath(x: number, z: number) {
-  for (let i = 0; i < PATH.length - 1; i++) if (distToSeg(x, z, PATH[i], PATH[i + 1]) < PATH_W) return true;
-  return false;
-}
-
 export function canPlant(x: number, z: number, flowers: GardenFlower[]): boolean {
   if (x * x + z * z > 0.88 * 0.88) return false;
   if ((x - POND.x) ** 2 + (z - POND.z) ** 2 < (POND.r + 0.05) ** 2) return false;
-  if (onPath(x, z)) return false;
   for (const f of flowers) if ((f.x - x) ** 2 + (f.z - z) ** 2 < MIN_GAP * MIN_GAP) return false;
   return true;
 }
