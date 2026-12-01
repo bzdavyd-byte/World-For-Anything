@@ -21,6 +21,8 @@ export interface Settings {
   music: boolean;
   ambience: boolean;
   reducedMotion: boolean;
+  /** bloom, виньетка, отражения — только в режиме High */
+  postfx: boolean;
 }
 
 export interface GardenFlower {

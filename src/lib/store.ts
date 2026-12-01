@@ -34,6 +34,7 @@ function defaultSettings(): Settings {
     music: true,
     ambience: true,
     reducedMotion: !!reduced,
+    postfx: true,
   };
 }
 
@@ -87,6 +88,7 @@ export function sanitize(raw: unknown): SaveData {
       music: typeof s.music === 'boolean' ? s.music : true,
       ambience: typeof s.ambience === 'boolean' ? s.ambience : true,
       reducedMotion: typeof s.reducedMotion === 'boolean' ? s.reducedMotion : base.settings.reducedMotion,
+      postfx: typeof s.postfx === 'boolean' ? s.postfx : true,
     },
   };
 }

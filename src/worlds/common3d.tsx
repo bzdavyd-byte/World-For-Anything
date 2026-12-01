@@ -44,7 +44,7 @@ const particleFrag = /* glsl */ `
   void main(){
     vec4 t = texture2D(uTex, gl_PointCoord);
     gl_FragColor = vec4(vColor * t.rgb, t.a * vAlpha * uOpacity);
-  }`;
+   gl_FragColor = linearToOutputTexel(vec4(pow(max(gl_FragColor.rgb, vec3(0.0)), vec3(2.2)), gl_FragColor.a)); }`;
 
 export interface ParticleOpts {
   count: number;
@@ -118,7 +118,7 @@ export function SkyDome({ top, mid, bottom, radius = 180 }: { top: string; mid: 
         uniforms: { uTop: { value: new THREE.Color(top) }, uMid: { value: new THREE.Color(mid) }, uBot: { value: new THREE.Color(bottom) } },
         vertexShader: `varying vec3 vP; void main(){ vP = normalize(position); gl_Position = projectionMatrix*modelViewMatrix*vec4(position,1.0);} `,
         fragmentShader: `uniform vec3 uTop; uniform vec3 uMid; uniform vec3 uBot; varying vec3 vP;
-          void main(){ float h = vP.y; vec3 c = h > 0.0 ? mix(uMid, uTop, smoothstep(0.0, 0.7, h)) : mix(uMid, uBot, smoothstep(0.0, 0.5, -h)); gl_FragColor = vec4(c,1.0);} `,
+          void main(){ float h = vP.y; vec3 c = h > 0.0 ? mix(uMid, uTop, smoothstep(0.0, 0.7, h)) : mix(uMid, uBot, smoothstep(0.0, 0.5, -h)); gl_FragColor = vec4(c,1.0); gl_FragColor = linearToOutputTexel(vec4(pow(max(gl_FragColor.rgb, vec3(0.0)), vec3(2.2)), gl_FragColor.a)); } `,
       }),
     [top, mid, bottom],
   );

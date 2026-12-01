@@ -177,6 +177,7 @@ export function SettingsPanel() {
         <button aria-pressed={!s.qualityAuto && s.quality === 'medium'} onClick={() => setQ('medium')}>Medium</button>
         <button aria-pressed={!s.qualityAuto && s.quality === 'low'} onClick={() => setQ('low')}>Low · 2D</button>
       </div>
+      <div className="row"><div className="label">Кинематографические эффекты<small>Свечение, отражения и цветокоррекция. Работают только в режиме High</small></div><Switch on={s.postfx} onChange={(v) => upd({ postfx: v })} label="Кинематографические эффекты" /></div>
       <div className="row"><div className="label">Меньше анимаций<small>Спокойные переходы без полётов камеры</small></div><Switch on={s.reducedMotion} onChange={(v) => upd({ reducedMotion: v })} label="Меньше анимаций" /></div>
       <div className="row"><div className="label">Громкость</div><input type="range" min={0} max={1} step={0.05} value={s.volume} onChange={(e) => upd({ volume: +e.target.value })} aria-label="Громкость" /></div>
       <div className="row"><div className="label">Музыка</div><Switch on={s.music} onChange={(v) => upd({ music: v })} label="Музыка" /></div>

@@ -76,13 +76,13 @@ export default function Tree2D({ reduced }: SceneProps) {
         {/* ветви */}
         <g stroke="#5c4466" strokeLinecap="round">
           {TREE.branches.map((b, i) => (
-            <line key={i} x1={X(b.a[0], b.a[2])} y1={Y(b.a[1], b.a[2])} x2={X(b.b[0], b.b[2])} y2={Y(b.b[1], b.b[2])} strokeWidth={Math.max(1.2, b.r0 * k * 1.6)} />
+            <line key={i} x1={X(b.a[0], b.a[2])} y1={Y(b.a[1], b.a[2])} x2={X(b.b[0], b.b[2])} y2={Y(b.b[1], b.b[2])} strokeWidth={Math.max(1, b.r0 * k * 1.3)} />
           ))}
         </g>
         {/* крона */}
         <g opacity=".55">
           {TREE.canopy.map((c, i) => (
-            <circle key={i} cx={X(c.p[0], c.p[2])} cy={Y(c.p[1], c.p[2])} r={c.s * k * 0.9} fill={S.canopy} />
+            <circle key={i} cx={X(c.p[0], c.p[2])} cy={Y(c.p[1], c.p[2])} r={c.s * k * 0.55} fill={S.canopy} />
           ))}
         </g>
         {/* сердце дерева — пасхалка */}

@@ -166,6 +166,20 @@ test.describe('Вселенная — основной сценарий', () => 
     expect(errors).toEqual([]);
   });
 
+  test('кинематографические эффекты можно выключить', async ({ page }) => {
+    const errors = collectErrors(page);
+    await seed(page, { quality: 'high', reducedMotion: true });
+    await page.goto('./#/garden');
+    await expect(page.getByTestId('garden-3d')).toBeVisible({ timeout: 15_000 });
+    await page.getByRole('button', { name: 'Настройки' }).click();
+    await page.getByRole('switch', { name: 'Кинематографические эффекты' }).click();
+    expect((await saved(page)).settings.postfx).toBe(false);
+    await page.keyboard.press('Escape');
+    await page.waitForTimeout(1500);
+    await expect(page.getByTestId('garden-3d')).toBeVisible();
+    expect(errors).toEqual([]);
+  });
+
   test('ресурсы подключены относительными путями (GitHub Pages)', async ({ request }) => {
     const html = await (await request.get('./')).text();
     expect(html).toMatch(/src="\.\/assets\//);
