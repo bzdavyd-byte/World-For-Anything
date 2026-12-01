@@ -23,7 +23,11 @@ export interface SpecialTexts {
   introButton: string;
   finalTitle: string;
   finalOpening: string;
+  /** вариант вступления, если финал открыт кнопкой «К финалу» (прочитано меньше 1000) */
+  finalOpeningSkipped: string;
   finalLetter: string[];
+  /** замена первого и последнего абзацев письма при досрочном переходе */
+  finalLetterSkipped: { first: string; last: string };
   finalSignature: string;
   dailyTitle: string;
   eggs: Record<string, string>;

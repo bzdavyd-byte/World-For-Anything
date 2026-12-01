@@ -5,6 +5,7 @@ import { WORLD_META, TOTAL_ENTRIES, type WorldId } from '../types';
 import { IconBack, IconBook, IconDice, IconGear, IconSound, ProgressRing } from './icons';
 import { store } from '../lib/store';
 import { audio } from '../lib/audio';
+import { toFinal } from './Panels';
 
 const isWorld = (s: string): s is WorldId => s in WORLD_META;
 
@@ -61,6 +62,7 @@ export default function Hud() {
         <div className="hud-bottom">
           <button className="btn" onClick={random} data-testid="random"><IconDice /> {world ? 'Случайная' : 'Случайная мысль'}</button>
           <button className="btn" onClick={() => ui.patch({ panel: 'collection' })}><IconBook /> Коллекция</button>
+          {scene === 'map' && <button className="btn primary" onClick={toFinal} data-testid="to-final">✦ К финалу</button>}
         </div>
       )}
     </motion.div>

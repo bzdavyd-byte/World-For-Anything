@@ -1,6 +1,6 @@
 import { lazy, useEffect } from 'react';
 import { AnimatePresence, MotionConfig, motion } from 'framer-motion';
-import { allOpened, store, useSave } from './lib/store';
+import { finalAvailable, store, useSave } from './lib/store';
 import { go, syncFromHash, ui, useUI } from './lib/ui';
 import { audio } from './lib/audio';
 import { ENTRY_BY_ID } from './content';
@@ -8,7 +8,7 @@ import { WorldView } from './scenes/WorldView';
 import Intro from './scenes/Intro';
 import Hud from './ui/Hud';
 import Reader from './ui/Reader';
-import { CollectionPanel, SettingsPanel } from './ui/Panels';
+import { CollectionPanel, FinalPanel, SettingsPanel } from './ui/Panels';
 import type { SceneId } from './types';
 
 import Map2D from './worlds/map/Map2D';
@@ -53,9 +53,9 @@ export default function App() {
     return () => window.removeEventListener('popstate', onPop);
   }, []);
 
-  // секретный мир доступен только после 1000 мыслей
+  // секретный мир доступен после 1000 мыслей или после кнопки «К финалу»
   useEffect(() => {
-    if (u.scene === 'infinity' && !allOpened(data)) go('map');
+    if (u.scene === 'infinity' && !finalAvailable(data)) go('map');
   }, [u.scene, data]);
 
   // звук включается только после первого взаимодействия
@@ -121,6 +121,7 @@ export default function App() {
       <AnimatePresence>
         {u.panel === 'collection' && <CollectionPanel key="c" />}
         {u.panel === 'settings' && <SettingsPanel key="s" />}
+        {u.panel === 'final' && <FinalPanel key="f" />}
       </AnimatePresence>
       <AnimatePresence>
         {u.toast && (

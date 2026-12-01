@@ -25,7 +25,7 @@
     "category": "Наше знакомство",
     "title": "Страница нашей истории · 2",
     "text": "Мне нравится думать о том, как маленькое случайное событие может привести к знакомству с важным человеком.",
-    "optionalImage": null,
+    "optionalImage": "photos/museum-01.webp",
     "optionalDate": null,
     "isPlaceholder": false
   },
@@ -65,7 +65,7 @@
     "category": "Наше знакомство",
     "title": "Страница нашей истории · 6",
     "text": "Иногда начало большой истории выглядит совсем обычно. Наше — одно из таких.",
-    "optionalImage": null,
+    "optionalImage": "photos/museum-02.webp",
     "optionalDate": null,
     "isPlaceholder": false
   },
@@ -105,7 +105,7 @@
     "category": "Наше знакомство",
     "title": "Страница нашей истории · 10",
     "text": "Мне нравится думать о том, как маленькое случайное событие может привести к знакомству с важным человеком. Мне хочется сохранить эту мысль здесь, чтобы к ней можно было вернуться.",
-    "optionalImage": null,
+    "optionalImage": "photos/museum-03.webp",
     "optionalDate": null,
     "isPlaceholder": false
   },
@@ -145,7 +145,7 @@
     "category": "Наше знакомство",
     "title": "Страница нашей истории · 14",
     "text": "Иногда начало большой истории выглядит совсем обычно. Наше — одно из таких. Мне хочется сохранить эту мысль здесь, чтобы к ней можно было вернуться.",
-    "optionalImage": null,
+    "optionalImage": "photos/museum-04.webp",
     "optionalDate": null,
     "isPlaceholder": false
   },
@@ -185,7 +185,7 @@
     "category": "Наше знакомство",
     "title": "Страница нашей истории · 18",
     "text": "Мне нравится думать о том, как маленькое случайное событие может привести к знакомству с важным человеком. Возможно, это небольшая деталь, но для меня она имеет значение.",
-    "optionalImage": null,
+    "optionalImage": "photos/museum-05.webp",
     "optionalDate": null,
     "isPlaceholder": false
   },
@@ -225,7 +225,7 @@
     "category": "Наше знакомство",
     "title": "Страница нашей истории · 22",
     "text": "Иногда начало большой истории выглядит совсем обычно. Наше — одно из таких. Возможно, это небольшая деталь, но для меня она имеет значение.",
-    "optionalImage": null,
+    "optionalImage": "photos/museum-06.webp",
     "optionalDate": null,
     "isPlaceholder": false
   },
@@ -275,7 +275,7 @@
     "category": "Смешные моменты",
     "title": "Страница нашей истории · 2",
     "text": "Мне нравится, что ты можешь рассмеяться совершенно неожиданно, а через секунду смеюсь уже и я.",
-    "optionalImage": null,
+    "optionalImage": "photos/museum-07.webp",
     "optionalDate": null,
     "isPlaceholder": false
   },
@@ -315,7 +315,7 @@
     "category": "Смешные моменты",
     "title": "Страница нашей истории · 6",
     "text": "Я хочу сохранять не только серьёзные разговоры, но и все наши нелепые, смешные минуты.",
-    "optionalImage": null,
+    "optionalImage": "photos/museum-08.webp",
     "optionalDate": null,
     "isPlaceholder": false
   },
@@ -355,7 +355,7 @@
     "category": "Смешные моменты",
     "title": "Страница нашей истории · 10",
     "text": "Мне нравится, что ты можешь рассмеяться совершенно неожиданно, а через секунду смеюсь уже и я. Мне хочется сохранить эту мысль здесь, чтобы к ней можно было вернуться.",
-    "optionalImage": null,
+    "optionalImage": "photos/museum-09.webp",
     "optionalDate": null,
     "isPlaceholder": false
   },
@@ -395,7 +395,7 @@
     "category": "Смешные моменты",
     "title": "Страница нашей истории · 14",
     "text": "Я хочу сохранять не только серьёзные разговоры, но и все наши нелепые, смешные минуты. Мне хочется сохранить эту мысль здесь, чтобы к ней можно было вернуться.",
-    "optionalImage": null,
+    "optionalImage": "photos/museum-10.webp",
     "optionalDate": null,
     "isPlaceholder": false
   },
@@ -435,7 +435,7 @@
     "category": "Смешные моменты",
     "title": "Страница нашей истории · 18",
     "text": "Мне нравится, что ты можешь рассмеяться совершенно неожиданно, а через секунду смеюсь уже и я. Возможно, это небольшая деталь, но для меня она имеет значение.",
-    "optionalImage": null,
+    "optionalImage": "photos/museum-11.webp",
     "optionalDate": null,
     "isPlaceholder": false
   },
@@ -475,7 +475,7 @@
     "category": "Смешные моменты",
     "title": "Страница нашей истории · 22",
     "text": "Я хочу сохранять не только серьёзные разговоры, но и все наши нелепые, смешные минуты. Возможно, это небольшая деталь, но для меня она имеет значение.",
-    "optionalImage": null,
+    "optionalImage": "photos/museum-12.webp",
     "optionalDate": null,
     "isPlaceholder": false
   },
@@ -525,7 +525,7 @@
     "category": "Маленькие радости",
     "title": "Страница нашей истории · 1",
     "text": "Мне приятно вспоминать, как ты показывала мне подарки. В такие моменты я видел твою радость, и она была для меня важнее самой вещи.",
-    "optionalImage": null,
+    "optionalImage": "photos/museum-13.webp",
     "optionalDate": null,
     "isPlaceholder": false
   },
@@ -565,7 +565,7 @@
     "category": "Маленькие радости",
     "title": "Страница нашей истории · 5",
     "text": "Мне нравится, когда ты рассказываешь о своих увлечениях — о рисовании, макияже или чём-то новом.",
-    "optionalImage": null,
+    "optionalImage": "photos/museum-14.webp",
     "optionalDate": null,
     "isPlaceholder": false
   },
@@ -605,7 +605,7 @@
     "category": "Маленькие радости",
     "title": "Страница нашей истории · 9",
     "text": "Мне приятно вспоминать, как ты показывала мне подарки. В такие моменты я видел твою радость, и она была для меня важнее самой вещи. Мне хочется сохранить эту мысль здесь, чтобы к ней можно было вернуться.",
-    "optionalImage": null,
+    "optionalImage": "photos/museum-15.webp",
     "optionalDate": null,
     "isPlaceholder": false
   },
@@ -645,7 +645,7 @@
     "category": "Маленькие радости",
     "title": "Страница нашей истории · 13",
     "text": "Мне нравится, когда ты рассказываешь о своих увлечениях — о рисовании, макияже или чём-то новом. Мне хочется сохранить эту мысль здесь, чтобы к ней можно было вернуться.",
-    "optionalImage": null,
+    "optionalImage": "photos/museum-16.webp",
     "optionalDate": null,
     "isPlaceholder": false
   },
@@ -685,7 +685,7 @@
     "category": "Маленькие радости",
     "title": "Страница нашей истории · 17",
     "text": "Мне приятно вспоминать, как ты показывала мне подарки. В такие моменты я видел твою радость, и она была для меня важнее самой вещи. Возможно, это небольшая деталь, но для меня она имеет значение.",
-    "optionalImage": null,
+    "optionalImage": "photos/museum-17.webp",
     "optionalDate": null,
     "isPlaceholder": false
   },
@@ -725,7 +725,7 @@
     "category": "Маленькие радости",
     "title": "Страница нашей истории · 21",
     "text": "Мне нравится, когда ты рассказываешь о своих увлечениях — о рисовании, макияже или чём-то новом. Возможно, это небольшая деталь, но для меня она имеет значение.",
-    "optionalImage": null,
+    "optionalImage": "photos/museum-18.webp",
     "optionalDate": null,
     "isPlaceholder": false
   },
@@ -775,7 +775,7 @@
     "category": "Дорогие воспоминания",
     "title": "Страница нашей истории · 2",
     "text": "Есть разговоры, которые вспоминаются не из-за одной фразы, а из-за общего ощущения тепла.",
-    "optionalImage": null,
+    "optionalImage": "photos/museum-19.webp",
     "optionalDate": null,
     "isPlaceholder": false
   },
@@ -815,7 +815,7 @@
     "category": "Дорогие воспоминания",
     "title": "Страница нашей истории · 6",
     "text": "Каждый разговор добавляет ещё одну маленькую страницу в историю нашего знакомства.",
-    "optionalImage": null,
+    "optionalImage": "photos/museum-20.webp",
     "optionalDate": null,
     "isPlaceholder": false
   },
@@ -855,7 +855,7 @@
     "category": "Дорогие воспоминания",
     "title": "Страница нашей истории · 10",
     "text": "Есть разговоры, которые вспоминаются не из-за одной фразы, а из-за общего ощущения тепла. Мне хочется сохранить эту мысль здесь, чтобы к ней можно было вернуться.",
-    "optionalImage": null,
+    "optionalImage": "photos/museum-21.webp",
     "optionalDate": null,
     "isPlaceholder": false
   },
@@ -895,7 +895,7 @@
     "category": "Дорогие воспоминания",
     "title": "Страница нашей истории · 14",
     "text": "Каждый разговор добавляет ещё одну маленькую страницу в историю нашего знакомства. Мне хочется сохранить эту мысль здесь, чтобы к ней можно было вернуться.",
-    "optionalImage": null,
+    "optionalImage": "photos/museum-22.webp",
     "optionalDate": null,
     "isPlaceholder": false
   },
@@ -935,7 +935,7 @@
     "category": "Дорогие воспоминания",
     "title": "Страница нашей истории · 18",
     "text": "Есть разговоры, которые вспоминаются не из-за одной фразы, а из-за общего ощущения тепла. Возможно, это небольшая деталь, но для меня она имеет значение.",
-    "optionalImage": null,
+    "optionalImage": "photos/museum-23.webp",
     "optionalDate": null,
     "isPlaceholder": false
   },
@@ -975,7 +975,7 @@
     "category": "Дорогие воспоминания",
     "title": "Страница нашей истории · 22",
     "text": "Каждый разговор добавляет ещё одну маленькую страницу в историю нашего знакомства. Возможно, это небольшая деталь, но для меня она имеет значение.",
-    "optionalImage": null,
+    "optionalImage": "photos/museum-24.webp",
     "optionalDate": null,
     "isPlaceholder": false
   },
@@ -1025,7 +1025,7 @@
     "category": "Наши разговоры",
     "title": "Страница нашей истории · 2",
     "text": "Я ценю звонки, в которых мы можем смеяться, рассказывать о дне или просто перескакивать с одной темы на другую.",
-    "optionalImage": null,
+    "optionalImage": "photos/museum-25.webp",
     "optionalDate": null,
     "isPlaceholder": false
   },
@@ -1065,7 +1065,7 @@
     "category": "Наши разговоры",
     "title": "Страница нашей истории · 6",
     "text": "Наши разговоры помогают мне узнавать тебя постепенно, без спешки и заранее придуманных ожиданий.",
-    "optionalImage": null,
+    "optionalImage": "photos/museum-26.webp",
     "optionalDate": null,
     "isPlaceholder": false
   },
@@ -1105,7 +1105,7 @@
     "category": "Наши разговоры",
     "title": "Страница нашей истории · 10",
     "text": "Я ценю звонки, в которых мы можем смеяться, рассказывать о дне или просто перескакивать с одной темы на другую. Мне хочется сохранить эту мысль здесь, чтобы к ней можно было вернуться.",
-    "optionalImage": null,
+    "optionalImage": "photos/museum-27.webp",
     "optionalDate": null,
     "isPlaceholder": false
   },
@@ -1145,7 +1145,7 @@
     "category": "Наши разговоры",
     "title": "Страница нашей истории · 14",
     "text": "Наши разговоры помогают мне узнавать тебя постепенно, без спешки и заранее придуманных ожиданий. Мне хочется сохранить эту мысль здесь, чтобы к ней можно было вернуться.",
-    "optionalImage": null,
+    "optionalImage": "photos/museum-28.webp",
     "optionalDate": null,
     "isPlaceholder": false
   },
@@ -1185,7 +1185,7 @@
     "category": "Наши разговоры",
     "title": "Страница нашей истории · 18",
     "text": "Я ценю звонки, в которых мы можем смеяться, рассказывать о дне или просто перескакивать с одной темы на другую. Возможно, это небольшая деталь, но для меня она имеет значение.",
-    "optionalImage": null,
+    "optionalImage": "photos/museum-29.webp",
     "optionalDate": null,
     "isPlaceholder": false
   },
@@ -1225,7 +1225,7 @@
     "category": "Наши разговоры",
     "title": "Страница нашей истории · 22",
     "text": "Наши разговоры помогают мне узнавать тебя постепенно, без спешки и заранее придуманных ожиданий. Возможно, это небольшая деталь, но для меня она имеет значение.",
-    "optionalImage": null,
+    "optionalImage": "photos/museum-30.webp",
     "optionalDate": null,
     "isPlaceholder": false
   },
@@ -1275,7 +1275,7 @@
     "category": "Особенные дни",
     "title": "Страница нашей истории · 2",
     "text": "Я не стану придумывать дату для этого воспоминания. Иногда важен не календарь, а то, что осталось в памяти.",
-    "optionalImage": null,
+    "optionalImage": "photos/museum-31.webp",
     "optionalDate": null,
     "isPlaceholder": false
   },
@@ -1315,7 +1315,7 @@
     "category": "Особенные дни",
     "title": "Страница нашей истории · 6",
     "text": "Мне нравится мысль, что наша история ещё может пополняться новыми воспоминаниями.",
-    "optionalImage": null,
+    "optionalImage": "photos/museum-32.webp",
     "optionalDate": null,
     "isPlaceholder": false
   },
@@ -1355,7 +1355,7 @@
     "category": "Особенные дни",
     "title": "Страница нашей истории · 10",
     "text": "Я не стану придумывать дату для этого воспоминания. Иногда важен не календарь, а то, что осталось в памяти. Мне хочется сохранить эту мысль здесь, чтобы к ней можно было вернуться.",
-    "optionalImage": null,
+    "optionalImage": "photos/museum-33.webp",
     "optionalDate": null,
     "isPlaceholder": false
   },
@@ -1395,7 +1395,7 @@
     "category": "Особенные дни",
     "title": "Страница нашей истории · 14",
     "text": "Мне нравится мысль, что наша история ещё может пополняться новыми воспоминаниями. Мне хочется сохранить эту мысль здесь, чтобы к ней можно было вернуться.",
-    "optionalImage": null,
+    "optionalImage": "photos/museum-34.webp",
     "optionalDate": null,
     "isPlaceholder": false
   },
@@ -1435,7 +1435,7 @@
     "category": "Особенные дни",
     "title": "Страница нашей истории · 18",
     "text": "Я не стану придумывать дату для этого воспоминания. Иногда важен не календарь, а то, что осталось в памяти. Возможно, это небольшая деталь, но для меня она имеет значение.",
-    "optionalImage": null,
+    "optionalImage": "photos/museum-35.webp",
     "optionalDate": null,
     "isPlaceholder": false
   },
@@ -1475,7 +1475,7 @@
     "category": "Особенные дни",
     "title": "Страница нашей истории · 22",
     "text": "Мне нравится мысль, что наша история ещё может пополняться новыми воспоминаниями. Возможно, это небольшая деталь, но для меня она имеет значение.",
-    "optionalImage": null,
+    "optionalImage": "photos/museum-36.webp",
     "optionalDate": null,
     "isPlaceholder": false
   },

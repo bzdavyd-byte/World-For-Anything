@@ -7,7 +7,7 @@ import type { SceneProps } from '../../scenes/WorldView';
 import { Nebula, Particles, SkyDome, useDragLook, useScreenPick, glowTexture } from '../common3d';
 import { GardenDecor, IslandBase, LettersDecor, MuseumDecor, StarsDecor, TreeDecor } from '../islands3d';
 import { DailyCard, INFINITY_ISLAND, ISLANDS, islandName, type IslandDef } from './common';
-import { allOpened, useSave, worldProgress } from '../../lib/store';
+import { finalAvailable, useSave, worldProgress } from '../../lib/store';
 import { go } from '../../lib/ui';
 import { audio } from '../../lib/audio';
 import { WORLD_META, type WorldId } from '../../types';
@@ -272,7 +272,7 @@ export default function Map3D({ quality }: SceneProps) {
   SQUEEZE = portrait ? { x: 0.6, z: 1.45 } : { x: 1.15, z: 0.9 };
   ISLAND_SCALE = portrait ? 0.82 : 0.72;
   const data = useSave();
-  const unlocked = allOpened(data);
+  const unlocked = finalAvailable(data);
   const defs = useMemo(() => (unlocked ? [...ISLANDS, INFINITY_ISLAND] : ISLANDS), [unlocked]);
   const [hover, setHover] = useState<number | null>(null);
   const labelEls = useRef<(HTMLButtonElement | null)[]>([]);

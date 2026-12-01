@@ -1,7 +1,7 @@
 import { useEffect, useRef, useSyncExternalStore } from 'react';
 import type { SceneId } from '../types';
 
-export type Panel = 'collection' | 'settings' | null;
+export type Panel = 'collection' | 'settings' | 'final' | null;
 
 interface UIState {
   scene: SceneId;
